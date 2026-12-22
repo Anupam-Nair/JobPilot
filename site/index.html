@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="JobPilot v6 — a privacy-conscious remote job discovery and application preparation dashboard.">
+  <title>JobPilot v6 · Remote Job Command Center</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2d;--panel2:#172239;--line:#293650;--text:#e8edf7;--muted:#a6b2c8;--accent:#86b7ff;--good:#9cddb4;--warn:#f5d18a;--bad:#f3a0a0;--shadow:0 14px 38px rgba(0,0,0,.22)}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#182746 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1240px;margin:auto;padding:24px 20px 56px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:13px}.mark{width:44px;height:44px;display:grid;place-items:center;border:1px solid #45608b;border-radius:14px;background:#172744;color:#b9d8ff;font-weight:800;font-size:18px;letter-spacing:-1px}.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9bb3d5;font-weight:700}.brand h1{font-size:23px;line-height:1.15;margin:2px 0 0}.header-actions{display:flex;flex-wrap:wrap;gap:9px}
+    button,.btn{font:inherit;cursor:pointer;border:1px solid #3b4c6b;background:#1a2944;color:var(--text);border-radius:10px;padding:9px 13px;display:inline-flex;align-items:center;justify-content:center;gap:7px}button:hover,.btn:hover{background:#223656;text-decoration:none}button.primary{background:#d4e5ff;color:#102039;border-color:#d4e5ff;font-weight:700}button.primary:hover{background:#fff}button.small{font-size:12px;padding:6px 9px;border-radius:8px}button:disabled{opacity:.45;cursor:not-allowed}
+    .hero{background:linear-gradient(115deg,#182b4a,#121b2f 70%);border:1px solid #344766;border-radius:20px;padding:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.4fr .6fr;gap:24px;align-items:center}.hero h2{font-size:clamp(24px,4vw,34px);line-height:1.13;margin:8px 0 10px;letter-spacing:-.03em}.hero p{max-width:720px;color:#c1cce0;margin:0}.hero-note{border-left:2px solid #6488b8;padding:4px 0 4px 16px;color:#bdcbe1;font-size:13px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:17px 0}.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:25px;margin-top:3px;font-weight:750;letter-spacing:-.02em}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:13px;margin:18px 0}.toolbar input,.toolbar select,.profile-grid input,.profile-grid textarea{background:#0b1324;color:var(--text);border:1px solid #354663;border-radius:9px;padding:10px 12px;font:inherit;min-width:0}.toolbar input{flex:1;min-width:210px}.toolbar select{min-width:140px}.toolbar label{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}.toolbar .right{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:24px 2px 12px}.section-head h2{font-size:18px;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:3px 0 0}.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.job{background:linear-gradient(180deg,#151f34,#111a2c);border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0;box-shadow:0 6px 18px rgba(0,0,0,.11)}.job-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.job h3{font-size:17px;line-height:1.3;margin:0 0 4px}.company{color:#c2cee1;font-weight:600;font-size:13px}.score{min-width:54px;text-align:center;border:1px solid #526b91;background:#203656;color:#d9e8ff;border-radius:10px;padding:5px 7px;font-size:14px;font-weight:800}.meta{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 9px}.chip{font-size:11px;color:#c8d3e6;border:1px solid #354761;background:#17243a;border-radius:99px;padding:4px 8px}.status{font-size:11px;font-weight:700;border-radius:99px;padding:4px 8px;white-space:nowrap}.strong_match{color:var(--good);border:1px solid #3c7456;background:#163326}.review{color:var(--warn);border:1px solid #826c3e;background:#392f19}.low_fit{color:#c2cbe0;border:1px solid #56647a;background:#252f42}.excerpt{font-size:13px;color:#b7c3d8;margin:10px 0 12px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.evidence{font-size:12px;color:#bac7dc;margin:6px 0}.evidence b{color:#e4ecf9}.job-actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:14px;border-top:1px solid #293751;padding-top:12px}.job-actions select{margin-left:auto;background:#0b1324;color:var(--text);border:1px solid #354663;border-radius:8px;padding:7px;font:inherit;font-size:12px;max-width:140px}.source{color:#9eacc4;font-size:11px;margin-left:auto}.empty{padding:35px 20px;text-align:center;border:1px dashed #42516d;border-radius:15px;color:var(--muted);grid-column:1/-1}.notice{margin-top:17px;background:#171f30;border:1px solid #384660;border-radius:13px;padding:13px 15px;color:#b9c5d8;font-size:12px}.notice strong{color:#e0e8f5}.footer{margin-top:24px;color:#8795ad;font-size:11px;text-align:center}.dialog-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.dialog-backdrop.open{display:flex}.dialog{width:min(680px,100%);max-height:90vh;overflow:auto;background:#121c30;border:1px solid #455b7d;border-radius:17px;padding:20px;box-shadow:var(--shadow)}.dialog h2{margin:0 0 6px}.dialog p{color:var(--muted);font-size:13px}.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.profile-grid label{display:grid;gap:5px;color:#c1cee2;font-size:12px}.profile-grid .wide{grid-column:1/-1}.profile-grid textarea{min-height:90px;resize:vertical}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#e1edff;color:#11203a;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:var(--shadow);display:none;z-index:20}.toast.show{display:block}
+    @media(max-width:850px){.hero{grid-template-columns:1fr}.hero-note{border-left:0;border-top:1px solid #496080;padding:12px 0 0}.jobs{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.wrap{padding:16px 12px 40px}header{align-items:flex-start}.brand h1{font-size:19px}.header-actions{justify-content:flex-end}.header-actions button{font-size:12px;padding:8px}.hero{padding:18px}.toolbar{align-items:stretch}.toolbar input,.toolbar select{width:100%}.toolbar .right{margin-left:0;width:100%}.toolbar .right button{flex:1}.profile-grid{grid-template-columns:1fr}.profile-grid .wide{grid-column:auto}.job-actions select{margin-left:0}.source{margin-left:0;width:100%}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="mark">JP</div><div><div class="eyebrow">Cloud job-search workspace</div><h1>JobPilot <span style="color:#8dbaff">v6</span></h1></div></div>
+    <div class="header-actions">
+      <button id="profileBtn">Candidate profile</button>
+      <button id="exportBtn">Export tracker</button>
+      <button id="importBtn">Import tracker</button>
+      <input id="importFile" type="file" accept="application/json" hidden>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div><div class="eyebrow">Remote-first · Transparent screening · Human-approved applications</div><h2>Find relevant openings.<br>Spend time on the ones worth pursuing.</h2><p>JobPilot combines public remote-job feeds and employer career-board APIs, applies explainable eligibility checks, and prepares job-specific ChatGPT prompts. It does not log into job portals or submit applications for you.</p></div>
+    <div class="hero-note"><strong>Privacy by design</strong><br>Candidate notes and application stages stay in this browser's local storage. They are not sent to GitHub or included in the published job feed. Do not put your CV or contact details in the repository.</div>
+  </section>
+
+  <section class="stats" aria-label="Job statistics">
+    <div class="stat"><span>Listings screened</span><strong id="totalStat">—</strong></div>
+    <div class="stat"><span>Strong matches</span><strong id="strongStat">—</strong></div>
+    <div class="stat"><span>Need manual review</span><strong id="reviewStat">—</strong></div>
+    <div class="stat"><span>Saved / in pipeline</span><strong id="savedStat">0</strong></div>
+  </section>
+
+  <section class="toolbar" aria-label="Job filters">
+    <input id="search" type="search" placeholder="Search title, company, skill or location…">
+    <select id="eligibility"><option value="all">All screened jobs</option><option value="strong_match">Strong matches</option><option value="review">Needs review</option><option value="low_fit">Lower fit</option></select>
+    <select id="stage"><option value="all">All pipeline stages</option><option value="new">New</option><option value="saved">Saved</option><option value="applied">Applied</option><option value="interview">Interview</option><option value="rejected">Rejected</option><option value="skipped">Skipped</option></select>
+    <select id="sort"><option value="score">Sort: highest fit</option><option value="newest">Sort: newest</option><option value="company">Sort: company</option></select>
+    <div class="right"><button id="copyBatch" class="primary">Copy shortlist prompt</button><button id="refreshBtn">Refresh</button></div>
+  </section>
+
+  <div class="section-head"><div><h2>Job opportunities</h2><p id="runInfo">Loading the latest published search…</p></div><div class="eyebrow" id="visibleCount"></div></div>
+  <section id="jobs" class="jobs" aria-live="polite"><div class="empty">Loading published job data…</div></section>
+
+  <div class="notice"><strong>Screening is not a guarantee.</strong> “Strong match” means the feed contained enough positive signals for the configured rules; “Needs review” means important facts such as India work eligibility, remote scope, salary, or junior level were not verified. Open the source listing and confirm it is current before applying. No AI-generated score can replace that check.</div>
+  <div class="notice"><strong>Source credits:</strong> this dashboard displays listings from <a href="https://remoteok.com/" target="_blank" rel="noopener">Remote OK</a>, <a href="https://www.arbeitnow.com/" target="_blank" rel="noopener">Arbeitnow</a>, <a href="https://himalayas.app/" target="_blank" rel="noopener">Himalayas</a>, <a href="https://jobicy.com/" target="_blank" rel="noopener">Jobicy</a>, <a href="https://weworkremotely.com/" target="_blank" rel="noopener">We Work Remotely</a>, and optional public employer ATS boards. Apply through the listing's provided link and follow its source-specific instructions.</div>
+  <div class="footer">JobPilot v6 · Personal-use project · Public listings only · No affiliation with listed employers or job boards</div>
+</div>
+
+<div class="dialog-backdrop" id="profileDialog" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+  <div class="dialog">
+    <h2 id="profileTitle">Candidate profile</h2>
+    <p>These fields are stored only in this browser using local storage. They are not uploaded to GitHub. They are used only to prepare prompts for ChatGPT; JobPilot's public feed scoring does not read private candidate details.</p>
+    <div class="profile-grid">
+      <label>Country of residence<input id="pCountry" value="India"></label>
+      <label>Earliest joining date<input id="pDate" type="date" value="2027-02-15"></label>
+      <label>Minimum monthly pay (INR)<input id="pPay" type="number" min="0" step="1000" value="20000"></label>
+      <label>Preferred roles<input id="pRoles" placeholder="Mechanical, CAD, robotics, Python QA…"></label>
+      <label class="wide">Education status (write this truthfully)<textarea id="pEducation" placeholder="Enter your accurate current status; do not claim a degree that has not been awarded."></textarea></label>
+      <label class="wide">Skills and project evidence<textarea id="pSkills" placeholder="Add only skills and project experience supported by your CV."></textarea></label>
+    </div>
+    <div class="dialog-actions"><button id="closeProfile">Cancel</button><button id="saveProfile" class="primary">Save in this browser</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  const JOBS_URL = 'data/jobs.json';
+  const RUN_URL = 'data/run.json';
+  const TRACKER_KEY = 'jobpilot_v6_tracker';
+  const PROFILE_KEY = 'jobpilot_v6_private_profile';
+  let allJobs = [];
+  let tracker = readJson(localStorage.getItem(TRACKER_KEY), {});
+  let profile = readJson(localStorage.getItem(PROFILE_KEY), {});
+  let runMeta = {};
+  const $ = id => document.getElementById(id);
+  const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const safeUrl = value => /^https:\/\//i.test(String(value || '')) ? String(value) : '#';
+  function readJson(raw, fallback) { try { return raw ? JSON.parse(raw) : fallback; } catch { return fallback; } }
+  function toast(message) { $('toast').textContent = message; $('toast').classList.add('show'); setTimeout(() => $('toast').classList.remove('show'), 2400); }
+  function saveTracker() { localStorage.setItem(TRACKER_KEY, JSON.stringify(tracker)); updateStats(); }
+  function stageFor(job) { return tracker[job.id]?.stage || 'new'; }
+  function updateStats() {
+    $('savedStat').textContent = Object.values(tracker).filter(x => x && x.stage && x.stage !== 'new' && x.stage !== 'skipped').length;
+  }
+  function labelFor(value) { return ({strong_match:'Strong match',review:'Needs review',low_fit:'Lower fit'})[value] || 'Review'; }
+  function render() {
+    const q = $('search').value.trim().toLowerCase();
+    const eligibility = $('eligibility').value;
+    const stage = $('stage').value;
+    let filtered = allJobs.filter(j => {
+      const hay = [j.title,j.company,j.location,j.description,(j.tags||[]).join(' '),(j.role_hits||[]).join(' '),(j.skill_hits||[]).join(' ')].join(' ').toLowerCase();
+      return (!q || hay.includes(q)) && (eligibility === 'all' || j.eligibility === eligibility) && (stage === 'all' || stageFor(j) === stage);
+    });
+    if ($('sort').value === 'newest') filtered.sort((a,b) => (b.posted_at||'').localeCompare(a.posted_at||''));
+    else if ($('sort').value === 'company') filtered.sort((a,b) => (a.company||'').localeCompare(b.company||''));
+    else filtered.sort((a,b) => (b.score||0)-(a.score||0));
+    $('visibleCount').textContent = `${filtered.length} visible`;
+    const host = $('jobs');
+    if (!filtered.length) { host.innerHTML = '<div class="empty">No listings match these filters. Try a broader search or run the discovery workflow again.</div>'; return; }
+    host.innerHTML = filtered.map(j => {
+      const why = (j.reasons||[]).slice(0,3).map(x => `<div class="evidence">• ${escapeHtml(x)}</div>`).join('');
+      const flags = (j.flags||[]).slice(0,3).map(x => `<div class="evidence">! ${escapeHtml(x)}</div>`).join('');
+      const tags = (j.tags||[]).slice(0,4).map(t => `<span class="chip">${escapeHtml(t)}</span>`).join('');
+      const posted = j.posted_at ? new Date(j.posted_at).toLocaleDateString() : 'Date unknown';
+      const salary = j.salary_text ? escapeHtml(j.salary_text) : 'Salary not disclosed';
+      const remote = j.remote_status === 'yes' ? 'Remote feed' : 'Remote unverified';
+      const source = escapeHtml(j.source || 'Source');
+      const jobLink = safeUrl(j.url);
+      const applyLink = safeUrl(j.apply_url || j.url);
+      return `<article class="job" data-id="${escapeHtml(j.id)}">
+        <div class="job-top"><div><h3>${escapeHtml(j.title)}</h3><div class="company">${escapeHtml(j.company)}</div></div><div class="score" title="Rule-based fit score">${Number(j.score)||0}<small style="font-size:9px;color:#b4c9e8"> /100</small></div></div>
+        <div class="meta"><span class="status ${escapeHtml(j.eligibility)}">${labelFor(j.eligibility)}</span><span class="chip">${escapeHtml(j.location||'Location unknown')}</span><span class="chip">${remote}</span><span class="chip">${posted}</span>${tags}</div>
+        <div class="excerpt">${escapeHtml(j.description || 'No description was included in the public feed.')}</div>
+        <div class="evidence"><b>Pay:</b> ${salary} · <b>Type:</b> ${escapeHtml(j.employment_type || 'Not stated')}</div>
+        ${why}${flags}
+        <div class="job-actions"><a class="btn small" href="${applyLink}" target="_blank" rel="noopener">Open apply page</a><a class="btn small" href="${jobLink}" target="_blank" rel="noopener">View source</a><button class="small prompt" data-id="${escapeHtml(j.id)}">Prepare ChatGPT prompt</button><select class="stage-select" data-id="${escapeHtml(j.id)}" aria-label="Application stage"><option value="new" ${stageFor(j)==='new'?'selected':''}>New</option><option value="saved" ${stageFor(j)==='saved'?'selected':''}>Saved</option><option value="applied" ${stageFor(j)==='applied'?'selected':''}>Applied</option><option value="interview" ${stageFor(j)==='interview'?'selected':''}>Interview</option><option value="rejected" ${stageFor(j)==='rejected'?'selected':''}>Rejected</option><option value="skipped" ${stageFor(j)==='skipped'?'selected':''}>Skipped</option></select><span class="source">Source: ${source}</span></div>
+      </article>`;
+    }).join('');
+  }
+  function createJobPrompt(job) {
+    const p = profile || {};
+    return `You are my JobPilot application analyst. Assess this vacancy against my real CV and the candidate profile below. Be strict, evidence-based and honest. Do not invent achievements, years of experience, skills, certifications, work authorization, salary, or education. Never claim that a degree has been awarded unless the CV/profile explicitly confirms it. Flag mandatory degree requirements clearly.\n\nCANDIDATE PROFILE (private notes I entered in this browser):\nCountry: ${p.country || 'India'}\nEarliest joining: ${p.date || '2027-02-15'}\nMinimum monthly compensation: INR ${p.pay || '20000'} (when pay is disclosed)\nPreferred roles: ${p.roles || 'Mechanical design, CAD, simulation, robotics, embedded/IoT, Python automation, QA/testing and technical R&D'}\nEducation status: ${p.education || '[Enter your current status accurately; confirm whether the required degree has actually been awarded.]'}\nSkills/project evidence: ${p.skills || '[Use only evidence in my CV]'}\n\nJOB LISTING (public-feed summary; open the source to verify):\nTitle: ${job.title}\nCompany: ${job.company}\nLocation: ${job.location}\nRemote status: ${job.remote_status}; scope: ${job.remote_scope}\nEmployment type: ${job.employment_type}\nSalary: ${job.salary_text || 'Not disclosed'}\nDescription excerpt: ${job.description || 'Not provided'}\nSource URL: ${job.url}\nApplication URL: ${job.apply_url}\nJobPilot rule-based score: ${job.score}/100\nJobPilot status: ${job.eligibility}\nFlags: ${(job.flags||[]).join('; ') || 'None'}\n\nTASKS:\n1. Give a GO / REVIEW / NO-GO decision and explain why.\n2. Check remote eligibility from India, joining date, pay, experience, employment type, and education requirements separately. Mark unknowns as unknown; do not guess.\n3. Compare each mandatory requirement with my CV evidence and list gaps.\n4. Suggest only truthful, role-specific resume edits (do not fabricate).\n5. Draft a short cover letter and recruiter message only if the role is a realistic fit.\n6. Give five likely interview questions and concise preparation points.\n7. End with a verification checklist for the original job page.\n\nI will paste my current CV below. Do not proceed with resume claims until you have read it.\n[PASTE CV HERE]`;
+  }
+  async function copyText(text) {
+    try { await navigator.clipboard.writeText(text); toast('Prompt copied. Paste it into ChatGPT.'); }
+    catch { const ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); toast('Prompt copied.'); }
+  }
+  function saveProfileFromForm() {
+    profile = {country:$('pCountry').value.trim(),date:$('pDate').value,pay:$('pPay').value,roles:$('pRoles').value.trim(),education:$('pEducation').value.trim(),skills:$('pSkills').value.trim()};
+    localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
+    $('profileDialog').classList.remove('open'); toast('Private profile saved in this browser only.');
+  }
+  function openProfile() {
+    $('pCountry').value = profile.country || 'India'; $('pDate').value = profile.date || '2027-02-15'; $('pPay').value = profile.pay || '20000';
+    $('pRoles').value = profile.roles || ''; $('pEducation').value = profile.education || ''; $('pSkills').value = profile.skills || '';
+    $('profileDialog').classList.add('open');
+  }
+  function exportTracker() {
+    const data = {version:1,exported_at:new Date().toISOString(),tracker,profile};
+    const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='jobpilot-v6-private-tracker.json';a.click();URL.revokeObjectURL(a.href);toast('Private tracker export downloaded.');
+  }
+  function importTracker(file) {
+    const reader=new FileReader(); reader.onload=()=>{try{const data=JSON.parse(reader.result);if(data.tracker&&typeof data.tracker==='object'){tracker=data.tracker;saveTracker();if(data.profile){profile=data.profile;localStorage.setItem(PROFILE_KEY,JSON.stringify(profile));}render();toast('Tracker imported.');}else throw new Error('Invalid file');}catch{toast('Could not import this JSON file.');}};reader.readAsText(file);
+  }
+  async function loadData() {
+    $('runInfo').textContent = 'Refreshing published results…';
+    try {
+      const [jobsRes,metaRes]=await Promise.all([fetch(JOBS_URL+'?t='+Date.now(),{cache:'no-store'}),fetch(RUN_URL+'?t='+Date.now(),{cache:'no-store'})]);
+      if(!jobsRes.ok) throw new Error('Job data is not published yet.');
+      allJobs=await jobsRes.json();runMeta=metaRes.ok?await metaRes.json():{};
+      $('totalStat').textContent=runMeta.total_jobs ?? allJobs.length;$('strongStat').textContent=runMeta.strong_matches ?? allJobs.filter(j=>j.eligibility==='strong_match').length;$('reviewStat').textContent=runMeta.needs_review ?? allJobs.filter(j=>j.eligibility==='review').length;
+      $('runInfo').textContent=`Last search: ${runMeta.generated_at?new Date(runMeta.generated_at).toLocaleString():'not recorded'} · Sources: ${(runMeta.sources||[]).join(', ')||'not recorded'}`;
+      if(runMeta.source_errors?.length) $('runInfo').textContent += ` · ${runMeta.source_errors.length} source(s) reported an error`;
+      render();updateStats();
+    } catch(err) {
+      $('jobs').innerHTML=`<div class="empty">${escapeHtml(err.message)}<br><br>After setup, run <b>Actions → JobPilot v6 discovery → Run workflow</b> in your GitHub repository. The first run creates the published feed.</div>`;
+      $('runInfo').textContent='No published discovery run found.';$('totalStat').textContent='0';$('strongStat').textContent='0';$('reviewStat').textContent='0';updateStats();
+    }
+  }
+  $('jobs').addEventListener('change',e=>{if(e.target.matches('.stage-select')){const id=e.target.dataset.id;tracker[id]={...(tracker[id]||{}),stage:e.target.value,updated_at:new Date().toISOString()};saveTracker();}});
+  $('jobs').addEventListener('click',e=>{const btn=e.target.closest('.prompt');if(!btn)return;const job=allJobs.find(x=>x.id===btn.dataset.id);if(job)copyText(createJobPrompt(job));});
+  ['search','eligibility','stage','sort'].forEach(id=>$(id).addEventListener('input',render));
+  $('profileBtn').addEventListener('click',openProfile);$('closeProfile').addEventListener('click',()=>$('profileDialog').classList.remove('open'));$('saveProfile').addEventListener('click',saveProfileFromForm);
+  $('profileDialog').addEventListener('click',e=>{if(e.target===$('profileDialog'))$('profileDialog').classList.remove('open');});
+  $('exportBtn').addEventListener('click',exportTracker);$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',e=>{if(e.target.files?.[0])importTracker(e.target.files[0]);e.target.value='';});
+  $('refreshBtn').addEventListener('click',loadData);
+  $('copyBatch').addEventListener('click',()=>{const shortlist=allJobs.filter(j=>j.eligibility==='strong_match').slice(0,20);const prompt=`Review this JobPilot shortlist using my CV and the profile already in this chat. Be truthful; do not invent qualifications; confirm every job is still open and accepts applicants working from India. Flag mandatory degree requirements and salary unknowns. Rank by realistic fit and application priority.\n\n${JSON.stringify(shortlist.map(j=>({title:j.title,company:j.company,location:j.location,employment_type:j.employment_type,salary:j.salary_text,source:j.url,apply:j.apply_url,score:j.score,flags:j.flags,description:j.description})),null,2)}\n\nI will paste my current CV below. [PASTE CV HERE]`;copyText(prompt);});
+  loadData();
+})();
+</script>
+</body>
+</html>

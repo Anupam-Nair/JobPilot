@@ -1,0 +1,10 @@
+{
+  "version": "6.0.0",
+  "generated_at": null,
+  "total_jobs": 0,
+  "strong_matches": 0,
+  "needs_review": 0,
+  "sources": [],
+  "source_errors": [],
+  "notice": "Run the GitHub Actions discovery workflow to publish the first result set."
+}
