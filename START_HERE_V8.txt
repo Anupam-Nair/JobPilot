@@ -1,0 +1,13 @@
+JOBPILOT V8.0 — FOR YOUR EXISTING V6 GITHUB REPOSITORY
+
+You currently have v6 deployed. This package upgrades directly to v8. You do NOT need to install v7.2 separately.
+
+1. Extract JobPilot_v8_Upgrade_Pack.zip on your laptop.
+2. Back up current site/data/jobs.json and site/data/run.json from GitHub.
+3. Follow V8_UPGRADE_GUIDE.md. It lists exact files to replace and files to add.
+4. Keep the existing public data files; they are intentionally omitted from the upgrade ZIP.
+5. Update the two existing .github workflow files through GitHub's Edit button, not Windows upload.
+6. After commits, check GitHub Actions for green test and discovery/deploy runs.
+7. Hard-refresh the live dashboard. Open a job card -> Company intelligence.
+
+AmbitionBox links open targeted searches; manually verify and enter data. JobPilot does not scrape AmbitionBox.

@@ -1,0 +1,15 @@
+name = "jobpilot-control"
+main = "worker.js"
+compatibility_date = "2026-12-22"
+
+[vars]
+GITHUB_OWNER = "Anupam-Nair"
+GITHUB_REPO = "JobPilot"
+WORKFLOW_FILE = "discover.yml"
+DEFAULT_BRANCH = "main"
+ALLOWED_ORIGIN = "https://anupam-nair.github.io"
+
+# Optional encrypted tracker backup. Create a KV namespace and uncomment this binding.
+# [[kv_namespaces]]
+# binding = "JOBPILOT_KV"
+# id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
