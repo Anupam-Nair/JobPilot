@@ -41,7 +41,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:30.728744+00:00"
+    "screened_at": "2026-12-22T11:07:12.313141+00:00"
   },
   {
     "id": "9c9da968a3f4a3d3",
@@ -87,7 +87,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:28.254291+00:00"
+    "screened_at": "2026-12-22T11:07:09.349529+00:00"
   },
   {
     "id": "595ceb05c999b17e",
@@ -132,7 +132,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.602122+00:00"
+    "screened_at": "2026-12-22T11:07:10.886004+00:00"
   },
   {
     "id": "9417c522f0cb1d4b",
@@ -176,7 +176,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:28.258837+00:00"
+    "screened_at": "2026-12-22T11:07:09.354792+00:00"
   },
   {
     "id": "01577f115dbc84e0",
@@ -220,7 +220,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.497119+00:00"
+    "screened_at": "2026-12-22T11:07:10.766238+00:00"
   },
   {
     "id": "0791e76fe9e467ef",
@@ -263,7 +263,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.680686+00:00"
+    "screened_at": "2026-12-22T11:07:10.973987+00:00"
   },
   {
     "id": "ecd3aa2cd0c5b7ec",
@@ -307,7 +307,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "non-INR or ambiguous",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.715462+00:00"
+    "screened_at": "2026-12-22T11:07:11.013514+00:00"
   },
   {
     "id": "cc9bbb0065fd6e50",
@@ -347,47 +347,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:30.451293+00:00"
-  },
-  {
-    "id": "226a3cd6fcbc7e35",
-    "title": "International Accounting Manager",
-    "company": "Fivetran",
-    "location": "Ireland",
-    "description": "From Fivetran ’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Fivetran Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. It’s an exciting time to join us: we’re creating a company with the scale, talent, and technology to help more organizations put their data to work with greater speed, confidence, and impact. During this transition period, you may see references to both Fivetran and dbt Labs throughout our recruiting process as we integrate our teams, systems, and career sites. About the Role Fivetran is seeking an exceptional International Accounting Manager to join our fast-growing Accounting team. You will lead the accounting, statutory reporting and compliance for our EMEA entities, and be a key contributor to an efficient, accurate financial close. You strive for operational excellence. You invest time in defining and documenting processes, both to close current gaps and to prepare for the processes our continued growth will require. What You’ll Do Lead the accounting function for multiple EMEA entities, covering US GAAP and statutory reporting Oversee the preparation and review of financial statements in accordance with IFRS or applicable local GAAP Own the statutory audit process, ensuring timely and accurate audit deliverables Coordinate outsourced partners and hold them to agreed service levels Oversee tax payments, statistical filings and other obligatory filings Drive process improvement and automation to reduce manual effort and move towards global standardisation Identify and implement practical AI and automation use cases in the close, reconciliation and reporting processes, with appropriate controls and human review Lead the on-boarding of new entities and new business activities, ensuring processes and controls are in place before launch Apply strong technical accounting judgement to conclude on the treatment of complex transactions Partner with Tax, FP&A, Legal, Sales and Marketing, and the wider global Accounting team Support ad-hoc projects as required What You Bring Recognised accounting qualification (ACA, CIMA or ACCA) 5+ years of relevant accounting experience, preferably gained in a Big Four firm and/or a multinational organisation Solid knowledge of US GAAP, IFRS and local GAAPs Proficiency in accounting systems, with strong analytical skills H",
-    "url": "https://jobicy.com/jobs/170255-international-accounting-manager",
-    "apply_url": "https://jobicy.com/jobs/170255-international-accounting-manager",
-    "posted_at": "2026-12-21T10:40:48+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Ireland only",
-    "salary_text": "EUR 92952 - 116189 per year",
-    "seniority": "Senior",
-    "tags": [
-      "Finance & Accounting"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 40,
-    "eligibility": "review",
-    "reasons": [
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Internship pay / stipend is not confirmed",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.954351+00:00"
+    "screened_at": "2026-12-22T11:07:11.988589+00:00"
   },
   {
     "id": "8465e363d5c0d746",
@@ -428,7 +388,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:30.634563+00:00"
+    "screened_at": "2026-12-22T11:07:12.201569+00:00"
   },
   {
     "id": "938e03367763bd14",
@@ -469,7 +429,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:30.292952+00:00"
+    "screened_at": "2026-12-22T11:07:11.808115+00:00"
   },
   {
     "id": "8ac574d7237bf73d",
@@ -510,175 +470,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:30.638680+00:00"
-  },
-  {
-    "id": "6edc32cee9aa89c1",
-    "title": "LLM Engineer — Post-Training (Remote - Turkey)",
-    "company": "EverAI",
-    "location": "Türkiye",
-    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role Most LLM roles stop at experimentation. Here, the models you improve power experiences for 50M+ users. Most of our traffic runs on self-hosted, fine-tuned open-weight models . On our internal roleplay evals, our smaller fine-tuned models can outperform much larger off-the-shelf models. Your job is to make them better. You’ll join a small AI team led by Marco, our LLM Tech Lead , working closely with our CTO, Product, Web and DevOps teams. You’ll work across data, post-training, evals, and model behavior, taking ideas from failure analysis to production. The problems are real: personalization, character consistency, long conversations, better evals, multilingual behavior, and faster training cycles. If you want to shape model behavior at consumer scale, this is the role. Key Responsibilities Fine-tune open-weight LLMs using SFT, LoRA/QLoRA and post-training methods such as DPO and GRPO Diagnose model failures and turn them into experiments. Decide whether the answer is better data, post-training, prompting or classifiers Build training data and evals that directly shape what gets trained next Improve model behavior across personalization, consistency, tone, multilingual and group interactions Ship to production and use real user behavior to guide the next iteration Speed up the training loop so experiments are faster, easier to compare, and more reproducible Your Qualifications You’ve personally post-trained open-weight LLMs for a user-facing product and shipped them to production You’ve worked where AI was core to the product or business , not an experimental side feature Fine-tuning is core to your experience Strong Python, PyTorch and Hugging Face , with hands-on GPU training and debugging You build data and evals yourself and make decisions from evidence You can take work beyond notebooks into production You use AI tools daily in your own eng",
-    "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-    "apply_url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-    "posted_at": "2026-12-21T10:44:03+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Türkiye only",
-    "salary_text": "EUR 75000 - 125000 per year",
-    "seniority": "Director",
-    "tags": [
-      "Software Engineering"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 37,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role",
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [
-      "python"
-    ],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.861211+00:00"
-  },
-  {
-    "id": "7747eb2999d72622",
-    "title": "LLM Engineer — Post-Training (Remote - Serbia)",
-    "company": "EverAI",
-    "location": "Serbia",
-    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role Most LLM roles stop at experimentation. Here, the models you improve power experiences for 50M+ users. Most of our traffic runs on self-hosted, fine-tuned open-weight models . On our internal roleplay evals, our smaller fine-tuned models can outperform much larger off-the-shelf models. Your job is to make them better. You’ll join a small AI team led by Marco, our LLM Tech Lead , working closely with our CTO, Product, Web and DevOps teams. You’ll work across data, post-training, evals, and model behavior, taking ideas from failure analysis to production. The problems are real: personalization, character consistency, long conversations, better evals, multilingual behavior, and faster training cycles. If you want to shape model behavior at consumer scale, this is the role. Key Responsibilities Fine-tune open-weight LLMs using SFT, LoRA/QLoRA and post-training methods such as DPO and GRPO Diagnose model failures and turn them into experiments. Decide whether the answer is better data, post-training, prompting or classifiers Build training data and evals that directly shape what gets trained next Improve model behavior across personalization, consistency, tone, multilingual and group interactions Ship to production and use real user behavior to guide the next iteration Speed up the training loop so experiments are faster, easier to compare, and more reproducible Your Qualifications You’ve personally post-trained open-weight LLMs for a user-facing product and shipped them to production You’ve worked where AI was core to the product or business , not an experimental side feature Fine-tuning is core to your experience Strong Python, PyTorch and Hugging Face , with hands-on GPU training and debugging You build data and evals yourself and make decisions from evidence You can take work beyond notebooks into production You use AI tools daily in your own eng",
-    "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-    "apply_url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-    "posted_at": "2026-12-21T10:43:26+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Serbia only",
-    "salary_text": "EUR 75000 - 125000 per year",
-    "seniority": "Director",
-    "tags": [
-      "Software Engineering"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 37,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role",
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [
-      "python"
-    ],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.872458+00:00"
-  },
-  {
-    "id": "b807a663bf3c8d06",
-    "title": "LLM Engineer — Post-Training (Remote - Ireland)",
-    "company": "EverAI",
-    "location": "Ireland",
-    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role Most LLM roles stop at experimentation. Here, the models you improve power experiences for 50M+ users. Most of our traffic runs on self-hosted, fine-tuned open-weight models . On our internal roleplay evals, our smaller fine-tuned models can outperform much larger off-the-shelf models. Your job is to make them better. You’ll join a small AI team led by Marco, our LLM Tech Lead , working closely with our CTO, Product, Web and DevOps teams. You’ll work across data, post-training, evals, and model behavior, taking ideas from failure analysis to production. The problems are real: personalization, character consistency, long conversations, better evals, multilingual behavior, and faster training cycles. If you want to shape model behavior at consumer scale, this is the role. Key Responsibilities Fine-tune open-weight LLMs using SFT, LoRA/QLoRA and post-training methods such as DPO and GRPO Diagnose model failures and turn them into experiments. Decide whether the answer is better data, post-training, prompting or classifiers Build training data and evals that directly shape what gets trained next Improve model behavior across personalization, consistency, tone, multilingual and group interactions Ship to production and use real user behavior to guide the next iteration Speed up the training loop so experiments are faster, easier to compare, and more reproducible Your Qualifications You’ve personally post-trained open-weight LLMs for a user-facing product and shipped them to production You’ve worked where AI was core to the product or business , not an experimental side feature Fine-tuning is core to your experience Strong Python, PyTorch and Hugging Face , with hands-on GPU training and debugging You build data and evals yourself and make decisions from evidence You can take work beyond notebooks into production You use AI tools daily in your own eng",
-    "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-    "apply_url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-    "posted_at": "2026-12-21T10:43:21+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Ireland only",
-    "salary_text": "EUR 75000 - 125000 per year",
-    "seniority": "Director",
-    "tags": [
-      "Software Engineering"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 37,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role",
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [
-      "python"
-    ],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.883341+00:00"
-  },
-  {
-    "id": "34598e5b03b2406c",
-    "title": "LLM Engineer — Post-Training (Remote - Greece)",
-    "company": "EverAI",
-    "location": "Greece",
-    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role Most LLM roles stop at experimentation. Here, the models you improve power experiences for 50M+ users. Most of our traffic runs on self-hosted, fine-tuned open-weight models . On our internal roleplay evals, our smaller fine-tuned models can outperform much larger off-the-shelf models. Your job is to make them better. You’ll join a small AI team led by Marco, our LLM Tech Lead , working closely with our CTO, Product, Web and DevOps teams. You’ll work across data, post-training, evals, and model behavior, taking ideas from failure analysis to production. The problems are real: personalization, character consistency, long conversations, better evals, multilingual behavior, and faster training cycles. If you want to shape model behavior at consumer scale, this is the role. Key Responsibilities Fine-tune open-weight LLMs using SFT, LoRA/QLoRA and post-training methods such as DPO and GRPO Diagnose model failures and turn them into experiments. Decide whether the answer is better data, post-training, prompting or classifiers Build training data and evals that directly shape what gets trained next Improve model behavior across personalization, consistency, tone, multilingual and group interactions Ship to production and use real user behavior to guide the next iteration Speed up the training loop so experiments are faster, easier to compare, and more reproducible Your Qualifications You’ve personally post-trained open-weight LLMs for a user-facing product and shipped them to production You’ve worked where AI was core to the product or business , not an experimental side feature Fine-tuning is core to your experience Strong Python, PyTorch and Hugging Face , with hands-on GPU training and debugging You build data and evals yourself and make decisions from evidence You can take work beyond notebooks into production You use AI tools daily in your own eng",
-    "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-    "apply_url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-    "posted_at": "2026-12-21T10:41:34+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Greece only",
-    "salary_text": "EUR 75000 - 125000 per year",
-    "seniority": "Director",
-    "tags": [
-      "Software Engineering"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 37,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role",
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [
-      "python"
-    ],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.939281+00:00"
+    "screened_at": "2026-12-22T11:07:12.206296+00:00"
   },
   {
     "id": "a030bfe5a9ad0ea2",
@@ -718,7 +510,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 9,
-    "screened_at": "2026-12-22T10:54:31.315570+00:00"
+    "screened_at": "2026-12-22T11:07:12.852852+00:00"
   },
   {
     "id": "ccaf0410b9cd922d",
@@ -758,7 +550,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 13,
-    "screened_at": "2026-12-22T10:54:31.397044+00:00"
+    "screened_at": "2026-12-22T11:07:12.946485+00:00"
   },
   {
     "id": "6dccfcb9abb28b4d",
@@ -800,7 +592,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 2,
-    "screened_at": "2026-12-22T10:54:30.963874+00:00"
+    "screened_at": "2026-12-22T11:07:12.455420+00:00"
   },
   {
     "id": "ff5e4f5e82d4db48",
@@ -842,7 +634,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 4,
-    "screened_at": "2026-12-22T10:54:29.108233+00:00"
+    "screened_at": "2026-12-22T11:07:10.325946+00:00"
   },
   {
     "id": "f99aea122a8bd432",
@@ -886,7 +678,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.572368+00:00"
+    "screened_at": "2026-12-22T11:07:10.852338+00:00"
   },
   {
     "id": "7983eaaf77684643",
@@ -935,7 +727,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.622891+00:00"
+    "screened_at": "2026-12-22T11:07:10.909369+00:00"
   },
   {
     "id": "8c5c9f0b2d7f5e9a",
@@ -977,7 +769,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:29.666992+00:00"
+    "screened_at": "2026-12-22T11:07:10.958740+00:00"
   },
   {
     "id": "e54ecb94c528caa2",
@@ -1023,87 +815,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:27.535712+00:00"
-  },
-  {
-    "id": "c4f86b2dc71cd91b",
-    "title": "Staff AI Engineer, Grafana AI/ML | Sweden | Remote",
-    "company": "Grafana Labs",
-    "location": "Sweden",
-    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity. This is a remote opportunity and we would be interested in applicants from Sweden. Staff AI Engineer - Grafana AI/ML The Opportunity: At Grafana, we build observability tools that help users understand, respond to, and improve their systems – regardless of scale, complexity, or tech stack. The Grafana AI team plays a key role in this mission by helping users make sense of complex observability data through AI-driven features. These capabilities reduce toil, lower the barrier of domain expertise, surface meaningful signals from noisy environments, and move us toward autonomous operations. What makes our team different is how we work: we operate with a high degree of autonomy and ownership, both as individuals and as a team. Engineers are empowered to make decisions, move quickly, and validate ideas early – while being supported by a deeply collaborative culture that values curiosity, feedback, and cross-functional partnership. We’re looking for an AI Software Engineer with a strong software engineering background, a quick iteration mindset, and a passion for experimentation – balanced by a focus on shipping and scaling impactful features that deliver value to users. You’ll work closely with cross-functional teams to develop, test, and ship AI-powered features that contribute to improving infrastructure and observability quality through automation, while also expanding what AI agents can do across the observability stack, moving from agents that assist with incident response toward agents that can act on users' behalf. As the team matures, there’s a broad opportunity to expand or redefine this role based on impact and initiative. What You’ll Be Doing: Build and deliver AI solutions: Take ownership of developing high-performance AI features to help users detect, triage, and resolve incidents using observability data and tools. Rapid experimentation and iteration: Implement a highly iterative process where you quickly prototype, test, and validate with real users, including shipping and evolving LLM- or agent-powered workflows for incident lifecycle management and automated analysis tasks. Collaborate cross",
-    "url": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2",
-    "apply_url": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2",
-    "posted_at": "2026-12-21T10:44:10+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Sweden only",
-    "salary_text": "SEK 922507 - 1153133 per year",
-    "seniority": "Senior",
-    "tags": [
-      "Software Engineering"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.845554+00:00"
-  },
-  {
-    "id": "a5ffd7d20ebff63e",
-    "title": "Staff AI Engineer, Grafana AI/ML | Ireland | Remote",
-    "company": "Grafana Labs",
-    "location": "Ireland",
-    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity. This is a remote opportunity and we would be interested in applicants from Ireland. Staff AI Engineer - Grafana AI/ML The Opportunity: At Grafana, we build observability tools that help users understand, respond to, and improve their systems – regardless of scale, complexity, or tech stack. The Grafana AI team plays a key role in this mission by helping users make sense of complex observability data through AI-driven features. These capabilities reduce toil, lower the barrier of domain expertise, surface meaningful signals from noisy environments, and move us toward autonomous operations. What makes our team different is how we work: we operate with a high degree of autonomy and ownership, both as individuals and as a team. Engineers are empowered to make decisions, move quickly, and validate ideas early – while being supported by a deeply collaborative culture that values curiosity, feedback, and cross-functional partnership. We’re looking for an AI Software Engineer with a strong software engineering background, a quick iteration mindset, and a passion for experimentation – balanced by a focus on shipping and scaling impactful features that deliver value to users. You’ll work closely with cross-functional teams to develop, test, and ship AI-powered features that contribute to improving infrastructure and observability quality through automation, while also expanding what AI agents can do across the observability stack, moving from agents that assist with incident response toward agents that can act on users' behalf. As the team matures, there’s a broad opportunity to expand or redefine this role based on impact and initiative. What You’ll Be Doing: Build and deliver AI solutions: Take ownership of developing high-performance AI features to help users detect, triage, and resolve incidents using observability data and tools. Rapid experimentation and iteration: Implement a highly iterative process where you quickly prototype, test, and validate with real users, including shipping and evolving LLM- or agent-powered workflows for incident lifecycle management and automated analysis tasks. Collaborate cros",
-    "url": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
-    "apply_url": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
-    "posted_at": "2026-12-21T10:43:28+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Ireland only",
-    "salary_text": "EUR 121128 - 151410 per year",
-    "seniority": "Senior",
-    "tags": [
-      "Software Engineering"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:30.866633+00:00"
+    "screened_at": "2026-12-22T11:07:08.513981+00:00"
   },
   {
     "id": "6765053ef383fef3",
@@ -1144,7 +856,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:31.193768+00:00"
+    "screened_at": "2026-12-22T11:07:12.713469+00:00"
   },
   {
     "id": "dbe46f3066b32de7",
@@ -1185,7 +897,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:31.223545+00:00"
+    "screened_at": "2026-12-22T11:07:12.747764+00:00"
   },
   {
     "id": "149e849c94cdfcee",
@@ -1226,7 +938,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:26.867136+00:00"
+    "screened_at": "2026-12-22T11:07:07.736059+00:00"
   },
   {
     "id": "a256d70c49127e11",
@@ -1267,7 +979,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:31.249805+00:00"
+    "screened_at": "2026-12-22T11:07:12.777943+00:00"
   },
   {
     "id": "c3d545d1acd20d81",
@@ -1308,7 +1020,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 4,
-    "screened_at": "2026-12-22T10:54:26.402104+00:00"
+    "screened_at": "2026-12-22T11:07:07.139642+00:00"
   },
   {
     "id": "8d2d29ac5d61ab7e",
@@ -1349,7 +1061,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 5,
-    "screened_at": "2026-12-22T10:54:31.071548+00:00"
+    "screened_at": "2026-12-22T11:07:12.579048+00:00"
   },
   {
     "id": "ab4cd7be56827e4e",
@@ -1390,7 +1102,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 5,
-    "screened_at": "2026-12-22T10:54:31.161186+00:00"
+    "screened_at": "2026-12-22T11:07:12.679855+00:00"
   },
   {
     "id": "29278f9faf50205c",
@@ -1431,7 +1143,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 6,
-    "screened_at": "2026-12-22T10:54:30.983986+00:00"
+    "screened_at": "2026-12-22T11:07:12.478531+00:00"
   },
   {
     "id": "e239222bb6229a00",
@@ -1472,7 +1184,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 9,
-    "screened_at": "2026-12-22T10:54:31.096257+00:00"
+    "screened_at": "2026-12-22T11:07:12.607382+00:00"
   },
   {
     "id": "ac138b5fcfed179c",
@@ -1513,7 +1225,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 13,
-    "screened_at": "2026-12-22T10:54:31.182758+00:00"
+    "screened_at": "2026-12-22T11:07:12.700987+00:00"
   },
   {
     "id": "ca33a2f6a7eb8558",
@@ -1554,7 +1266,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 15,
-    "screened_at": "2026-12-22T10:54:31.429369+00:00"
+    "screened_at": "2026-12-22T11:07:12.984239+00:00"
   },
   {
     "id": "d449864827139791",
@@ -1596,7 +1308,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 56,
-    "screened_at": "2026-12-22T10:54:31.139903+00:00"
+    "screened_at": "2026-12-22T11:07:12.658985+00:00"
   },
   {
     "id": "951f7b1186af6e5f",
@@ -1638,7 +1350,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 62,
-    "screened_at": "2026-12-22T10:54:31.142671+00:00"
+    "screened_at": "2026-12-22T11:07:12.662158+00:00"
   },
   {
     "id": "f18c24271eb2e691",
@@ -1683,7 +1395,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:28.263442+00:00"
+    "screened_at": "2026-12-22T11:07:09.360183+00:00"
   },
   {
     "id": "bed532bf9a2a6d1c",
@@ -1726,7 +1438,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 2,
-    "screened_at": "2026-12-22T10:54:26.175301+00:00"
+    "screened_at": "2026-12-22T11:07:06.874765+00:00"
   },
   {
     "id": "b1dad7f6ff8a0d41",
@@ -1769,7 +1481,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 3,
-    "screened_at": "2026-12-22T10:54:30.967033+00:00"
+    "screened_at": "2026-12-22T11:07:12.459047+00:00"
   },
   {
     "id": "b2f7646f7350130f",
@@ -1810,7 +1522,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:26.700836+00:00"
+    "screened_at": "2026-12-22T11:07:07.526388+00:00"
   },
   {
     "id": "dbc3b8b2a1b82a77",
@@ -1851,7 +1563,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 14,
-    "screened_at": "2026-12-22T10:54:31.111735+00:00"
+    "screened_at": "2026-12-22T11:07:12.625143+00:00"
   },
   {
     "id": "a217d1b2e85e2010",
@@ -1895,7 +1607,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:26.467554+00:00"
+    "screened_at": "2026-12-22T11:07:07.215483+00:00"
   },
   {
     "id": "76b60a05fdeb93bd",
@@ -1939,7 +1651,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:26.473170+00:00"
+    "screened_at": "2026-12-22T11:07:07.222072+00:00"
   },
   {
     "id": "7646a81112db5f99",
@@ -1982,7 +1694,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:26.478815+00:00"
+    "screened_at": "2026-12-22T11:07:07.228657+00:00"
   },
   {
     "id": "090bb91b683339a7",
@@ -2024,7 +1736,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T10:54:27.133769+00:00"
+    "screened_at": "2026-12-22T11:07:08.047958+00:00"
   },
   {
     "id": "b94fe7b8747802c2",
@@ -2066,7 +1778,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:26.882495+00:00"
+    "screened_at": "2026-12-22T11:07:07.754145+00:00"
   },
   {
     "id": "c105fb7143849b97",
@@ -2107,7 +1819,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:26.887383+00:00"
+    "screened_at": "2026-12-22T11:07:07.759702+00:00"
   },
   {
     "id": "3886b690726394b1",
@@ -2150,7 +1862,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:27.962434+00:00"
+    "screened_at": "2026-12-22T11:07:09.012077+00:00"
   },
   {
     "id": "7132d959fddbc61f",
@@ -2193,7 +1905,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:28.028795+00:00"
+    "screened_at": "2026-12-22T11:07:09.087888+00:00"
   },
   {
     "id": "24ce5e94ae80faa9",
@@ -2235,7 +1947,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:28.127025+00:00"
+    "screened_at": "2026-12-22T11:07:09.202703+00:00"
   },
   {
     "id": "3e832d715af5ae7f",
@@ -2278,7 +1990,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:28.326512+00:00"
+    "screened_at": "2026-12-22T11:07:09.431653+00:00"
   },
   {
     "id": "4dfc9e8cd2b07b8a",
@@ -2320,7 +2032,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2026-12-22T10:54:31.283640+00:00"
+    "screened_at": "2026-12-22T11:07:12.816459+00:00"
   },
   {
     "id": "21697c1e63bb3696",
@@ -2362,7 +2074,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 7,
-    "screened_at": "2026-12-22T10:54:31.167471+00:00"
+    "screened_at": "2026-12-22T11:07:12.684767+00:00"
   },
   {
     "id": "9c83d4bc6aa4c57d",
@@ -2404,7 +2116,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 9,
-    "screened_at": "2026-12-22T10:54:31.321269+00:00"
+    "screened_at": "2026-12-22T11:07:12.859330+00:00"
   },
   {
     "id": "2ed1f3a02938c825",
@@ -2446,7 +2158,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 9,
-    "screened_at": "2026-12-22T10:54:31.326985+00:00"
+    "screened_at": "2026-12-22T11:07:12.865878+00:00"
   },
   {
     "id": "f1b4f5dce36b526d",
@@ -2488,7 +2200,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 10,
-    "screened_at": "2026-12-22T10:54:31.332646+00:00"
+    "screened_at": "2026-12-22T11:07:12.872384+00:00"
   },
   {
     "id": "054b3ab20986f17a",
@@ -2530,7 +2242,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 10,
-    "screened_at": "2026-12-22T10:54:31.343763+00:00"
+    "screened_at": "2026-12-22T11:07:12.885012+00:00"
   },
   {
     "id": "c161402249923cac",
@@ -2572,7 +2284,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 14,
-    "screened_at": "2026-12-22T10:54:30.991904+00:00"
+    "screened_at": "2026-12-22T11:07:12.487657+00:00"
   },
   {
     "id": "c027dd586f07c739",
@@ -2614,7 +2326,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 14,
-    "screened_at": "2026-12-22T10:54:31.107268+00:00"
+    "screened_at": "2026-12-22T11:07:12.619977+00:00"
   },
   {
     "id": "92fe9d545aa55d83",
@@ -2656,7 +2368,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 14,
-    "screened_at": "2026-12-22T10:54:31.418445+00:00"
+    "screened_at": "2026-12-22T11:07:12.971570+00:00"
   },
   {
     "id": "43d207cd865a7581",
@@ -2698,7 +2410,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 21,
-    "screened_at": "2026-12-22T10:54:30.996394+00:00"
+    "screened_at": "2026-12-22T11:07:12.492829+00:00"
   },
   {
     "id": "fdc0ad4d38eb9c1d",
@@ -2740,7 +2452,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 21,
-    "screened_at": "2026-12-22T10:54:31.000894+00:00"
+    "screened_at": "2026-12-22T11:07:12.498005+00:00"
   },
   {
     "id": "13d7b6f4f6a9fcf4",
@@ -2783,7 +2495,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 64,
-    "screened_at": "2026-12-22T10:54:31.026791+00:00"
+    "screened_at": "2026-12-22T11:07:12.527802+00:00"
   },
   {
     "id": "d9915f59ce01e037",
@@ -2826,7 +2538,7 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 406,
-    "screened_at": "2026-12-22T10:54:31.049367+00:00"
+    "screened_at": "2026-12-22T11:07:12.553709+00:00"
   },
   {
     "id": "fe9d279de71d90ac",
@@ -2869,6 +2581,6 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1280,
-    "screened_at": "2026-12-22T10:54:31.065530+00:00"
+    "screened_at": "2026-12-22T11:07:12.572146+00:00"
   }
 ]
