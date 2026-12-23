@@ -1,118 +1,26 @@
 [
   {
-    "id": "359ec7ac8a2f87ad",
-    "title": "Research & Development Engineer - QA",
-    "company": "Motive",
+    "id": "664cd665518ae8dc",
+    "title": "IT Security Engineer",
+    "company": "GP Strategies Corporation",
     "location": "India",
-    "description": "Company Overview: We are Motive - the world’s leading provider of device management for mobile, fixed and IOT as well as managing the omni-channel customer experience which through its business logic drives actions, runs proactive care campaigns and improves customer satisfaction. Deployed by leading service providers worldwide, Motive ’s device management and service management platform drive revenue, reduce customer care costs and automate each customer interaction. A relaunched brand with a long history and pedigree, at Motive we differentiate ourselves by creating innovative technical solutions, packaging them in ways that simplify operational complexity and time to market, and we never forget that we only succeed when our customers succeed. As a member of the Motive team, you will share a passion for being part of an exciting team of talented individuals, with a focus on building sustained long-term growth, and a fantastic place to work. Surrounded by individuals of exceptional ability and commitment, you will have the opportunity both to contribute to our continued business success, and to also invest in your own personal development. At Motive we hire only passionate team orientated people to join our business. Are you one of them? Position Summary: As a Research and Development Quality Assurance (QA) Engineer, you will be at the forefront of creating and enhancing our software products. You will engage in research, design, prototyping, and development of new features and solutions. Your role will involve exploring emerging technologies, implementing innovative ideas, and contributing to the strategic direction of our product portfolio. Main Responsibility Areas: Work within an agile software development team following Scaled Agile Framework (SAFe) practices. Develop and execute test plans to validate the functionality, performance, and reliability of new features to ensure high-quality deliverables. Design and execute test automation for functional, non-functional, and serviceability testing using frameworks like Selenium/Java. Participate in devops initiatives to fully automate Continuous Integration (CI) processes. Become an expert in large-scale, cloud-native, geo-redundant product deployment in Kubernetes-based cloud environments. Develop SQL queries for testing. Running regression suite, create test use cases for new functionality. Use AI assistants such as Claude to generate test cases and test scenarios from user stories, requirements and acceptance criteria, and review and refine the output for accuracy and coverage. Apply AI-assisted impact analysis to select and prioritize the regression test cases affected by code changes, defect fixes and new features, keeping regression cycles focused and efficient. Use AI tools to speed up test automation scripting, test data preparation, SQL query creation, log analysis and defect triage. Work closely with cross-functional teams, including product management, design, and quality assurance, to ensure the successful development and implementation of new features. Create prototypes and proof-of-concept models to demonstrate the feasibility and potential of new ideas. Iterate on designs based on feedback and testing. Provide technical guidance and mentorship to junior engineers. Share knowledge and best practices within the team. Maintain comprehensive documentation of research findings, design specifications, and development processes. Ensure that documentation is clear, accurate, an",
-    "url": "https://himalayas.app/companies/motive-com/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fmotive-com%2Fjobs%2Fresearch-development-engineer-qa",
-    "apply_url": "https://himalayas.app/companies/motive-com/jobs/research-development-engineer-qa?utm_source=api",
-    "posted_at": "2026-12-22T16:40:41+00:00",
+    "description": "Job Title: IT Security Engineer Work Type: Fully Remote Role Purpose Provide hands-on technical security and practical Governance, Risk and Compliance support across security operations, data governance and assurance. The role acts as a technical anchor for day-to-day security alerts, endpoint hygiene, cloud security posture, software assurance and Microsoft 365 and Google Workspace data governance workflows. Key Accountabilities Security Operations & Vulnerability Management Monitor, investigate and respond to security alerts across Microsoft Defender XDR, endpoints, identities and cloud workloads, documenting findings, outcomes and root cause where appropriate. Conduct vulnerability scanning through Tenable.io, coordinate remediation with IT teams, track progress against agreed targets and report material exposure. Oversee endpoint configuration compliance and security patch deployment across Windows, macOS and Linux using Microsoft Intune and Quest KACE SMA. Assess Azure and AWS environments against CIS Benchmarks and internal hardening standards, and work with service owners to remediate identified weaknesses. Develop and maintain scripts, playbooks and workflows that improve alert triage and reduce repetitive security administration. Software & Emerging Technology Assurance Perform security assessments of requested third-party software, SaaS applications and API integrations, including review of vendor assurance reports, permission scopes and data-handling practices. Evaluate third-party AI platforms, browser extensions and agentic integrations to identify privacy, access and information-security risks and define proportionate guardrails. Data Governance, eDiscovery & GRC Operations Perform search, export, preservation and redaction workflows in Microsoft Purview and Google Workspace Vault supporting legal hold, compliance and privacy requests. Implement and monitor Data Loss Prevention controls, sensitivity labels and access controls to reduce unauthorized exposure of confidential and personal information. Support internal and external audits by extracting, validating and presenting technical control evidence from cloud, endpoint and identity systems. Assessing internal agentic AI solutions for risks and recommending techniques to strengthen access controls, prompts, and guardrails What Success Looks Like Security alerts and escalations are investigated consistently, resolved promptly and supported by clear evidence and documentation. Vulnerability, patching and endpoint-compliance activity is measurable, prioritized and translated into practical remediation actions. Data governance and eDiscovery requests are completed accurately, securely and in line with approved processes. Cloud, software and supplier security risks are assessed objectively and communicated in a way that supports informed decisions. Repeatable security tasks are progressively automated without weakening oversight or control. Candidate Profile Experience & Capability Practical GRC operations, or equivalent demonstrable experience. Practical experience using Microsoft Purview and Google Workspace Vault for data holds, searches and exports. Experience producing clear incident records, technical evidence and remediation recommendations. Experience assessing third-party software, SaaS services or supplier security evidence. Optional: Experience bringing AI into security operations to enhance speed and accuracy of analysis T echnical Strength Proficiency with Micros",
+    "url": "https://himalayas.app/companies/gp-strategies-corporation/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fgp-strategies-corporation%2Fjobs%2Fit-security-engineer",
+    "apply_url": "https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer?utm_source=api",
+    "posted_at": "2026-12-23T07:40:07+00:00",
     "employment_type": "Full Time",
     "remote_status": "yes",
     "remote_scope": "India only",
     "salary_text": "",
-    "seniority": "['Senior']",
+    "seniority": "['Mid-level']",
     "tags": [
-      "Quality-Assurance-Engineer",
-      "Research-And-Development-Engineer",
-      "Automation-Testing",
-      "Software-Quality-Engineer"
+      "IT-Security-Engineer",
+      "Cybersecurity-Engineer",
+      "Security-Operations-Engineer",
+      "GRC-Analyst"
     ],
     "source": "Himalayas",
     "source_credit_url": "https://himalayas.app/",
-    "score": 76,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [
-      "iot",
-      "test automation",
-      "quality assurance",
-      "quality engineer"
-    ],
-    "skill_hits": [
-      "java",
-      "test automation",
-      "quality assurance"
-    ],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "India / worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:03.340548+00:00"
-  },
-  {
-    "id": "1a89b65999cb0771",
-    "title": "Link Builder (Remote - Worldwide)",
-    "company": "Keepgo",
-    "location": "Remote",
-    "description": "Keepgo is a global mobile internet provider offering innovative products and solutions based on virtual technologies, primarily eSIM. Today we are connectivity provider for IoT, M2M and consumer devices, with access to 200+ cellular networks in 150+ countries, powered by the Telefónica global network. We are growing and looking for an experienced Link Builder (B2B & B2C) to strengthen the online presence of Keepgo’s products and grow their search visibility across , , and . Full time (170h/month) and long-term role. Your main goal will be to build high-quality backlinks, grow domain authority, and support our SEO and AI-search strategies that drive inbound traffic and qualified B2B leads. Responsibilities: Identify and secure high-quality backlink opportunities on B2B, telecom, SaaS, travel, and tech websites Run outreach to website owners, editors, and partners (guest posts, mentions, placements) Build and maintain a steady pipeline of link opportunities aligned with our SEO strategy Support keyword-driven link campaigns in line with SEO priorities Make sure backlinks match our target ICPs and high-intent search queries Analyze competitor backlink profiles to find gaps and opportunities Work with copywriters to align links with content and SEO goals Track backlinks, domain authority, and referral traffic Monitor results and continuously improve link-building strategies Prepare weekly and monthly reports on backlink growth and SEO impact Requirements (must-have): 2–5 years of hands-on experience in link building (B2B experience preferred) Solid understanding of SEO fundamentals (on-page, off-page, backlinks) Proven outreach and relationship-building skills with real, measurable results Experience with SEO tools (Ahrefs, SEMrush, SimilarWeb, or similar) Understanding of AI-search trends and evolving search behavior Ability to analyze competitor backlink strategies Ability to distinguish high-quality from low-quality links, and a commitment to white-hat practices Strong written communication skills for outreach emails Self-motivated, organized, and focused on results Experience in telecom, SaaS, travel, or tech is a plus English: Upper-Intermediate (B2) or higher. Native or bilingual Ukrainian/Russian is a plus. What we offer: Fully remote, long-term role Flexible schedule Annual paid vacation Work on international B2B and B2C tech products Impact-driven work with clear, measurable results A collaborative and flexible team environment Hiring process: Brief AI pre-interview A practical test task Two video interviews with our team A reference check with your former managers How to apply: Please send your CV to email: Important: As part of our standard procedures, time-tracking software is required on the equipment during working hours. Originally posted on Himalayas",
-    "url": "https://himalayas.app/companies/keepgo/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fkeepgo%2Fjobs%2Flink-builder-b2b-b2c",
-    "apply_url": "https://himalayas.app/companies/keepgo/jobs/link-builder-b2b-b2c?utm_source=api",
-    "posted_at": "2026-12-22T15:55:07+00:00",
-    "employment_type": "Full Time",
-    "remote_status": "yes",
-    "remote_scope": "Worldwide; timezone restrictions include India UTC+05:30",
-    "salary_text": "",
-    "seniority": "['Mid-level', 'Senior']",
-    "tags": [
-      "Link-Builder",
-      "SEO-Link-Builder",
-      "Link-Building",
-      "Link-Building-Specialist",
-      "SEO-Link-Building-Specialist"
-    ],
-    "source": "Himalayas",
-    "source_credit_url": "https://himalayas.app/",
-    "score": 48,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role",
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "No configured technical-skill keyword matched"
-    ],
-    "exclusions": [],
-    "role_hits": [
-      "iot"
-    ],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "India / worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:03.891228+00:00"
-  },
-  {
-    "id": "cc9bbb0065fd6e50",
-    "title": "Database Support Engineer (Japanese Speaking)",
-    "company": "Supabase",
-    "location": "APAC",
-    "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for an experienced, fluent Japanese speaking Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions. What You’ll Be Responsible for In this role, you’ll: Investigate and resolve advanced customer issues across Postgres, Auth, RLS, Storage, Realtime, Edge Functions, and client libraries. Provide consultative, proactive advice to optimize workloads, avoid common pitfalls, and tailored advice to our most advanced users. Reproduce bugs, isolate root causes, propose workarounds, and escalate to engineering with solid repro steps. Ask smart, targeted questions that turn incomplete reports into actionable cases. Communicate clearly and empathetically with customer users of all levels—especially during high-impact or time-sensitive situations. Spot patterns across tickets and recommend improvements to docs, tooling, and the product itself. Mentor junior team members and help raise the overall bar for support quality. You Might Be a Good Fit If You You have 6+ years in technical support, backend engineering, SRE, or similar. You know PostgreSQL deeply—autovacuum behavior, WAL growth, long-running transactions, table bloat, and other internals. You’re strong in high-performance SQL and query optimization. You’re comfortable troubleshooting complex setups, including multi-tenant schema patterns. You can debug edge functions and understand distributed system behavior when failures get tricky. You’ve handled data migration issues (pg_dump/restore, schema drift, failed migrations) and know how to recover safely. You have hands-on experience with cloud hosting providers like AWS. You’re comfortable in terminal and Linux environments. You thrive in high-volume situations and can form/test assumptions quickly. Additional Requirements Must be a fluent bilingual Japanese/English Speaker Must have experience support complex technical products in Japanese with native speakers Ideally located in Japan, but location is flexible as long as you can work during Japan business hours. データベースサポートエンジニア Supabaseについて Supabaseは、開発者が開発者のために作ったPostgres開発プラットフォームです。データベース、認証、ストレージ、Edge Functions、リアルタイム機能、ベクトル検索を含む、完全なバックエンドソリューションを提供しています。すべてのサービスは緊密に統合されており、成長に対応できるよう設計されています。 職務内容について 経験豊富な日本語で対応可能なデータベースサポートエンジニアを募集し、サポートチームに参加していただきます。開発者の複雑な課題解決を支援し、より信頼性の高い開発を実現し、Supabaseプラットフォームを最大限に活用していただけるようサポートします。お客様やグローバルのエンジニアリングチームと密接に連携し、実際の利用状況に基づいて製品品質や開発者体験の向上に貢献していただきます。 このポジションは、非同期かつスピード感のある環境で力を発揮でき、数百万人規模で利用される開発者ツールの構築にやりがいを感じる方に最適です。 主な業務内容 このポジションでは、以下の業務を担当していただきます。 Postgres、認証、RLS、ストレージ、リアルタイム機能、Edge Functions、クライアントライブラリにまたがる高度な顧客課題の調査・解決 ワークロードの最適化やよくある落とし穴の回避に向けたコンサルティング的かつ積極的なアドバイスの提供、および最も高度なユーザーへの個別対応 バグの再現、根本原因の特定、回避策の提案、および確実な再現手順を伴うエンジニアリングチームへのエスカレーション 不完全な報告内容を対応可能な案件に変えるための、的確で的を絞った質問 あらゆるレベルの顧客ユーザーとの明確かつ思いやりのあるコミュニケーション(特に影響度が高い、または緊急性の高い状況において) チケット全体からパターンを見出し",
-    "url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
-    "apply_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
-    "posted_at": "2026-12-22T02:38:00+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "APAC",
-    "salary_text": "",
-    "seniority": "Entry-Level, Junior",
-    "tags": [
-      "Technical Support"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
     "score": 40,
     "eligibility": "review",
     "reasons": [
@@ -132,30 +40,110 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:06.350925+00:00"
+    "screened_at": "2026-12-23T08:54:50.137109+00:00"
   },
   {
-    "id": "a8b3420ff2f8a8e2",
-    "title": "Market Data Product Specialist",
-    "company": "Numerix",
-    "location": "India",
-    "description": "Since our founding in 1996, Numerix has been at the vanguard of financial technology, providing quantitative analytics and software that redefine pricing and risk management across the financial markets. Through recent strategic acquisitions, Numerix has further strengthened its leadership position, empowering financial institutions worldwide to transform risk into opportunity with confidence. As AI reshapes capital markets technology, Numerix is focused on combining the speed and flexibility of AI with the deterministic, auditable, and governed calculations that financial institutions require. We’re hiring a Market Data Product Specialist in India (remote role) to help shape how Numerix sources, manages, and delivers the market data that powers pricing, analytics, and risk workflows for our clients. The ideal candidate possesses a solid understanding of market data and reference data, Python proficiency, quantitative analysis skills, and practical familiarity with using AI-enabled tools to improve productivity, accelerate analysis, and support data quality workflows, along with hands-on experience at a market data vendor or within a financial institution. This role is instrumental in ensuring data quality and integration, thereby elevating the value we deliver to clients. We’re looking for a highly analytical, communicative individual capable of handling market data complexities, driving data quality improvements within Numerix products, and supporting client deliverables. The Market Data Product Specialist will play a key role in expanding our market data products and delivering customer value in a forward-thinking, technology-driven environment. What You'll Do: Market Data Analysis and Onboarding - Analyze market data based on requirements from customers, Product Management, and other stakeholders, interact with market data vendors to ensure the data meets our standards for coverage and quality. Develop Jupyter notebooks to prototype data onboarding processes, including loading data from vendor APIs or databases, field mapping, and data transformation for storage in Snowflake. Define and implement data validation to maintain data integrity during onboarding. Leverage AI-enabled tools where appropriate to streamline data analysis, identify anomalies, summarize complex datasets, and improve the efficiency of market data onboarding and validation workflows. Client-Facing Solution Development - Lead client interactions to understand challenges related to market data and collaborate with Product Management, Development teams and Financial Engineers to design and implement data solutions as product capabilities, ensuring alignment with client needs. Product Support and Communication - Respond to customer queries regarding product details and provide guidance on market data configurations for client environments. Conduct internal demos on best practices for using the product through UIs, APIs, and SDKs, enhancing team understanding of product capabilities. PreSales and Opportunity Support - Assist the PreSales team by analyzing customer requirements in new opportunities, delivering accurate and relevant responses, documentation, and market data artifacts to support the sales process. Provide insights into the suitability of Numerix ’s data offerings for potential clients, addressing specific market data requirements and demonstrating how Numerix meets these needs. Market Data Quality Improvement - Apply statistical techniques to analyze lar",
-    "url": "https://himalayas.app/companies/numerix/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fnumerix%2Fjobs%2Fmarket-data-product-specialist",
-    "apply_url": "https://himalayas.app/companies/numerix/jobs/market-data-product-specialist?utm_source=api",
-    "posted_at": "2026-12-22T16:12:35+00:00",
-    "employment_type": "Full Time",
+    "id": "7b60c9acc0cff8a3",
+    "title": "Cyber Incident Commander | NDA",
+    "company": "GT",
+    "location": "Ukraine",
+    "description": "GT was founded in 2019 by a former Apple, Nest, and Google executive. GT’s mission is to connect the world’s best talent with product careers offered by high-growth companies in the UK, USA, Canada, Germany, and the Netherlands. On behalf of our client, a global cybersecurity company, GT is looking for an experienced Cyber Incident Commander interested in leading complex cyber incident response operations and contributing to the development of international cybersecurity capabilities.interested in leading complex cyber incident response operations and contributing to the development of international cybersecurity capabilities. About the Client & the Project Our client is a global cybersecurity services and solutions provider helping government organisations, critical infrastructure providers, and businesses protect their operations against increasingly complex cyber threats. The company brings together expertise in cybersecurity consulting, security monitoring, threat intelligence, technical security solutions, and incident response. Its mission is to help organisations strengthen their cyber resilience, minimise the impact of security incidents, and ensure effective recovery. With an established international presence and a multidisciplinary team of cybersecurity professionals, the company is expanding its incident management capabilities. The Incident Management function focuses on delivering a coordinated response to major cybersecurity incidents, combining technical investigations, operational coordination, crisis management, and strategic decision-making. About the Role As a Cyber Incident Commander , you will lead and coordinate the response to complex cybersecurity incidents, bringing together technical specialists, operational teams, and business stakeholders to ensure effective investigation, containment, remediation, and recovery. This newly established leadership role offers an opportunity to shape incident response operations, manage and mentor cybersecurity specialists, and contribute to the continuous development of the company’s global incident management capabilities. You will work closely with international teams and external stakeholders, combining strong technical cybersecurity expertise with leadership, crisis management, and decision-making skills. Responsibilities: Lead the response to major cybersecurity incidents, ensuring timely investigation, containment, mitigation, and resolution. Manage and mentor a team of incident responders and technical specialists. Coordinate technical, operational, and strategic response activities throughout the incident lifecycle. Collaborate with specialists in threat attribution, cyber investigations, and incident mitigation. Build and maintain relationships with law enforcement agencies, national CERTs, and regulatory bodies. Act as the central point of coordination during cyber crises, ensuring effective communication between technical teams and business stakeholders. Develop and refine incident response procedures, playbooks, and escalation protocols. Collaborate with international incident management teams to ensure consistent practices and knowledge sharing across regions. Conduct post-incident analysis and reporting, identifying lessons learned and areas for improvement. Support the development of Security Operations Centre (SOC) capabilities and other cybersecurity functions as required. Contribute to threat intelligence initiatives and proactive risk mitigation strategies. ",
+    "url": "https://jobicy.com/jobs/170775-cyber-incident-commander-nda-2",
+    "apply_url": "https://jobicy.com/jobs/170775-cyber-incident-commander-nda-2",
+    "posted_at": "2026-12-23T05:50:39+00:00",
+    "employment_type": "['Full-Time']",
     "remote_status": "yes",
-    "remote_scope": "India only",
+    "remote_scope": "Ukraine only",
     "salary_text": "",
-    "seniority": "['Mid-level']",
+    "seniority": "Director",
     "tags": [
-      "Market-Data-Product-Specialist",
-      "Market-Data-Analyst",
-      "Product-Specialist",
-      "Financial-Data-Analyst"
+      "Cybersecurity"
     ],
-    "source": "Himalayas",
-    "source_credit_url": "https://himalayas.app/",
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 40,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:50.964489+00:00"
+  },
+  {
+    "id": "fd6ed5b25ea6eb01",
+    "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
+    "company": "Tether Operations Limited",
+    "location": "Remote job",
+    "description": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction. Innovate with Tether Stable Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT , relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services. But that’s just the beginning: Stable Intelligence: AI that runs locally on people’s own devices, private and owned by its user. We believe local AI, connected peer-to-peer, is the only way AI can scale to a world of 10 billion people, 10 billion robots and a trillion AI agents. Stable Communications: Peer-to-peer technology that lets people and machines talk directly, with no servers in between, so communication stays free and can’t be switched off. Stable Energy: Electricity is the base layer of everything else. We help bring power to places the grid never reached, and turn excess energy into security for the Bitcoin network. Why Join Us? Our team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry. If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you. Are you ready to be part of the future? About the job As a member of the AI model team, you will drive innovation in multi-modal reinforcement learning to advance next-generation intelligent systems. Your work will focus on optimizing decision-making and adaptive behavior across integrated data modalities such as text, images and audio to deliver enhanced intelligence, robust performance, and domain-specific capabilities for real-world challenges. You will develop and scale reinforcement learning techniques within complex multi-modal architectures, including diffusion-based generative models and autoregressive models for multimodal understanding, as well as resource-efficient models designed for constrained hardware environments. This includes conducting research on reinforcement learning algorithms for multimodal models, spanning diffusion models for image autoregressive models for multimodal reasoning, and unified multimodal frameworks. You are expected to have deep expertise in designing multi-modal reinforcement learning systems and a strong background in advanced model architectures, with a hands-on, research-driven approach to building and deploying novel algorithms and training frameworks. You will design and develop RL infrastructure and reward modeling strategies to enable efficient large-scale training, improve training stability, and mitigate reward hacking and related failure modes. Your responsibilities also include curating multi-modal simulation environments and training datasets, improving baseline",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+    "posted_at": "2026-12-22T21:31:33+00:00",
+    "employment_type": "['Experienced', 'fulltime permanent']",
+    "remote_status": "yes",
+    "remote_scope": "Remote job",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Engineering",
+      "Remote"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 40,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [
+      "research engineer"
+    ],
+    "skill_hits": [
+      "simulation"
+    ],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:48.202622+00:00"
+  },
+  {
+    "id": "12f7b446fdc92028",
+    "title": "Solutions Consultant II",
+    "company": "Hudl",
+    "location": "Brazil",
+    "description": "At Hudl , we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and our employees feel it—their votes helped us become one of the Top 100 Inspiring Workplaces . We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That’s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more. Ready to join us? Your Role We’re hiring a Solutions Consultant specialising in applied Data Science to join our Customer Solutions team. You’ll be a bridge between our customers and our products, providing pre-sales expertise, professional services and product innovation to some of the top football and sporting organisations in the Latin American region. In this role, you’ll focus on Global Football where you can apply the applied data science areas of our Pro Suite, including APIs, Data and Data as a Service, using Hudl StatsBomb and Wyscout. You’ll listen to customer needs, advise them on High Performance Workflows and data strategy, and share insights back with our internal teams to help shape the future of Hudl products. As a Solutions Consultant, you’ll: Support the sales journey. You’ll partner with Account Executives (AEs) and Customer Success Managers (CSMs), creating Market Insights content and joining discovery meetings and demos to clarify the Pro Suite solutions on offer. Advise on data. You’ll help customers build good data strategies and move from raw data to insight, guiding technical teams through our APIs and data feeds, and supporting customers on technical product issues where Global Support escalates. Capture and share. You’ll record your work in Salesforce, capture customer case studies and insights, and share them with Sales, Product, Marketing, Support, Implementation and Education. Innovate. You’ll build tools, dashboards and presentations, and bring customer feedback to Product. This is a remote role based in Brazil. Occasional travel to conferences, customer meetings and company events is expected. Must-Haves Applied data specialist. You have hands-on experience applying data analysis and visualisation in a professional Global Football environment, and you understand how clubs and federations work across player recruitment, pre-live, and post-game analysis, coach recruitment, and player development. Technical skills. You’re proficient in SQL, Python and/or R, and JavaScript, and have used Tableau or another BI tool and data modelling in an applied sports setting. API experience. You’ve worked with sports APIs and platforms, with StatsBomb the most desired, and ideally Wyscout. High Performance Workflows. You understand good-practice data strategies for clubs, federations, universities and licensing companies. Technical consultant. You’re experienced in pre-sales consulting or professional services in a SaaS environment, with the ability to translate complex client needs into technical solutions. Strategic collaborator. You work across teams and avoid silos, building trust with Sales, Customer Success, Prod",
+    "url": "https://jobicy.com/jobs/170563-solutions-consultant-ii",
+    "apply_url": "https://jobicy.com/jobs/170563-solutions-consultant-ii",
+    "posted_at": "2026-12-23T02:49:21+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Brazil only",
+    "salary_text": "BRL 138000 - 230000 per year",
+    "seniority": "Any",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
     "score": 37,
     "eligibility": "review",
     "reasons": [
@@ -172,11 +160,11 @@
       "python"
     ],
     "remote_scope_status": "yes",
-    "remote_scope_reason": "India / worldwide / APAC scope indicated",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
+    "salary_basis": "non-INR or ambiguous",
     "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:03.478267+00:00"
+    "screened_at": "2026-12-23T08:54:51.985870+00:00"
   },
   {
     "id": "816744b6d611ea5e",
@@ -216,49 +204,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:04.281774+00:00"
-  },
-  {
-    "id": "938e03367763bd14",
-    "title": "Analytics Engineer - Campaign Intelligence",
-    "company": "VTEX",
-    "location": "Brazil",
-    "description": "ABOUT THE ROLE We are looking for a Senior Analytics Engineer to bring robust, integrated data models and products to life within the VTEX Ads platform. You will be the data modeling reference point across the entire Ads ecosystem—advertisers, publishers, events (clicks, views, impressions), and performance—translating these domains into reliable data for product, client, data science, and business teams. From requirements gathering to production pipelines in our Lakehouse, you will ensure scalability and reliability for decisions that sustain the platform's operations and revenue. ABOUT THE TEAM You will join Campaign Intelligence, the newest team in our Data & Analytics organization, focused on the engine behind the VTEX Ads platform: pacing, target ROAS, budget forecasting, and auction optimization. We are responsible for structuring and serving this platform's data, giving product, data science, business teams, and clients reliable visibility into advertisers, publishers, and Ads performance—accelerating data-driven decisions on a global scale. WHAT YOU WILL DO Build and maintain robust, scalable analytical models in AWS Cloud. Participate in defining data requirements alongside product and technology teams. Develop ingestion, transformation, and data modeling pipelines using the VTEX data platform. Support stakeholders with technical and analytical topics, translating needs into practical solutions. Monitor performance, optimize queries, and ensure reliability across SQL and Python environments. Contribute to spreading best practices and driving the evolution of the data stack. WHO YOU ARE Hard Skills Familiarity with metrics and concepts from ad tech/martech platforms (campaign performance, attribution, ROAS/CTR/CPC, etc.). Experienced in data modeling for large-scale analytics. Experienced with databases and data warehouses on AWS (Athena, Trino, Redshift, etc.). Advanced SQL, Spark, and Python, along with query optimization skills. Hands-on experience with orchestration and data transformation tools (Airflow, Python, Spark, EMR, Glue, etc.). Knowledge of AWS Cloud environments (preferably Redshift, S3, Glue, EMR). Practical experience using GenAI tools (e.g., GitHub Copilot, Claude Code, ChatGPT) to accelerate daily development, debugging, and documentation. Knowledge of semantic data layers (dbt semantic layer, LookML, Cube, etc.). Knowledge of software engineering is considered a plus. Soft Skills Excellent communication skills with the ability to engage both technical and business audiences. Analytical mindset, strong problem-solver, and results-oriented. Autonomy, proactivity, and comfort working in dynamic, iterative environments. Collaborative mindset with a strong focus on organizational impact. Curious mindset, always seeking to understand the \"why\" behind problems before proposing solutions. About VTEX VTEX (NYSE: VTEX) is the composable and complete commerce platform that delivers more efficiency and less maintenance to organizations seeking to make smarter IT investments and modernize their tech stack. Through our pragmatic composability approach, we empower brands, distributors, and retailers with unparalleled flexibility and comprehensive solutions, enabling them to invest solely in what provides a clear business advantage and boosts profitability. VTEX is trusted by 2,400 global B2C and B2B customers, including Carrefour, Colgate, Motorola, Sony, Stanley Black & Decker, and Whirlpool, having 3,400 active online sto",
-    "url": "https://jobicy.com/jobs/163705-analytics-engineer-campaign-intelligence",
-    "apply_url": "https://jobicy.com/jobs/163705-analytics-engineer-campaign-intelligence",
-    "posted_at": "2026-12-22T02:39:11+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Brazil only",
-    "salary_text": "",
-    "seniority": "Senior",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 37,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [
-      "python"
-    ],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:05.920813+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:52.502606+00:00"
   },
   {
     "id": "a030bfe5a9ad0ea2",
@@ -297,8 +244,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2026-12-22T17:55:07.580178+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2026-12-23T08:54:53.602442+00:00"
   },
   {
     "id": "ccaf0410b9cd922d",
@@ -337,8 +284,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 13,
-    "screened_at": "2026-12-22T17:55:07.796104+00:00"
+    "posted_age_days": 14,
+    "screened_at": "2026-12-23T08:54:53.761275+00:00"
   },
   {
     "id": "6dccfcb9abb28b4d",
@@ -379,15 +326,383 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 2,
-    "screened_at": "2026-12-22T17:55:06.677092+00:00"
+    "posted_age_days": 3,
+    "screened_at": "2026-12-23T08:54:52.928552+00:00"
+  },
+  {
+    "id": "512c6d06703cbc6f",
+    "title": "Technical Support Engineer (APAC)",
+    "company": "Lovable",
+    "location": "Remote",
+    "description": "TL;DR This role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Your job is to make known issues smaller, ideally until they disappear, through better documentation, smarter workflows, product fixes and training our AI. When the hardest problems reach a human, you own them from start to finish and feed what you learn straight into the product. This is a full-time, remote contractor position. You'll need to be available during APAC business hours so our global users get support around the clock. Why Lovable? Lovable is the software creation platform that gives people the power to act on the problems closest to them. For decades, turning an idea into software required so much capital, technical fluency, and time that many ideas never came to life. Lovable is the counterargument: a platform for all people with ideas, ambition, and problems worth solving. From solopreneurs to small business owners to teams at companies like Adidas and Zendesk, people have built over 60 million projects on Lovable since its launch in November 2024. And we're just getting started. We're building a generational company from Stockholm, with growing teams in London, Boston, New York, and San Francisco. Our team is small, talent-dense, and moving quickly, with a culture rooted in extreme ownership, high velocity, and low-ego collaboration. We look for people who care deeply, ship fast, and are eager to make a dent in the world. Lovable is one of TIME's 100 Most Influential Companies and has been recognized on the Forbes AI 50 and CNBC Disruptor 50, reflecting our momentum as one of Europe's fastest-growing AI companies and one of the most ambitious places to build in this next era of software. What we're looking for Proven support experience (3+ years): You've worked on complex technical support issues and want a role where your experience shapes how support works, not just how tickets get closed. A driver, not a passenger: You spot problems before they're pointed out, come up with improvements on your own initiative, and follow through, without ever letting your day-to-day work slip. Analytical problem solver: You break down complex situations systematically and move fast to get customers unblocked even if it is something we haven't seen before. You see opportunities where others see obstacles. Technically fluent: You're comfortable reading logs and network requests, and you can find your way around APIs, DNS, authentication, databases and payments. You can speak the language of engineers and hand them a bug report they can act on straight away. AI operator: You've worked with AI in support, either training it, testing it or fixing it when it gets things wrong. You know where it's good, where it falls short, and how to make it better. You have demonstrable experience with Lovable, Claude or other comparable platforms. Crystal-clear communicator: Whether it's a customer reply, a bug report, or an internal process doc, you communicate warmly and precisely. Comfortable with on-call: Our customers build around the clock, so you're happy to be on call for critical issues and to take your turn on our weekend rota. What you'll do Be the human behind the AI: When our AI can't solve a problem, you're who customers rely on. Every conversation waiting for a human is a customer who's stuck, so getting them a fast, high-quality answer always comes first. Eliminate known issues: Eve",
+    "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+    "posted_at": "2026-12-23T00:40:13+00:00",
+    "employment_type": "['Full Time']",
+    "remote_status": "yes",
+    "remote_scope": "Remote",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Customer Experience"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:44.554308+00:00"
+  },
+  {
+    "id": "53a85a29e768f35c",
+    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+    "company": "Broadcom",
+    "location": "India",
+    "description": "Please Note: 1. If you are a first time user, please create your candidate login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retention, Onboarding & IC Development Retain & Develop Top Talent: Lead, mentor, and retain high-performing Individual Contributors (ICs), fostering continuous career growth and technical depth across cloud infrastructure and modern application security. Accelerate New-Hire Ramp: Design and execute structured onboarding and technical enablement strategies to reduce the ramp time of newly hired SEs so they reach full productivity faster. Build a World-Class Culture: Apply clear, consistent leadership principles to cultivate a high-performing, accountable, and world-class Technical Sales Organization. Revenue Growth, GTM Strategy & Technical Engagement Drive Revenue Acceleration: Develop and execute targeted GTM initiatives and programs aimed at driving and doubling revenue growth across APJ, with dedicated focus on the India business. Identify Market Opportunities: Assess the regional landscape to uncover primary opportunities for Broadcom to capture incremental growth across enterprise private cloud and secure software supply chain modernization. Lead High-Impact Customer Discovery & POCs: Guide SE teams in engaging customer application, platform, infrastructure, and security teams to evaluate SDLCs, toolchains, release cadences, and open-source dependency exposure—and oversee impactful VMware Cloud Foundation and TrueSource Proofs of Concept (POCs), including validation on customers' own code and repositories. Operational Excellence Run the Business: Establish and manage the day-to-day operational cadence of the SE organization, ensuring predictability, accountability, and alignment with revenue targets. Systems, Tools & Processes: Implement, standardize, and optimize the systems, tools, and processes required to operate a scalable and efficient technical sales function. Cross-Functional & Executive Partnership Sales Leadership Alignment: Partner closely with Sales Leaders to align technical sales coverage, deal strategy, and execution with regional revenue objectives. Executive Planning & Communication: Deliver a clear 30-60-90 day execution plan, articulate a 2–3 year vision for organizational success, and proactively communicate key requirements needed from Broadcom leadership to achieve team goals. TECHNICAL DOMAIN & SOLUTION SKILLS VMware Cloud Foundation (VCF) Private Cloud & SDDC Architecture: Deep understanding of VMware Cloud Foundation as a unified enterprise private cloud platform, including full-stack compute, storage, networking, and security virtualization (vSphere, vSAN, NSX) and cloud operations/automation. Enterprise Cloud Modernization & Value Positioning: Ability to guide SEs in positioning VCF for workload consolidation, hybrid/private cloud transformation, TCO optimization, resiliency, and supporting modern containerized and AI-ready workloads. Executive Technical Credibility: Capable of advising CIOs, CTOs, and enterprise infrastructure architects on multi-year VCF adoption roadmaps, migration strategies, and operationalizing private cloud at scale. SDLC & Open-Source Software Supply Chain SDLC & Customer Toolchain Discovery: Ability to lead engagements with customer application, platform, and security teams to understand their software developme",
+    "url": "https://himalayas.app/companies/broadcom/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fbroadcom%2Fjobs%2Fsolutions-engineer-management-india-bangalore-remote",
+    "apply_url": "https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-bangalore-remote?utm_source=api",
+    "posted_at": "2026-12-23T08:03:50+00:00",
+    "employment_type": "Full Time",
+    "remote_status": "yes",
+    "remote_scope": "India only",
+    "salary_text": "",
+    "seniority": "['Senior']",
+    "tags": [
+      "Solutions-Engineering-Manager",
+      "Senior-Director-Of-Solutions-Engineering",
+      "Sales-Engineering-Manager",
+      "Technical-Sales-Manager"
+    ],
+    "source": "Himalayas",
+    "source_credit_url": "https://himalayas.app/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "India / worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:49.880249+00:00"
+  },
+  {
+    "id": "26b645539a1949ac",
+    "title": "ServiceNow SPM Developer",
+    "company": "Truviq Systems",
+    "location": "India",
+    "description": "ServiceNow SPM Developer Experience: 5+ years in ServiceNow, with 2+ years in SPM Location: Hyderabad / Bangalore / Remote Role Implement and customize ServiceNow Strategic Portfolio Management (SPM) solutions for client projects. Responsibilities Configure SPM modules: PPM, Demand, Resource, Agile, and Financial Planning. Build workflows, business rules, client scripts, and Flow Designer flows. Create dashboards and reports for portfolio and project tracking. Integrate ServiceNow with tools like Jira and Azure DevOps through REST APIs. Work with business teams to gather requirements and support UAT and deployments. Must-have skills Hands-on ServiceNow SPM/PPM experience Strong JavaScript and ServiceNow scripting Flow Designer, ACLs, Update Sets REST/SOAP integrations Good communication skills Good to have ServiceNow CSA / CIS-SPM certification Performance Analytics Agile / SAFe knowledge Originally posted on Himalayas",
+    "url": "https://himalayas.app/companies/truviq-systems/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Ftruviq-systems%2Fjobs%2Fservicenow-spm-developer",
+    "apply_url": "https://himalayas.app/companies/truviq-systems/jobs/servicenow-spm-developer?utm_source=api",
+    "posted_at": "2026-12-23T07:49:43+00:00",
+    "employment_type": "Full Time",
+    "remote_status": "yes",
+    "remote_scope": "India only",
+    "salary_text": "",
+    "seniority": "['Senior']",
+    "tags": [
+      "ServiceNow-Developer",
+      "ServiceNow-Engineer",
+      "Platform-Developer",
+      "PPM-Consultant"
+    ],
+    "source": "Himalayas",
+    "source_credit_url": "https://himalayas.app/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "India / worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:50.002954+00:00"
+  },
+  {
+    "id": "ef1dde5ab5b34873",
+    "title": "HR Business Partner (HRBP) (1 year limited term)",
+    "company": "Alimentiv",
+    "location": "Brazil",
+    "description": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development. We operate as a private, profit-with-purpose company, channeling our commercial success back into scientific research, technology, and our people. With approximately 700 people across multiple countries and three service lines, we are growing deliberately, and the capability of our leaders and our organization is central to how we get there. If you want to do meaningful work, build something real, and invest back in research that changes lives — we want to meet you! Job Overview In conjunction with the Director, People Partners, the Human Resources Business Partner (HRBP) is responsible for planning, aligning, and implementing the organization's human resource strategy to the product lines to achieve their current and future business objectives. Providing oversight of human resource (HR) functions including: Organizational Effectiveness, Workforce Planning and Talent Management, Total Rewards, Employee Relations, and Health and Wellness in a global, shared services context. Provide support and guidance to people leaders to ensure consistency with the organization's overall HR strategy. Key Responsibilities Implement organizational structure, enhance employee engagement, lead cultural and change management initiatives (particularly for EU integration), and diagnose/resolve team dysfunction. Measure talent gaps, execute workforce plans, oversee the full talent acquisition lifecycle, and ensure employer branding aligns with organizational objectives. Coach leaders on career development and feedback, conduct stay/exit interviews, support succession planning, and identify/track leadership talent. Support development of equitable compensation structures and assist with annual merit increases, bonus programs, and promotion cycles. Serve as local legislation expert, conduct manager-level investigations, manage conflict resolution and disciplinary actions, oversee leave/absence management, and support diversity, equity, and inclusion initiatives. Maintain compliance with workplace health and safety legislation, support the Global Health and Wellness Committee, and provide oversight of disability management. Model ethical HR practices, ensure legal compliance across all HR activities, and stay current on economic, societal, and legislative trends affecting HR. Skills & Qualifications A minimum of a college diploma/degree with a specialty in HR preferred. Experience working in a global or multi-country organization, particularly within the life sciences, pharmaceutical, or contract research industry. In-depth knowledge of HR policies, practices, and labor laws specific to LATAM. Demonstrated experience in talent management, including succession planning, performance management, and employee development. Fluent in the reading, writing and speaking of English (additional language skills are preferred). Knowledge of organizational design and change management processes. Strong interpersonal skills with the ability to build relationships across all levels of the organization. Experience in coaching and advising senior managers and leaders in HR-related matters. Proven experience in managing HR projects (e.g., employee engagement, l",
+    "url": "https://jobicy.com/jobs/170716-hr-business-partner-hrbp-1-year-limited-term-2",
+    "apply_url": "https://jobicy.com/jobs/170716-hr-business-partner-hrbp-1-year-limited-term-2",
+    "posted_at": "2026-12-23T03:04:07+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Brazil only",
+    "salary_text": "",
+    "seniority": "Director",
+    "tags": [
+      "HR & Recruiting"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:51.422080+00:00"
+  },
+  {
+    "id": "951abbaf1259d92f",
+    "title": "Customer Insights Data Analyst (Permanent work from home)",
+    "company": "Lightspeed Commerce",
+    "location": "Philippines",
+    "description": "Hi there! Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We have bike enthusiasts, foodies, video game heroes, dog and cat lovers, movie buffs, musicians, and every variety of people. Lightspeed was founded on the principles of diversity and inclusion and our daily practices and interactions reflect this commitment everyday. Wherever you look, you will find a friend in Lightspeed. We’re looking for a Customer Insights Data Analyst (Permanent work from home) to join our Sales team in Manila. As a Customer Insights Data Analyst, you will serve as a key enabler for regional efficiency and performance optimisation in the customer organisation, supporting streamlined team operations, process improvement, tooling governance and delivering long-term value for customers and internal stakeholders. You will leverage rigorous analytical capability alongside lifecycle expertise, the Customer Insights Data Analyst will pinpoint critical customer milestones to surface actionable recommendation, optimising merchant sentiment, refining engagement models, and directly powering commercial growth. What you’ll be doing: Analyze merchant usage, engagement, and commercial data to identify retention risks and growth opportunities. Segment customers by lifecycle stage, product mix, and business profile to guide team priorities. Map key customer lifecycle moments and recommend interventions that improve engagement and retention. Build and maintain SQL data models and Looker dashboards that track account health and business performance. Validate data, document analytical methods and limitations, and maintain trusted sources of truth. Turn findings into clear recommendations, partner with cross-functional teams, and measure business impact. And a little bit of… Standardizing reporting and measurement for account health, renewals, and expansion. Testing and optimizing targeted merchant engagement campaigns. What you need to bring: You will be stepping into a supportive and collaborative team who celebrate not only team but also individual success. We're looking for a Senior candidate who has experience with the following: Data analysis, business intelligence, customer analytics, product analytics, or a related discipline. Writing SQL queries against relational databases and working with large datasets. Using BigQuery and Looker, or comparable data warehouse and analytics platforms. Analysing customer, product-usage, or commercial data and communicating findings to non-technical stakeholders. Structuring ambiguous questions, checking data quality, selecting appropriate analytical methods, and explaining limitations. Turning customer and product insights into clear recommendations, visualisations, and measurable actions with cross-functional partners. We know that people are more than what’s on their CV. If you’re unsure that you have the right profile for the role... hit the ‘Apply’ button and give it a try! Be a changemaker You’ll enjoy: A flexible work environment that empowers you to do your best work A culture that celebrates performance The chance to make an impact in a team that’s big enough for career growth, but lean enough to make your voice heard Career-defining opportunities Plus benefits designed to keep you happy, healthy and fulfilled. Lightspeed share scheme (we are all owners) Unlimited paid time off policy Flexible working policy Health and wellness b",
+    "url": "https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home",
+    "apply_url": "https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home",
+    "posted_at": "2026-12-23T02:53:48+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Philippines only",
+    "salary_text": "",
+    "seniority": "Senior",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:51.710599+00:00"
+  },
+  {
+    "id": "b8abf607be903e2e",
+    "title": "Advanced Support Specialist - Payments, Thailand",
+    "company": "Cloudbeds",
+    "location": "Thailand",
+    "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: As an Advanced Support Coach for Payments , you’ll be the go-to expert for CB Pay issues for our hoteliers in Thailand: chargebacks, payouts, disputes, and reconciliation, the kind of cases where real money, and real trust, are on the line. You won't just be reactive: you'll also help hoteliers get set up for success with payments from day one through proactive onboarding and enablement. You'll be a product advocate too, feeding what you learn from real payment issues back to our product team so the next customer doesn't hit the same wall. This role sits at the intersection of hospitality, fintech, and genuine customer care, and you'll need to be comfortable working through incomplete information to get to the right answer. Our Advanced Support Team: Our Advanced Support team takes on the CB Pay issues that need real depth: the chargebacks, the reconciliation questions, the disputes that require someone who actually understands how payments work. We care as much about preventing the next issue as solving the current one, and we bring the same hospitality mindset to a payments conversation that the rest of Cloudbeds brings to a front desk. What You Bring to the Team: Serve as the advanced point of contact for CB Pay issues, including chargebacks, payouts, disputes, and reconciliation, where the financial and reputational stakes are real Proactively support hoteliers through payments onboarding and enablement, not just reactive troubleshooting Investigate and resolve complex payment issues, working through incomplete or unclear information to get to the right answer Act as a product advocate, feeding what you learn from real payment issues back to Product and Engineering Educate customers on payments best practices to reduce future disputes and chargebacks Track and report on case outcomes and payments-related trends What Sets You Up for Success: Hospitality operations experience, ideally with a track record of growth in the role A few years of experience in payments or fintech Comfortable working with numbers and reporting Strong problem-solving skills, able to dig deep into complex, technical payment issues Excellent written and verbal communication skills Fluent in Thai and English, spoken and written, able to support hoteliers on calls and in writing in both languages Bonus Skills to Stand Out: Familiarity with Thai payment methods (for example PromptPay QR) and local card and bank settlement Work Authorization: Please note that applicants must be currently authorized to work in the location where the position is located without requiring visa sponsorship. At this time, Cloudbeds is unable to provide sponsorsh",
+    "url": "https://jobicy.com/jobs/170560-advanced-support-specialist-payments-thailand-2",
+    "apply_url": "https://jobicy.com/jobs/170560-advanced-support-specialist-payments-thailand-2",
+    "posted_at": "2026-12-23T02:49:18+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Thailand only",
+    "salary_text": "",
+    "seniority": "Any",
+    "tags": [
+      "Technical Support"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:51.996706+00:00"
+  },
+  {
+    "id": "12e5c670bb75e06e",
+    "title": "In-House CRA II (Mexico)",
+    "company": "Precision Medicine Group",
+    "location": "Mexico",
+    "description": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile and Peru , and we’re looking for an experienced In-house CRA II to help build the foundation of this new regional function in Mexico ! The In-house CRA II provides overall support to study sites and clinical project teams engaged in clinical research studies. You will adhere to applicable protocols, standard operating procedures (SOPs) and all applicable guidelines and regulatory requirements (e.g., International Council for Harmonization (ICH), Good Clinical Practice (GCP), and country/region-specific regulations). Acts as point of contact for study sites. The In-house CRA ll is a solid team member who can execute all core responsibilities consistently across several studies using independent judgment and critical thinking. Individual works independently as study team member with minimum support in complex activities. Essential functions of the job included but not limited to: Assist with the investigator recruitment activities utilizing phone scripts, questionnaires, study site materials and other tools for use in evaluating investigative sites May assist in identifying study sites by performing site feasibility and recruitment tasks, e.g., completing, disseminating, and reviewing responses to site recruitment questionnaires Schedules internal and external meetings as required Prepares Investigator Site Files including distribution to study sites (electronically or physically), coordination with shipping vendor, if required Performs ongoing essential document collection and review, maintenance, and close-out activities, organizing and maintaining site level data in the trial master file (TMF) under general supervision ensuring that sponsor and investigator obligations are being met and are compliant with ICH/GCP guidelines and applicable local regulations Assist with set ups and maintains site-related data in applicable clinical systems according to procedures and guidelines Utilizes the Clinical Trial Management System (CTMS) to ensure milestones and activities are accurately tracked Acts as site contact/liaison for study and site management issues including addressing questions, assists with managing study supplies, and may support offsite central monitoring activities. Escalates issues and risks as needed Ensures timely and complete data entry by site in EDC or any other system that requires data entry Sends email blasts/newsletter, updates, and updated study core documents to study site personnel Assists in providing logistics support in samples management and tracking, where applicable and in study supply management Supports investigators and investigative staff in fulfilling obligations regarding local submissions according to local regulatory and Institution Review Board (IRB)/Independent Ethics Committee (IEC) requirements Assists in data review inclusive of site level data review, resolutions provided by sites to queries, facilitates database closure and freezing procedures as per study plans Assist with study tracking via the CTMS, Study specific trackers or sponsor designated system to ensure that the study reporting is current, accurate and complete Documents site and Sponsor contact and study interactions in a timely and professional manner Assist in remote review of the electronical Investigator Site File, where applicable Assists with Investigational Product accountability, where applicable Consults with project team members regarding study site issues Pr",
+    "url": "https://jobicy.com/jobs/170537-in-house-cra-ii-mexico-2",
+    "apply_url": "https://jobicy.com/jobs/170537-in-house-cra-ii-mexico-2",
+    "posted_at": "2026-12-23T02:45:56+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Mexico only",
+    "salary_text": "",
+    "seniority": "Senior",
+    "tags": [
+      "Healthcare & Medical"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:52.203221+00:00"
+  },
+  {
+    "id": "4c00fad18f6101be",
+    "title": "Advanced Support Coach - Thailand",
+    "company": "Cloudbeds",
+    "location": "Thailand",
+    "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: As an Advanced Support Coach/Specialist , you’ll be a hands-on technical resolver within Advanced Support, our specialist resolver group. You’ll resolve complex customer integrations and product issues and share what you learn to help Tier 1 colleagues build their technical confidence. Alongside troubleshooting in your area of specialism, you’ll contribute to Integrations Success, a team-wide focus on supporting customers across Cloudbeds’ growing network of partner connections (distribution, revenue management, guest experience, operations and point of sale), engaging from the moment a partner is certified rather than meeting it for the first time in a support ticket. Your hospitality background lets you read the business impact behind a technical failure, so you can drive resolution with urgency, expertise and empathy. Our Advanced Support Team: Advanced Support is Cloudbeds’ specialist resolver group for complex integrations and product issues, supporting Tier 1 colleagues and working closely with Product, Engineering, Customer Success Operations, Training & Enablement and Onboarding. Each specialist owns a product area and builds additional badges over time, so the team stays resilient. We measure ourselves on investigation quality as well as customer outcomes. What You Bring to the Team: Resolve complex technical and integration failures as a hands-on resolver, managing high-priority engagements from first investigation to resolution, and handle complex activation, configuration, and routine integration maintenance directly to minimize escalations to Product or Engineering. Build deep working knowledge of Cloudbeds’ partner ecosystem (distribution, including OTAs and channel managers; revenue management; guest experience; operations, such as PMS, door locks and financial services; point of sale; CRS; and sales & catering), and once a new partner is signed, take part in testing and documentation before launch. Advocate for customers on critical integration and product failures, pulling in expertise from across Cloudbeds to protect and restore connectivity for strategic accounts, and proactively call customers or use other high-touch channels for complex, sensitive issues. Support Tier 1 agents and colleagues across Support, Onboarding, Account Managers and Customer Growth by answering technical questions, explaining root causes and flagging knowledge gaps, helping Customer Success Operations, Training & Enablement and Onboarding build and update technical training materials, and taking part in peer quality reviews and coaching, giving and receiving feedback. Use Cloudbeds’ AI support tools (QA scoring, triag",
+    "url": "https://jobicy.com/jobs/170525-advanced-support-coach-thailand-2",
+    "apply_url": "https://jobicy.com/jobs/170525-advanced-support-coach-thailand-2",
+    "posted_at": "2026-12-23T02:44:26+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Thailand only",
+    "salary_text": "",
+    "seniority": "Any",
+    "tags": [
+      "Technical Support"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:52.276405+00:00"
+  },
+  {
+    "id": "5a7019bd213ea0fa",
+    "title": "Global Lead Agronomist",
+    "company": "Finagra",
+    "location": "Remote",
+    "description": "About FinAgra FinAgra is building a new model for commercial agriculture in emerging markets. We combine financing, agronomy, technology and farm operations to turn underperforming farmland into professionally managed, productive farming businesses. We’re looking for a Global Lead Agronomist to own the agronomic foundation behind how every FinAgra farm is run. The Role The Lead Agronomist will set the agronomic standards, growing protocols and best practices used across FinAgra’s farms. We’re looking for an agronomist who has spent their career growing crops on commercial farms, not just advising them. You’ve been accountable for yield, quality and cost across real seasons. You know what changes when a protocol moves from a trial plot to hundreds of hectares, and you’ve chosen which new varieties, inputs, equipment and practices were worth adopting on the farms you ran. You might have done this as a farm or estate agronomist, a production manager on a large commercial operation, or in the field for an agribusiness. You’ll take that experience, along with sound agronomic science, and turn it into practical systems that our teams can run the same way across many farms and countries. You’ll also help build and lead FinAgra’s agronomy team: recruiting strong agronomists in our markets, and managing and developing them. What You’ll Do Write and keep improving FinAgra’s crop-growing SOPs and production protocols, based on what works in the field. Lead land selection, crop selection and the development of operational farm plans. Set agronomic best practice across crop planning, variety selection, nutrition, irrigation, crop protection and harvest. Judge which new varieties, inputs, equipment and practices will really improve yield, quality, cost or reliability on our farms, and which won’t. Design and supervise on-farm trials and validation before any new approach is rolled out at scale. Work with seed, fertiliser, crop-protection, irrigation and technology suppliers to choose the best solutions for our farms and bring them into our operations. Turn your agronomic know-how into clear, repeatable decision rules and workflows that can be built into FinAgra’s digital platform. Take an active part in recruiting the agronomy team: defining profiles, interviewing and assessing candidates, and choosing the right people for each market. Manage, coach and develop agronomists across FinAgra’s markets, set clear standards and expectations, and build a team that works to one shared approach. Be the go-to person for local agronomy teams on hard technical calls, and adjust protocols based on how crops perform. Build a structured knowledge base of agronomic standards, lessons learned and best practice across FinAgra’s markets. What We’re Looking For A degree in agronomy, crop science, plant science or a related field. Significant hands-on experience in commercial farming: managing crop production on working farms, with responsibility for yield, quality and cost. Proven managerial experience: leading agronomy or farm teams, including hiring, training and managing people, ideally across several sites or countries. A track record of bringing new varieties, inputs, technologies or practices into farm operations and making them work at scale. A strong grasp of how agronomic research turns into practical, scalable growing practice. Experience designing field trials, interpreting field data and making evidence-based agronomic decisions. The ability to find and attr",
+    "url": "https://www.arbeitnow.nl/jobs/companies/finagra/remote-global-lead-agronomist-374782",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/finagra/remote-global-lead-agronomist-374782",
+    "posted_at": "2026-12-22T18:40:17+00:00",
+    "employment_type": "['Full Time']",
+    "remote_status": "yes",
+    "remote_scope": "Remote",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Agronomy"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:46.710510+00:00"
   },
   {
     "id": "0d15f0c35a4ccd40",
     "title": "Financial Services Specialist (m/w/d)",
     "company": "1KOMMA5˚",
     "location": "Berlin",
-    "description": "1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien. Du willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen. Deine Position Ansprechperson für Rückfragen von Vertrieb, Auftragsmanagement und Kundschaft zu den Ratenkaufverträgen Ordnungsgemäße Abwicklung des Loan Managements inklusive Prüfung und Nachverfolgung der relevanten Unterlagen Durchführung von Kreditwürdigkeitsprüfungen anhand eingereichter Nachweise Verwaltung von Ratenkaufverträgen vom SEPA-Mandat bis zur Schlussrechnung Unterstützung beim Portfoliomanagement sowie Aufbereitung relevanter Daten fürs Reporting Optimierung interner Prozesse rund um die Finanzierungen zur Steigerung der Effizienz Unterstützung des strategisch wichtigen Projekts Ratenkauf und Sicherstellung reibungsloser Finanzierungsabläufe Dein Profil Du hast eine abgeschlossene kaufmännische Ausbildung, idealerweise als Bankkauffrau oder Bankkaufmann Du bringst erste berufliche Erfahrung mit, gern im Umfeld von Finanzierung, Banken, Versicherungen oder Verwaltung Du hast ein g rundlegendes Verständnis für Finanzierungsprodukte sowie eine Zahlenaffinität Hohe Serviceorientierung und Freude am direkten Kontakt mit Kolleginnen und Kollegen sowie mit Kundinnen und Kunden, verbunden mit einem professionellen und lösungsorientierten Auftreten Schnelle Auffassungsgabe und die Fähigkeit, dich effizient in neue Tools, Systeme und Prozesse einzuarbeiten Selbstständige, strukturierte und zuverlässige Arbeitsweise mit einem hohen Maß an Eigenverantwortung Sehr gute Deutschkenntnisse in Wort und Schrift Du kannst uns ab April 2027 unterstützen Benefits Du hast die Möglichkeit in unseren brandneuen Büros in der Hamburger Innenstadt, Berlin & München zu arbeiten oder remote Nutze dein technisches Equipment auch abseits der Arbeit in deiner Freizeit Du bist Teil eines schnell wachsenden Unternehmens mit viel Entwicklungspotenzi al , wo du eigenständig etwas aufbauen kannst und deinen Impact spürst Bewege dich in flachen Hierarchien , übernimm schon während deiner Einarbeitung Verantwortung und arbeite direkt mit Teilen des Managements zusammen Mit deiner Arbeit unterstützt du den Megatrend “Energie- und Mobilitätswende” und leistest einen konkreten Beitrag zum nachhaltigen Umbau unserer Energie-Infrastruktur Sei aktiv und nutze das Angebot von über 7.600 Sportpartnern mit dem EGYM-Wellpass Ob Citybike oder E-Bike – mit unserem Jobrad-Leasing bleibst du flexibel und bist umweltfreundlich unterwegs Profitiere von Benefits & Rabatten durch Futurebens Find Jobs in Germany on Arbeitnow",
+    "description": "1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien. Du willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen. Deine Position Ansprechperson für Rückfragen von Vertrieb, Auftragsmanagement und Kundschaft zu den Ratenkaufverträgen Ordnungsgemäße Abwicklung des Loan Managements inklusive Prüfung und Nachverfolgung der relevanten Unterlagen Durchführung von Kreditwürdigkeitsprüfungen anhand eingereichter Nachweise Verwaltung von Ratenkaufverträgen vom SEPA-Mandat bis zur Schlussrechnung Unterstützung beim Portfoliomanagement sowie Aufbereitung relevanter Daten fürs Reporting Optimierung interner Prozesse rund um die Finanzierungen zur Steigerung der Effizienz Unterstützung des strategisch wichtigen Projekts Ratenkauf und Sicherstellung reibungsloser Finanzierungsabläufe Dein Profil Du hast eine abgeschlossene kaufmännische Ausbildung, idealerweise als Bankkauffrau oder Bankkaufmann Du bringst erste berufliche Erfahrung mit, gern im Umfeld von Finanzierung, Banken, Versicherungen oder Verwaltung Du hast ein g rundlegendes Verständnis für Finanzierungsprodukte sowie eine Zahlenaffinität Hohe Serviceorientierung und Freude am direkten Kontakt mit Kolleginnen und Kollegen sowie mit Kundinnen und Kunden, verbunden mit einem professionellen und lösungsorientierten Auftreten Schnelle Auffassungsgabe und die Fähigkeit, dich effizient in neue Tools, Systeme und Prozesse einzuarbeiten Selbstständige, strukturierte und zuverlässige Arbeitsweise mit einem hohen Maß an Eigenverantwortung Sehr gute Deutschkenntnisse in Wort und Schrift Du kannst uns ab April 2027 unterstützen Benefits Du hast die Möglichkeit in unseren brandneuen Büros in der Hamburger Innenstadt, Berlin & München zu arbeiten oder remote Nutze dein technisches Equipment auch abseits der Arbeit in deiner Freizeit Du bist Teil eines schnell wachsenden Unternehmens mit viel Entwicklungspotenzi al , wo du eigenständig etwas aufbauen kannst und deinen Impact spürst Bewege dich in flachen Hierarchien , übernimm schon während deiner Einarbeitung Verantwortung und arbeite direkt mit Teilen des Managements zusammen Mit deiner Arbeit unterstützt du den Megatrend “Energie- und Mobilitätswende” und leistest einen konkreten Beitrag zum nachhaltigen Umbau unserer Energie-Infrastruktur Sei aktiv und nutze das Angebot von über 7.600 Sportpartnern mit dem EGYM-Wellpass Ob Citybike oder E-Bike – mit unserem Jobrad-Leasing bleibst du flexibel und bist umweltfreundlich unterwegs Profitiere von Benefits & Rabatten durch Futurebens Find more English Speaking Jobs in Germany on Arbeitnow",
     "url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480",
     "posted_at": "2026-12-22T16:30:48+00:00",
@@ -424,51 +739,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:54:55.322928+00:00"
-  },
-  {
-    "id": "a7af2068fc546bc0",
-    "title": "Workday Functional Consultant - Paradox",
-    "company": "Kognitiv Inc.",
-    "location": "India",
-    "description": "At Kognitiv Inc. , we’re redefining what it means to be a Workday partner. As one of the fastest-growing companies in the ecosystem, we bring deep expertise, innovative thinking, and a people-first mindset to everything we do. We’re not just building better Workday solutions—we’re building a company where talented people thrive. Ready to do your best work? Join us. This is a true hands-on role focused on the implementation side of Workday Paradox. You’ll own the build end-to-end—configuring conversational AI flows, automating scheduling and screening, and making sure everything connects smoothly with Workday Recruiting. At Kognitiv, our team moves fast without heavy layers of bureaucracy, and we really value practitioners who genuinely enjoy being in the weeds solving real problems rather than just overseeing from the sidelines. Kognitiv is an Equal Opportunity Employer: All applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances. Kognitiv will consider for employment qualified applicants with arrest or conviction records in a manner consistent with the requirements of the law, including any applicable fair chance law. Work Authorization: Applicants for employment in the country in which they are applying (Employing Country) must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the Employing Country and with Kognitiv. Recruitment Fraud Alert: Kognitiv Inc. will only contact job applicants via official email addresses ending in @kognitivinc.com or through our official Workday candidate portal. While our team may occasionally reach out by phone during the recruitment process, we will never ask candidates for money, banking details, or sensitive personal information as a condition of employment. Please ensure you are communicating through our official channels. Candidates who are currently employed by a client of Kognitiv or an affiliated Kognitiv business may not be eligible for consideration. Estimated Application Deadline This job postings' application deadline is an estimate, but ultimately the fill date is flexible and the job will remain open until filled. Any updates on deadlines will be communicated through this job posting. 2027-02-05 Originally posted on Himalayas",
-    "url": "https://himalayas.app/companies/kognitiv-inc/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fkognitiv-inc%2Fjobs%2Fworkday-functional-consultant-paradox",
-    "apply_url": "https://himalayas.app/companies/kognitiv-inc/jobs/workday-functional-consultant-paradox?utm_source=api",
-    "posted_at": "2026-12-22T16:57:47+00:00",
-    "employment_type": "Full Time",
-    "remote_status": "yes",
-    "remote_scope": "India only",
-    "salary_text": "",
-    "seniority": "['Mid-level']",
-    "tags": [
-      "Workday-Consultant",
-      "HRIS-Consultant",
-      "Functional-Consultant",
-      "HR-Systems-Consultant"
-    ],
-    "source": "Himalayas",
-    "source_credit_url": "https://himalayas.app/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "India / worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:02.693045+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:47.183879+00:00"
   },
   {
     "id": "5de21bb9d86e762c",
@@ -507,15 +779,15 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "non-INR or ambiguous",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:04.729604+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:52.844031+00:00"
   },
   {
     "id": "e54ecb94c528caa2",
     "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
     "company": "IQ Plus AG",
     "location": "Winterthur",
-    "description": "Für unseren Kunden suchen wir einen erfahrenen ICT Test Engineer zur Unterstützung eines bestehenden interdisziplinären BizDevOps-Teams im Bereich der Weiterentwicklung einer Applikation zur Auftragsplanung und Ressourcendisposition. Die Produktentwicklung erfolgt nach dem Scaled Agile Framework (SAFe). Zu Ihren Aufgaben gehören die Planung, Vorbereitung und Durchführung manueller Tests sowie die Erstellung, Pflege und Ausführung von Regressionstests. Sie identifizieren, dokumentieren und verfolgen Fehler in Jira bis zu deren Behebung. In enger Zusammenarbeit mit dem BizDevOps-Team klären Sie Anforderungen, Testdaten und Abnahmekriterien. Weiter führen Sie explorative Tests durch, erstellen Testfälle auf Basis von User Stories und wirken bei der kontinuierlichen Optimierung der Testprozesse und Testdokumentation mit. Der Einsatz erfolgt mit einem Pensum von 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich. Der fixe Teamtag vor Ort ist jeweils am Donnerstag. Muss-Kriterien: Mehrjährige Erfahrung in der Durchführung manueller Tests und Regressionstests Sicherer Umgang mit Test- und Issue-Management-Tools (z. B. Jira, Xray) Erfahrung in der Erstellung und Pflege von Testfällen und Testdokumentationen Erfahrung in der Durchführung von End-to-End-Tests (E2E), auch disziplinübergreifend Erfahrung mit Exploratory Testing und reproduzierbarer Fehleranalyse Gute Kenntnisse agiler Methoden (SAFe) und Erfahrung in der Zusammenarbeit in agilen Teams Ausgeprägte analytische Fähigkeiten, hohe Qualitätsorientierung sowie selbstständige und zuverlässige Arbeitsweise Sehr gute Deutschkenntnisse in Wort und Schrift (mindestens Niveau C1) Soll-Kriterien: Branchenkenntnisse im Bahnumfeld Erfahrung mit Testautomatisierungs-Frameworks (z. B. ECT) zur Unterstützung von Regressionstests Kenntnisse im Schnittstellentesting (API, Kafka) Erfahrung im Testing mobiler Applikationen (iOS/Android) Erfahrung in der Durchführung von Schulungen und Know-how-Transfers sowie in der proaktiven Optimierung von Testprozessen Find Jobs in Switzerland on Arbeitnow",
+    "description": "Für unseren Kunden suchen wir einen erfahrenen ICT Test Engineer zur Unterstützung eines bestehenden interdisziplinären BizDevOps-Teams im Bereich der Weiterentwicklung einer Applikation zur Auftragsplanung und Ressourcendisposition. Die Produktentwicklung erfolgt nach dem Scaled Agile Framework (SAFe). Zu Ihren Aufgaben gehören die Planung, Vorbereitung und Durchführung manueller Tests sowie die Erstellung, Pflege und Ausführung von Regressionstests. Sie identifizieren, dokumentieren und verfolgen Fehler in Jira bis zu deren Behebung. In enger Zusammenarbeit mit dem BizDevOps-Team klären Sie Anforderungen, Testdaten und Abnahmekriterien. Weiter führen Sie explorative Tests durch, erstellen Testfälle auf Basis von User Stories und wirken bei der kontinuierlichen Optimierung der Testprozesse und Testdokumentation mit. Der Einsatz erfolgt mit einem Pensum von 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich. Der fixe Teamtag vor Ort ist jeweils am Donnerstag. Muss-Kriterien: Mehrjährige Erfahrung in der Durchführung manueller Tests und Regressionstests Sicherer Umgang mit Test- und Issue-Management-Tools (z. B. Jira, Xray) Erfahrung in der Erstellung und Pflege von Testfällen und Testdokumentationen Erfahrung in der Durchführung von End-to-End-Tests (E2E), auch disziplinübergreifend Erfahrung mit Exploratory Testing und reproduzierbarer Fehleranalyse Gute Kenntnisse agiler Methoden (SAFe) und Erfahrung in der Zusammenarbeit in agilen Teams Ausgeprägte analytische Fähigkeiten, hohe Qualitätsorientierung sowie selbstständige und zuverlässige Arbeitsweise Sehr gute Deutschkenntnisse in Wort und Schrift (mindestens Niveau C1) Soll-Kriterien: Branchenkenntnisse im Bahnumfeld Erfahrung mit Testautomatisierungs-Frameworks (z. B. ECT) zur Unterstützung von Regressionstests Kenntnisse im Schnittstellentesting (API, Kafka) Erfahrung im Testing mobiler Applikationen (iOS/Android) Erfahrung in der Durchführung von Schulungen und Know-how-Transfers sowie in der proaktiven Optimierung von Testprozessen Find more English Speaking Jobs in Switzerland on Arbeitnow",
     "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
     "posted_at": "2026-12-21T18:30:57+00:00",
@@ -553,25 +825,108 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T17:54:58.250840+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2026-12-23T08:54:49.217192+00:00"
   },
   {
-    "id": "dbe46f3066b32de7",
-    "title": "Staff Site Reliability Engineer",
-    "company": "Ping Identity",
+    "id": "4a309328f2ea168b",
+    "title": "Customer Success Manager - Southwest Europe",
+    "company": "Trackman A/S",
+    "location": "Remote job",
+    "description": "Do you have a passion for managing customer success and satisfaction? And do you thrive by working closely with customers on site at their facilities? Then, we can offer you an exciting opportunity in this position. At Trackman we are growing, as we are constantly striving to further develop our market leading sport tracking solutions. This is why we are looking for an experienced and highly motivated, Customer Success Manager for our Golf Driving Range & Commercial Indoor customers in Southwest Europe. Are you our new Customer Success Manager for Trackman Golf? You will work closely with the global product owner for Range, Indoor Golf, sales representatives, marketing team, and customers. Your main responsibilities will be to (1) assist our commercial customers in planning and execution of successfully launch & operations (2) ensure that all on site staff are fully educated on the use of the software, and Administrative Tools. (3) Build our community of operators through regular events and workshops What will you be doing? Your main purpose is to ensure that all existing Trackman owners are successful in how they use and leverage our product Activities should include but not be limited to: Conduct regular meetings and updates to share latest information and with owners and staff at each venue On-going email/phone communication to customers with software updates and other key information Train customers after the venue has been installed on all aspects of the Trackman product Support customers in hosting successful launch events as well as ongoing initiatives to increase footfall, revenue and overall engagement. Help customers with Marketing Material and initiatives both at the time of launch and on an on-going basis Arrange regional events, where facility owners can meet and network to share best practices and develop the community of operators Collate success stories and feedback from venues to support future sales Lead the referral program for operators to recommend future venues What are we looking for? Fluency in English and either French or Spanish is required. Experience with golf is essential. Relevant sales, marketing or customer facing support experience, ideally in Golf or Sports related business. Experience working in a customer facing role, preferably on-site. Experience in international companies and/or golf sector. Ability to analyze problems and provides well thought through solutions. Hands-on, self-driven, opportunity-seeking, respected and responsible person. Operational/hands-on, as well as strategic mindset. Strong growth ambitions, holds an entrepreneurial mindset. Works independently, but is also a team player who shares feedback and helps when required. Willingness to work \"Out of hours\" on weekends and evenings when necessary. Domestic travel required, 60%-75% of time on-site at customers. Occasional international travel required. Trustworthy, charismatic, quick thinking with a problem solver attitude We offer: A competitive compensation and performance bonus package. 80% fixed 20% bonus related salary The chance to work with a dynamic and global team. The opportunity to make a major impact in a company on the leading edge of technology, data, and sports. Travel expenses at local rates Requirements: Home/office in France or Spain. Driver's License and access to own vehicle (expenses paid) Join the home of a powerful sports brand and a one-of-a-kind technology Our proprietary technology is based on expert knowled",
+    "url": "https://www.arbeitnow.fr/jobs/companies/trackman-as/remote-customer-success-manager-southwest-europe-france-83745",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/trackman-as/remote-customer-success-manager-southwest-europe-france-83745",
+    "posted_at": "2026-12-23T03:31:46+00:00",
+    "employment_type": "['Experienced', 'fulltime fixed term']",
+    "remote_status": "yes",
+    "remote_scope": "Remote job",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Sales / Business Dev.",
+      "Remote"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 25,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:45.725631+00:00"
+  },
+  {
+    "id": "ea04710ff0dfc71e",
+    "title": "Marketing Manager (m/w/d) – Performance Marketing, E-Commerce & Content",
+    "company": "JayKay GmbH",
+    "location": "Berlin",
+    "description": "Über JAYKAY JayKay ist ein innovatives E-Mobility-Unternehmen mit Sitz in Kressbronn am Bodensee und Teil des Portfolios der Summiteer. Mit unseren elektrischen Antriebslösungen schaffen wir neue Möglichkeiten im Bereich Mikromobilität und Wassersport. Nach dem erfolgreichen Aufbau der Serienproduktion unserer E-Finne und einem starken Wachstum von über 100 % im vergangenen Jahr steht nun die nächste Phase im Fokus: der Ausbau internationaler Vertriebskanäle, die Skalierung unseres E-Commerce-Geschäfts sowie der Aufbau eines globalen Partnernetzwerks. Deine Aufgaben Steuerung und Optimierung unserer Performance-Kanäle (Google, Meta, Amazon) mit klarem Fokus auf ROAS und Skalierbarkeit Kontinuierliche Weiterentwicklung von Website und Webshop (SEO, Content, Conversion-Rate und Performance) Konzeption, Organisation und Umsetzung unserer Messeauftritte – vom Standkonzept über das Material bis zur Begleitung vor Ort Auswahl, Briefing und Steuerung von Content-Creatorn zur gezielten Performance-Steuerung Erstellung zielgruppengerechter Inhalte für Social Media, Blog, Website und Presse Pflege unserer Social-Media-Kanäle inklusive aktivem Community-Management Weiterentwicklung von Produkt- und Informationsinhalten, um Kundenfragen proaktiv zu beantworten und Supportanfragen zu reduzieren Entwicklung von Marketingmaterialien für B2B-Kunden, Händler und Partner Planung, Umsetzung und Auswertung von Newslettern und E-Mail-Kampagnen für Endkunden (B2C) sowie Händler (B2B) Dein Profil • Mehrjährige Erfahrung im Online- oder Performance-Marketing, idealerweise im E-Commerce- oder Start-up-Umfeld • Nachweisbare Erfolge in der Steuerung von Kampagnen auf Google, Meta und Amazon mit Blick auf ROAS und Wirtschaftlichkeit • Fundierte Kenntnisse in SEO und in der Conversion-Optimierung von Webshops, idealerweise mit Shopify • Erfahrung in der Zusammenarbeit mit Content-Creatorn sowie im Social-Media-Management • Routine in der Organisation von Messen oder Events sowie Bereitschaft zu gelegentlichen Dienstreisen • Sicheres Gespür für Sprache, Tonalität und Content für unterschiedliche Zielgruppen – vom Endkunden bis zum Fachhändler • Strukturierte, datenbasierte Arbeitsweise und unternehmerisches Denken • Ausgeprägte Hands-on-Mentalität und Freude daran, in einem kleinen Team Verantwortung zu übernehmen • Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift (insbesondere für den Aufbau des US-Shops) • Begeisterung für innovative E-Mobility-, Outdoor- oder Wassersportprodukte Warum Wir? • Unbefristete Festanstellung in Vollzeit – vor Ort in Kressbronn, hybrid oder komplett remote • Attraktives Fixgehalt plus leistungsabhängiger Bonus • 30 Urlaubstage pro Jahr • Viel Gestaltungsspielraum: Du verantwortest unser Marketing eigenständig und siehst direkt den Erfolg deiner Arbeit • Die Chance, den Markteintritt in den USA aktiv mit aufzubauen • Enge Zusammenarbeit mit erfahrenen Unternehmern und Investoren • Ein motiviertes Team mit echter Leidenschaft für Innovation und Wachstum Find Jobs in Germany on Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/jaykay-gmbh/marketing-manager-performance-marketing-e-commerce-content-berlin-392485",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/jaykay-gmbh/marketing-manager-performance-marketing-e-commerce-content-berlin-392485",
+    "posted_at": "2026-12-22T17:30:40+00:00",
+    "employment_type": "['Unbefristeter arbeitsvertrag', 'teamleitung']",
+    "remote_status": "yes",
+    "remote_scope": "Berlin",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Remote",
+      "Online Marketing"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 25,
+    "eligibility": "review",
+    "reasons": [
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:47.106361+00:00"
+  },
+  {
+    "id": "7f88310f1ef9486a",
+    "title": "Tax Advisory AI Solutions Specialist",
+    "company": "Thomson Reuters",
     "location": "Remote; geographic scope to verify",
-    "description": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture. We champion every identity. One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work. We're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management. As a Staff Site Reliability Engineer at Ping, you will be involved in every facet of our cloud-based services. You will establish solutions for building, deploying, and maintaining the infrastructure of one of the largest identity platforms in the world. In this role, you will focus on building and supporting FedRAMP-authorized cloud environments. You will ensure our platform maintains a robust security posture compliant with NIST SP 800-53 Rev. 5 control frameworks and FedRAMP 20x baselines to meet the rigorous security, availability, and compliance requirements of our US Federal customers. You Will Lead complex, multi-phase reliability and platform initiatives across AIC teams, from problem definition and technical design through implementation, rollout, and adoption Manage, harden, and operate high-availability cloud infrastructure aligned with NIST SP 800-53 Rev. 5 controls and FedRAMP 20x standards Shape how our mission-critical enterprise software solutions are developed and deployed using optimized and automated CI/CD pipelines that ensure high-quality products Implement and automate continuous monitoring (ConMon) workflows, including vulnerability scanning, log aggregation, and real-time security analytics to meet monthly federal reporting requirements Help design, build, and support cloud infrastructure and security technologies that offer resiliency, observability, and optimized cost Enforce strict Access Control (AC) and Identification/Authentication (IA) protocols, including Multi-Factor Authentication (MFA) and the principle of least privilege across all cloud boundaries Communicate proactively and effectively with different kinds of audiences across the company Collaborate with Third Party Assessment Organizations (3PAOs) and internal compliance teams to provide evidence for audits and resolve Plan of Action and Milestones (POA&M) items Develop and test Contingency Plans and Disaster Recovery (DR) protocols to ensure system availability meets federal high-impact thresholds Participate in an on-call rotation for maintenance of the cloud solutions You Have Experience in scalable, distributed systems architecture, including designing changes across component boundaries and planning safe production rollouts Direct experience building or operating in a FedRAMP ",
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "apply_url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "posted_at": "2026-12-22T04:00:08+00:00",
+    "description": "Headquarters: United States of America, Eagan, Minnesota Tax Advisory AI Solutions Specialist Job Description: Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business partners to their clients. We are seeking a passionate tax professional who is excited about staying at the forefront of both tax developments and shaping the future of tax advisory technology. As an AI Solutions Specialist, you will apply your tax advisory experience and expertise in a new way - to design and refine the prompts, workflows, and evaluation frameworks that power our AI advisory products, rigorously test AI outputs against real-world tax scenarios, and partner directly with engineers and data scientists to improve model performance. You will combine deep technical tax expertise with a builder's mindset for AI systems. Key Responsibilities: In this opportunity, you will: Design, test, and refine the delivery of guided tax advisory workflows, planning strategies, and conversational features, ensuring outputs are technically accurate, compliant, and client-appropriate. Create and maintain comprehensive, value-added tax advisory content optimized for both human readability and AI interpretation. Rigorously evaluate AI-generated outputs — grading against test cases, identifying systemic errors (calculation bugs, sourcing gaps, logic flaws), and producing clear, evidence-based findings reports. Partner closely with engineers and data scientists to troubleshoot model behavior, propose prompt or workflow improvements, and provide structured feedback on AI system performance. Build and maintain evaluation frameworks, test case trackers, and scalable QA processes. Collaborate with product managers and cross-functional stakeholders to shape the roadmap for AI-powered tax advisory features. Required Qualifications: You're a fit for the role if your background includes: CPA certification and/or law degree with LL.M in Taxation Minimum of 5+ years of focused experience in tax advisory and compliance, including complex, high-stakes engagements Strong technical tax knowledge and experience with complex planning topics, with the ability to translate that expertise into clear instructions for AI systems Strong technical writing skills, with the ability to communicate intricate tax concepts clearly and concisely for both human and AI audiences Experience using AI tools Strong analytical skills and attention to detail, with the ability to evaluate outputs systematically and identify root-cause issues Ability to prioritize tasks, manage multiple projects, and work independently in a fast-paced, agile environment Excellent interpersonal and communication skills, with a proven track record of collaboration across technical and non-technical teams Comfort with ambiguity and shifting requirements, and the ability to push forward with incomplete information Preferred Qualifications: Prior exposure to AI evaluation and/or QA methodologies Experience working directly with engineering or data science teams #LI-DS4 What’s in it For You? Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employ",
+    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "posted_at": "2026-12-22T23:20:21+00:00",
     "employment_type": "",
     "remote_status": "yes",
     "remote_scope": "Geographic eligibility must be checked on original listing",
     "salary_text": "",
     "seniority": "",
     "tags": [
-      "DevOps and Sysadmin"
+      "Product"
     ],
     "source": "We Work Remotely",
     "source_credit_url": "https://weworkremotely.com/",
@@ -594,8 +949,49 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:07.434194+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:53.361825+00:00"
+  },
+  {
+    "id": "7ca23ed587f4efed",
+    "title": "Digital Product Manager - Site UX (Remote)",
+    "company": "CrowdStrike",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: Digital Product is CrowdStrike's product team for crowdstrike.com — owning the site's roadmap, point of view, and end-to-end experience from awareness to action. This is a net new role on the digital product team to own the foundation of the site experience: the design system, taxonomy, information architecture, and visual identity that shape how every visitor experiences crowdstrike.com. This role partners directly with UX Design, Brand, Content & Strategy Operations, AIO/SEO, Engineering, Digital PLG, and Digital Intelligence, and reports to the Director, Digital Product. What You’ll Do: Lead the user experience, design system with UX Design, and corresponding Headless and Core Platform development approach for crowdstrike.com, including: component library, standards, governance, and frameworks ensuring consistent adoption across site teams and alignment with CrowdStrike brand guidelines Lead stakeholder teams and partners to align site taxonomy and information architecture, including navigation, labeling, URL structure, page templates, and content models, so the site is easy for people to navigate and easy for search engines and AI systems to understand and cite Own the site’s visual identity in practice, ensuring the brand is expressed consistently, accessibly, and performantly across every page and template Own ongoing site UX optimization — maintain a prioritized backlog of Site UX work informed by user research, analytics, and experimentation, and continuously improve findability, engagement, and conversion Define and track key performance metrics, such as: Task-completion and navigation findability rates Engagement and conversion rate on key site paths Page performance (e.g., Core Web Vitals) and accessibility (WCAG) compliance Design system adoption and framework reuse Time to publish and time to ship new pages Partner directly with peer digital teams, such as: UX Design and Brand to translate brand strategy into design system standards and site experience Engineering to scope technical feasibility, drive delivery against the roadmap, and keep the design system and platform scalable Content and AIO to ensure taxonomy, IA, an",
+    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "posted_at": "2026-12-22T19:20:21+00:00",
+    "employment_type": "",
+    "remote_status": "yes",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Design"
+    ],
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
+    "score": 25,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:53.426167+00:00"
   },
   {
     "id": "ca2f465d3a6ee1a0",
@@ -642,8 +1038,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T17:54:54.373879+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2026-12-23T08:54:43.492869+00:00"
   },
   {
     "id": "a256d70c49127e11",
@@ -683,49 +1079,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2026-12-22T17:55:07.505559+00:00"
-  },
-  {
-    "id": "c3d545d1acd20d81",
-    "title": "Creator & Social Marketing Manager",
-    "company": "Duolingo",
-    "location": "Asia",
-    "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. Weâre building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. Youâll work with curious, talented people who challenge and support one another, take real ownership and care deeply about the impact of their work. Together, weâre helping millions of people around the world build a lasting learning habit - and having fun along the way. Our mission at Duolingo is to develop the best education in the world and make it universally available. Itâs a big mission, and thatâs where you come in! At Duolingo, youâll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. Youâll have limitless learning opportunities and daily collaborations with world-class minds â while doing work thatâs both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world.Â Read our blog to learn more. About the role... Weâre looking for a Creator & Social Marketing Manager to help make Duolingo part of everyday culture in Korea. Working closely with the Country Marketing Manager, youâll run Duolingoâs social, creator, and community marketing in Korea, from spotting a trend to publishing the post to reporting on what it did. Duolingo moves at the speed of culture, and so will you. Youâll turn Korean trends, memes, and seasonal moments into ideas that feel unmistakably Duolingo, then bring them to life with creators and creative partners. Success means a growing, engaged community in Korea, more people talking about Duolingo, and more new learners downloading the app and starting to learn. Youâll work with the local team in Seoul and with global Social, Brand, Creative, Product Marketing, and Analytics teams in Pittsburgh and New York. ð§ Â You will... Own Duolingo Koreaâs social channels and day-to-day creator management, with clear goals for reach, engagement, and creator growth. Drive new user growth in Korea: plan and run social and creator campaigns and experiments that turn attention into app downloads and new learners, working with the Country Marketing Manager and Growth and Analytics teams. Own creator partnerships in Korea end to end, from established influencers to smaller creators and UGC creators: find and select the right partners, negotiate agreements, write briefs and give feedback, and build long-term relationships that keep execution on time and on brand. Monitor Korean trends, memes, and seasonal moments, and turn them into timely culture moment ideas and content while theyâre still relevant. Plan and execute campaigns and community activations that inspire UGC and get people talking about Duolingo. Work day to day with creative agencies and creators: write briefs, give clear feedback, and keep execution on time and on brand. Make sure everything we put out stays true to Duolingoâs brand, voice, and character lore. Localize global campaigns and product messaging for Korean audiences, and bring Korean insights back to global teams. Measure social and creator performance, from reach and enga",
-    "url": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125",
-    "posted_at": "2026-12-18T02:00:08+00:00",
-    "employment_type": "",
-    "remote_status": "yes",
-    "remote_scope": "Asia",
-    "salary_text": "",
-    "seniority": "",
-    "tags": [
-      "marketing"
-    ],
-    "source": "Remote OK",
-    "source_credit_url": "https://remoteok.com/",
-    "score": 25,
-    "eligibility": "review",
-    "reasons": [
-      "Potential match; review the original posting before applying"
-    ],
-    "flags": [
-      "Full-time status is not explicit",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 4,
-    "screened_at": "2026-12-22T17:54:55.162620+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2026-12-23T08:54:53.591634+00:00"
   },
   {
     "id": "8d2d29ac5d61ab7e",
@@ -765,8 +1120,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 5,
-    "screened_at": "2026-12-22T17:55:06.986506+00:00"
+    "posted_age_days": 6,
+    "screened_at": "2026-12-23T08:54:53.143011+00:00"
   },
   {
     "id": "ab4cd7be56827e4e",
@@ -806,8 +1161,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 5,
-    "screened_at": "2026-12-22T17:55:07.187075+00:00"
+    "posted_age_days": 6,
+    "screened_at": "2026-12-23T08:54:53.314745+00:00"
   },
   {
     "id": "29278f9faf50205c",
@@ -847,8 +1202,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 6,
-    "screened_at": "2026-12-22T17:55:06.732329+00:00"
+    "posted_age_days": 7,
+    "screened_at": "2026-12-23T08:54:52.967946+00:00"
   },
   {
     "id": "e239222bb6229a00",
@@ -888,8 +1243,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2026-12-22T17:55:07.047095+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2026-12-23T08:54:53.189941+00:00"
   },
   {
     "id": "ac138b5fcfed179c",
@@ -929,8 +1284,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 13,
-    "screened_at": "2026-12-22T17:55:07.232978+00:00"
+    "posted_age_days": 14,
+    "screened_at": "2026-12-23T08:54:53.340584+00:00"
   },
   {
     "id": "ca33a2f6a7eb8558",
@@ -970,8 +1325,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 15,
-    "screened_at": "2026-12-22T17:55:07.884805+00:00"
+    "posted_age_days": 16,
+    "screened_at": "2026-12-23T08:54:53.805010+00:00"
   },
   {
     "id": "d449864827139791",
@@ -1003,7 +1358,7 @@
       "Salary is undisclosed or needs currency / pay-period verification",
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
-      "Listing is 56 days old; verify it is still open"
+      "Listing is 57 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1012,8 +1367,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 56,
-    "screened_at": "2026-12-22T17:55:07.145428+00:00"
+    "posted_age_days": 57,
+    "screened_at": "2026-12-23T08:54:53.273076+00:00"
   },
   {
     "id": "951f7b1186af6e5f",
@@ -1045,7 +1400,7 @@
       "Salary is undisclosed or needs currency / pay-period verification",
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
-      "Listing is 62 days old; verify it is still open"
+      "Listing is 63 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1054,8 +1409,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 62,
-    "screened_at": "2026-12-22T17:55:07.152595+00:00"
+    "posted_age_days": 63,
+    "screened_at": "2026-12-23T08:54:53.278465+00:00"
   },
   {
     "id": "bed532bf9a2a6d1c",
@@ -1097,8 +1452,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 2,
-    "screened_at": "2026-12-22T17:54:54.714486+00:00"
+    "posted_age_days": 3,
+    "screened_at": "2026-12-23T08:54:43.844235+00:00"
   },
   {
     "id": "b1dad7f6ff8a0d41",
@@ -1140,8 +1495,94 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 3,
-    "screened_at": "2026-12-22T17:55:06.685347+00:00"
+    "posted_age_days": 4,
+    "screened_at": "2026-12-23T08:54:52.934672+00:00"
+  },
+  {
+    "id": "0f3c05339e75e882",
+    "title": "Project Strategy Associate, Mingomba Mine",
+    "company": "KoBold Metals",
+    "location": "Albania, Algeria, Andorra, Angola, Anguilla, Antigua and Barbuda, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bonaire, Sint Eustatius and Saba, Bos",
+    "description": "Project Strategy Associate, Mingomba About the Company In the coming decades, our world needs far more critical minerals, including copper, lithium, and cobalt, to build electric infrastructure, vehicles, data centers, and electronics. The mining industry is making 10x fewer discoveries per dollar spent on exploration compared to 30 years ago because the easy-to-find, near-surface deposits have largely been discovered. KoBold is the leading scientific mineral exploration, mine development, and technology development company. Our goal is to turn mineral exploration into a repeatable science to discover the minerals the world needs, by integrating artificial intelligence, human intelligence, and new technology. Our multidisciplinary teams of data scientists, engineers, and geologists work together to build data systems, design new sensors, and establish industry-leading workflows to develop and test subsurface predictions on our exploration projects. Our first discovery, Mingomba, is a high-grade copper deposit in Zambia, found after spending materially less than the industry average. We are developing Mingomba with the same technical rigor that we apply to exploration. The Mingomba team brings together mine and processing engineers, geologists, data scientists, software engineers, and community, health and safety, construction, and operations specialists. By combining industry knowledge and cutting-edge technology, we are developing Mingomba into a world-class project with safer and more predictable outcomes for ourselves, our partners, and our communities. It is expected to create thousands of good jobs for generations. Mingomba Mining Ltd is managed and operated by KoBold Metals in partnership with ZCCM-IH. KoBold is privately held; investors include institutional asset managers T. Rowe Price and Canada Pension Plan Investments; technology venture capitalists Andreessen Horowitz, Breakthrough Energy Ventures, BOND Capital, Durable Capital, StepStone, and Standard Investments; and strategic natural resources companies BHP and Mitsubishi. The Role The Project Strategy Associate is the right hand of the Vice President of Projects and a force multiplier for how Mingomba gets built. You will turn the VP's priorities into workplans, owners, dates, and decisions, and keep them moving across engineering, procurement, construction, finance, community, health and safety, and our partners. You will make sure technical leads deliver, give the VP the analysis to decide quickly, and represent the VP where it counts. This is an intense role. The pace is fast, the scope is broad, priorities change, and the work rarely fits inside one discipline. It is also one of the most interesting jobs on the project. You will see every part of building a major infrastructure project, work alongside the people making the largest calls, and shape how a mine gets built using data and technology that the rest of the industry does not yet have. No mining background is required. This is a remote role, with regular communication with our Zambia operations team and occasional travel to site. Responsibilities Driving the VP's Priorities Translate the VP's goals and priorities into workstreams with clear owners, milestones, and measures of success. Make sure technical leads deliver: track progress, surface blockers early, and chase decisions and dependencies across teams until they close. Run the weekly operating rhythm: priority reviews, action tracking, decision logs, and",
+    "url": "https://himalayas.app/companies/kobold-metals/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fkobold-metals%2Fjobs%2Fproject-strategy-associate-mingomba-mine",
+    "apply_url": "https://himalayas.app/companies/kobold-metals/jobs/project-strategy-associate-mingomba-mine?utm_source=api",
+    "posted_at": "2026-12-23T06:32:43+00:00",
+    "employment_type": "Full Time",
+    "remote_status": "yes",
+    "remote_scope": "Albania, Algeria, Andorra, Angola, Anguilla, Antigua and Barbuda, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bonaire, Sint Eustatius and Saba, Bos",
+    "salary_text": "",
+    "seniority": "['Mid-level']",
+    "tags": [
+      "Strategic-Projects-Associate",
+      "Project-Manager",
+      "Program-Manager",
+      "Strategy-Consultant",
+      "Project-Controls-Analyst"
+    ],
+    "source": "Himalayas",
+    "source_credit_url": "https://himalayas.app/",
+    "score": 20,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:50.840190+00:00"
+  },
+  {
+    "id": "29f34bd02afc13fb",
+    "title": "Customer Onboarding Operations Manager",
+    "company": "Dandy",
+    "location": "Mexico",
+    "description": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globally, Dandy is building the operating system for dental offices around the world—empowering clinicians and their teams with technology, innovation, and world-class support to achieve more for their practices, their people, and their patients. About the Role Dandy is hiring a Customer Onboarding Operations Manager to own the operational engine that drives customer activation. This role is not about delivering training — it’s about ensuring customers are truly ready for training, capacity is aligned to demand, and the system consistently converts onboarding into early orders. You will lead the function responsible for pre-training readiness, capacity planning, activation velocity, and operational coordination. Managing a team of Training Coordinators, you will build the systems, playbooks, and forecasting discipline required to ensure every customer reaches first value as quickly and reliably as possible. This is a deeply operational leadership role focused on turning onboarding into a predictable, scalable activation engine. What You'll Do Own Onboarding Readiness Build and operationalize the readiness model that determines when an account is truly prepared for training Ensure customers complete key onboarding milestones before training occurs (equipment, scheduling, workflow, expectations, etc.) Create visibility into readiness gaps and drive resolution before they impact go-live Partner cross-functionally to eliminate delays between onboarding stages Drive Capacity & Throughput Forecast training demand and align capacity to support activation goals Manage scheduling systems to ensure the right training happens at the right time Ability to translate data into operational decisions (staffing, scheduling, sequencing, readiness timing) Coordinate complex onboarding logistics for enterprise customers, including large, multi-location group rollouts that require cross-functional alignment, coordinated scheduling, and consistent execution across practices. Lead the Coordinator Function Manage and develop a team of Leads and Training Coordinators Define clear ownership of readiness, scheduling, and workflows Establish performance metrics tied to outcomes (not just logistics) Build coaching systems to improve decision-making and prioritization Build Systems & Playbooks Create scalable processes that connect onboarding → readiness → training → activation Standardize workflows to reduce variability in customer experience Develop repeatable playbooks for large-scale, multi-location onboarding to ensure coordinated execution and predictable activation across enterprise groups What We're Looking For 5+ years of operational experience in a scaling environment Experience leading coordination-heavy or logistics-driven teams Strong track record of building systems, playbooks, and scalable processes Comfort owning capacity planning and throughput challenges Experience coordinating complex, multi-stakeholder projects Strong data orientation — able to define performance, prioritize work, and improve outcomes Ability to operate cross-functionally and create clarity across teams Builder mindset with energy for structuring ambiguity Req ID: J-388 For full-time position",
+    "url": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3",
+    "apply_url": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3",
+    "posted_at": "2026-12-23T02:46:46+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Mexico only",
+    "salary_text": "",
+    "seniority": "Senior",
+    "tags": [
+      "Product & Operations"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 20,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:52.130580+00:00"
   },
   {
     "id": "d7a43eb52360d524",
@@ -1181,8 +1622,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:55:04.180743+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:52.410900+00:00"
   },
   {
     "id": "dbc3b8b2a1b82a77",
@@ -1222,8 +1663,91 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 14,
-    "screened_at": "2026-12-22T17:55:07.079441+00:00"
+    "posted_age_days": 15,
+    "screened_at": "2026-12-23T08:54:53.219022+00:00"
+  },
+  {
+    "id": "602c92578dd977ca",
+    "title": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)",
+    "company": "Hypertrics GmbH",
+    "location": "Homeoffice",
+    "description": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d) Standort: Berlin | Vollzeit | Unbefristet Für unseren Mandanten, ein etabliertes Bauunternehmen im Bereich schlüsselfertiger Hochbau mit anspruchsvollen Projekten ausschließlich im Berliner Raum und modernen, digital geprägten Planungs- und Bauprozessen, suchen wir im exklusiven Auftrag zum nächstmöglichen Zeitpunkt einen Teamleiter Kalkulation (m/w/d) . Das Unternehmen steht für ein positives Betriebsklima, offene Kommunikation und eine Kultur, in der individuelle Entwicklung aktiv gefördert wird. Sie erwartet eine Führungsposition mit echtem Handlungsspielraum und Rückhalt durch erfahrene Führungskräfte, bei Projekten mit Volumina von ca. 20 bis 150 Mio. €. Ihre Aufgaben Teamführung: Fachliche und disziplinarische Führung des Kalkulationsteams sowie Organisation des operativen Tagesgeschäfts Mitarbeiterentwicklung: Begleitung der fachlichen Entwicklung der Mitarbeitenden und Umsetzung individueller Entwicklungsmaßnahmen in enger Abstimmung mit dem Leiter Angebotsbearbeitung Ressourcensteuerung: Projektbezogene Zuordnung der Kalkulatoren sowie Priorisierung und Steuerung der laufenden Kalkulationsaufgaben Kalkulationssteuerung: Koordination und Qualitätssicherung der Kalkulation anspruchsvoller schlüsselfertiger Hochbauprojekte innerhalb des übergeordneten Angebotsprozesses Qualität & Plausibilisierung: Bewertung wesentlicher Kalkulationsansätze, Mengen, Kostenkennwerte und Annahmen Preiskommissionen: Vorbereitung der Kalkulatoren und ihrer Projekte auf die internen Preiskommissionen sowie Aufbereitung von Chancen, Risiken und wesentlichen Kalkulationsannahmen Risiken & Chancen: Sicherstellung einer strukturierten Identifikation und Bewertung technischer und wirtschaftlicher Projektrisiken und -chancen Schnittstellenmanagement: Enge Zusammenarbeit mit dem Leiter Angebotsbearbeitung sowie mit Ausschreibung/Vergabe, Einkauf, Arbeitsvorbereitung, Projektleitung und Management BIM & Digitalisierung: Weiterentwicklung der Zusammenarbeit zwischen BIM-Modellierung und Kalkulation sowie schrittweise Verbesserung modellbasierter Kalkulationsprozesse Prozessentwicklung: Weiterentwicklung und Standardisierung von Kalkulationsmethoden, Kennwerten, Vorlagen und digitalen Arbeitsabläufen, insbesondere in RIB iTWO Verhandlungen: Fachliche Unterstützung bei Bietergesprächen und Auftragsverhandlungen Ihr Profil Fachliche Qualifikation: Abgeschlossenes Studium des Bauingenieurwesens, Wirtschaftsingenieurwesens Bau oder eine vergleichbare technische Qualifikation, beispielsweise als Bautechniker Berufserfahrung: Mehrjährige, fundierte Erfahrung in der Kalkulation anspruchsvoller Hochbauprojekte, idealerweise im schlüsselfertigen Hochbau auf Seiten eines Generalunternehmers oder Generalübernehmers Führungserfahrung: Erfahrung in der fachlichen und/oder disziplinarischen Führung sowie Freude daran, Mitarbeitende im operativen Alltag anzuleiten, Verantwortung zu übertragen und ihre Entwicklung gemeinsam mit der übergeordneten Führungskraft zu begleiten Kalkulationskompetenz: Sicheres Verständnis von Mengen, Leistungen, Kostenstrukturen, Nachunternehmerleistungen sowie technischen und wirtschaftlichen Projektrisiken Digitale Kompetenz: Sehr gute Kenntnisse moderner Kalkulationsprozesse. Erfahrung mit RIB iTWO sowie modellbasierter Kalkulation / BIM ist von Vorteil Unternehmerisches Denken: Ausgeprägtes wirtschaftliches Verständnis, analytische Stärke und die Fähigkeit, komplexe Sachverhalte auf die ent",
+    "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+    "posted_at": "2026-12-23T03:31:48+00:00",
+    "employment_type": "['Mid', 'fulltime permanent']",
+    "remote_status": "yes",
+    "remote_scope": "Homeoffice",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Remote"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:44.481757+00:00"
+  },
+  {
+    "id": "d58500f4e53dcda6",
+    "title": "Software Test Engineer",
+    "company": "SwissPeak Partners GmbH",
+    "location": "Remote job",
+    "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
+    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+    "posted_at": "2026-12-23T06:31:34+00:00",
+    "employment_type": "['Experienced', 'fulltime permanent']",
+    "remote_status": "yes",
+    "remote_scope": "Remote job",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Software Engineering",
+      "Remote"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2026-12-23T08:54:46.225047+00:00"
   },
   {
     "id": "eec800e1aa627a77",
@@ -1265,30 +1789,28 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:54:57.971460+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:48.986536+00:00"
   },
   {
-    "id": "a217d1b2e85e2010",
-    "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
-    "company": "Sectionheroes",
-    "location": "Berlin",
-    "description": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, dein Design verschwindet nicht im Backlog, sondern ist eine Woche später live im Shop einer Brand, die du aus Instagram kennst. Und der A/B-Test zeigt: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und genau dafür suchen wir dich. Du wirst die erste feste Person in unserem Team und damit die wichtigste Einstellung, die wir je gemacht haben. Jemanden, der mit uns Gründern Seite an Seite die Shops bekannter deutscher E-Commerce-Brands besser macht und mit uns die nächste Stufe baut. 🔥 Du bringst UX/UI mit, wir bringen dir E-Commerce bei. Bei uns wird jedes Design gemessen: Heatmaps, Session Recordings und A/B-Tests zeigen dir schwarz auf weiß, was funktioniert. Jahrelange Erfahrung musst du dafür nicht mitbringen. Was du brauchst: ein Auge für Design, echten Hunger und den Willen, richtig gut zu werden. Den Rest bringen wir dir bei, 1:1 und mitten in der Praxis. Wer wir sind Wir sind Sectionheroes, die Shopify- und CRO-Agentur hinter Brands wie Tierliebhaber, Better Be Bold, Heldengrün, Wunderwunsch, IOS Clothing, Clouvou uvm. Mittendrin im deutschen E-Commerce: Im Inner Circle von Johannes Kliesch (SNOCKS), einem Netzwerk aus rund 100 Brands mit hohen sieben- bis achtstelligen Umsätzen, sind wir die Experten für Shopify und CRO. Ebenso bei Daniel Bidmon (ECOMHOUSE), einem der führenden E-Commerce-Growth-Partner Deutschlands. Viele unserer Kunden kommen über Empfehlungen aus diesen Netzwerken. Sichtbar: Auf dem YouTube-Kanal von Johannes Kliesch zeigen wir in zwei Videos, wie man Shopify-Produktseiten optimiert. Ergebnisse statt Folien: Wir haben über 700 Projekte umgesetzt. Einzelne unserer A/B-Tests bringen Kunden 30.000 bis 40.000 € mehr Umsatz pro Monat. Unser Schatz: Eine Datenbank mit unseren erfolgreichsten A/B-Tests der letzten Jahre. Auf die hast du ab Tag 1 Zugriff. Deine Rolle Montag bespricht ein Kunde im Weekly Call ein neues Bundle-Feature. Mittwoch liegt dein Design bei ihm, Freitag ist es live und im Testing. Du bist die Person, die das möglich macht. Dein Baby sind die Shops deiner Kunden: Design, Umsetzung, Tests und Ideen. Projekte voranbringen: Aus unseren Weekly Calls mit den Kunden bekommst du die Action Items, machst daraus Ergebnisse und treibst sie bis zum Launch. Du reportest an uns, damit wir bestens vorbereitet in die Kundencalls gehen. Heißt für dich: mehr Zeit fürs Machen, weniger Zeit in Meetings. Designen, was verkauft: Du gestaltest neue Features, Sections und User Flows in Figma, von der Produktseite bis zum Warenkorb. Du holst Feedback ein und schärfst nach, bis es sitzt. Mit Daten entscheiden: Du schaust dir an, wo Nutzer abspringen, und machst daraus Hypothesen. Statt endloser Design-Diskussionen entscheidet der A/B-Test. Umsetzen: Kleinere Anpassungen baust du selbst (wir zeigen dir wie). Für größere schreibst du klare Briefings an unsere Entwickler. Testen und ausliefern: Du prüfst, ob alles läuft, und übergibst erst dann an den Kunden. Ideen liefern: Du kennst die Shops, die du betreust, in- und auswendig und kommst mit eigenen Ideen für Features und A/B-Tests, die Umsatz bringen. Über den Tellerrand: Ein Newsletter, ein LinkedIn-Beitrag, ein Shop, der gewartet werden will: Mit AI-Workflows und Mentoring von uns erledigst du auch diese Nebenaufgaben. Wo du in 12 Monaten stehst Du verantwortest eigene Kunden-Shops eigenständig, von der Idee bis zum Launch, und bist über Bonus oder Provision direkt am Erfolg bete",
-    "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675",
-    "posted_at": "2026-12-22T10:01:37+00:00",
-    "employment_type": "['Unbefristeter arbeitsvertrag', 'berufseinstieg']",
+    "id": "1b870338c40e8678",
+    "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
+    "company": "Unisys",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: USA Remote What success looks like in this role: Job Description Summary: Incident Response and Backup Support Team: The Enterprise Associate supports and maintains servers and/or host infrastructures. This includes responding to service outages, maintenance activities, and operational issues, while serving as an escalation point for documented server and workload automation problems beyond the knowledge of other technical support staff. As part of an SRE Model team, the role will support Avamar Backups, BMC Control-M L1 operations, Windows Server troubleshooting and remediation activities, along with foundational Cloud Engineering operational support responsibilities. Key Responsibilities: Incident Response: Respond promptly to Priority 1 / 2 incident requests as part of an SRE Model team supporting environments such as Windows, Workload Automation (WLA), Backup, Storage, Database, Linux, or Cloud platforms, with added urgency around backup-related incidents, Control-M job failures, restores, and critical alerts. Perform initial incident investigation, resolve incidents using documented procedures, or troubleshoot and restore normal operations as quickly as possible. Investigate backup failures, Control-M scheduling/job execution issues, cloud service operational issues, diagnose root causes, and implement corrective actions or recovery procedures. Monitor and support BMC Control-M L1 batch operations, including job monitoring, reruns, escalation handling, SLA adherence, and recovery actions for failed workflows. Collaborate with team members, system administrators, cloud engineers, and stakeholders to resolve priority incidents and maintain operational stability. Backup, Workload Automation, and Cloud Operations Management: Knowledge of Avamar backup and restore procedures to document processes and support operational activities. Ensure regular and reliable backup of critical data and applications while adhering to established backup schedules and operational standards. Monitor backup jobs, workload automation processes, and cloud operational alerts; troubleshoot failures and take corrective actions to maintain data integrity and batch processing continuity. Perform reporting and tracking for daily backup jobs, failed job restart rates, batch execution status, cloud operational metrics, and incident trends as required. Cloud Engineering Support Responsibilities: Gain familiarity with Cloud Engineering concepts, practices, methodologies, and operational support models. With guidance, perform standard Cloud Engineering support duties, including: Assessing existing technology infrastructure and evaluating options for cloud adoption and migration, Supporting production teams on issues related to cloud service deployment, operations, monitoring, and incident resolution, Assisting team efforts to deploy, maintain, and scale cloud-based solutions and infrastructure, Developing basic automation scripts and operational tasks for cloud services support, and Writing scripts/code to facilitate cloud migration, operational efficiency, and support activities. Learn and apply Cloud Engineering standards, operational procedures, and security policies. Assist with operational initiatives, process improvement efforts, automation activities, and special projects as assigned. Collaboration : Collaborate with cross-functional teams, including system administrators, network engineers, database administrators, cloud engineers, and application ",
+    "url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "posted_at": "2026-12-22T23:00:21+00:00",
+    "employment_type": "",
     "remote_status": "yes",
-    "remote_scope": "Berlin",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
     "salary_text": "",
     "seniority": "",
     "tags": [
-      "Remote",
-      "Media",
-      "Screen and Web Design"
+      "DevOps and Sysadmin"
     ],
-    "source": "Arbeitnow",
-    "source_credit_url": "https://www.arbeitnow.com/",
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
     "score": 15,
     "eligibility": "review",
     "reasons": [
@@ -1309,30 +1831,28 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:54:59.572530+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:53.369743+00:00"
   },
   {
-    "id": "76b60a05fdeb93bd",
-    "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
-    "company": "Sectionheroes",
-    "location": "Berlin",
-    "description": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest statt des nächsten Flyers die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und genau dafür suchen wir dich. Du wirst die erste feste Person in unserem Team und damit die wichtigste Einstellung, die wir je gemacht haben. Jemanden, der mit uns Gründern Seite an Seite die Shops bekannter deutscher E-Commerce-Brands besser macht und mit uns die nächste Stufe baut. 🔥 Du hast das Handwerk: Layout, Typografie, Farbe, Bildbearbeitung. Bei uns setzt du es da ein, wo heute der Umsatz entsteht, in Online-Shops. Und du siehst bei jedem Design, was es bringt. Jahrelange Erfahrung im Webdesign musst du dafür nicht mitbringen. Was du brauchst: ein Auge für Design, echten Hunger und den Willen, richtig gut zu werden. Den Rest bringen wir dir bei, 1:1 und mitten in der Praxis. Wer wir sind Wir sind Sectionheroes, die Shopify- und CRO-Agentur hinter Brands wie Tierliebhaber, Better Be Bold, Heldengrün, Wunderwunsch, IOS Clothing, Clouvou uvm. Mittendrin im deutschen E-Commerce: Im Inner Circle von Johannes Kliesch (SNOCKS), einem Netzwerk aus rund 100 Brands mit hohen sieben- bis achtstelligen Umsätzen, sind wir die Experten für Shopify und CRO. Ebenso bei Daniel Bidmon (ECOMHOUSE), einem der führenden E-Commerce-Growth-Partner Deutschlands. Viele unserer Kunden kommen über Empfehlungen aus diesen Netzwerken. Sichtbar: Auf dem YouTube-Kanal von Johannes Kliesch zeigen wir in zwei Videos, wie man Shopify-Produktseiten optimiert. Ergebnisse statt Folien: Wir haben über 700 Projekte umgesetzt. Einzelne unserer A/B-Tests bringen Kunden 30.000 bis 40.000 € mehr Umsatz pro Monat. Unser Schatz: Eine Datenbank mit unseren erfolgreichsten A/B-Tests der letzten Jahre. Auf die hast du ab Tag 1 Zugriff. Deine Rolle Montag bespricht ein Kunde im Weekly Call ein neues Bundle-Feature. Mittwoch liegt dein Design bei ihm, Freitag ist es live und im Testing. Du bist die Person, die das möglich macht. Dein Baby sind die Shops deiner Kunden: Design, Umsetzung, Tests und Ideen. Projekte voranbringen: Aus unseren Weekly Calls mit den Kunden bekommst du die Action Items, machst daraus Ergebnisse und treibst sie bis zum Launch. Du reportest an uns, damit wir bestens vorbereitet in die Kundencalls gehen. Heißt für dich: mehr Zeit fürs Machen, weniger Zeit in Meetings. Designen, was verkauft: Du gestaltest neue Features und Sections für Online-Shops, dazu Banner, Grafiken und Bildwelten. Du holst Feedback ein und schärfst nach, bis es sitzt. Umsetzen: Kleinere Anpassungen baust du selbst (wir zeigen dir wie). Für größere schreibst du klare Briefings an unsere Entwickler. Testen und ausliefern: Du prüfst, ob alles läuft, und übergibst erst dann an den Kunden. Ideen liefern: Du kennst die Shops, die du betreust, in- und auswendig und kommst mit eigenen Ideen für Features und A/B-Tests, die Umsatz bringen. Über den Tellerrand: Ein Newsletter, ein LinkedIn-Beitrag, ein Shop, der gewartet werden will: Mit AI-Workflows und Mentoring von uns erledigst du auch diese Nebenaufgaben. Wo du in 12 Monaten stehst Du verantwortest eigene Kunden-Shops eigenständig, von der Idee bis zum Launch, und bist über Bonus oder Provision direkt am Erfolg beteiligt. Du hast mehr Shops optimiert und mehr A/B-Tests ausgewertet, als du dir heute vorstellen kannst, und weißt, welches Design im E-Commerce w",
-    "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646",
-    "posted_at": "2026-12-22T10:01:37+00:00",
-    "employment_type": "['Unbefristeter arbeitsvertrag', 'berufseinstieg']",
+    "id": "75ddf96ffe1766b7",
+    "title": "System Engineer - Incident Response Support Team",
+    "company": "Unisys",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: USA Remote What success looks like in this role: Job Description Summary: Incident Response and Backup Support Team: The Enterprise Associate supports and maintains servers and/or host infrastructures. This includes responding to service outages, maintenance activities, and operational issues, while serving as an escalation point for documented server and workload automation problems beyond the knowledge of other technical support staff. As part of an SRE Model team, the role will support Avamar Backups, BMC Control-M L1 operations, Windows Server troubleshooting and remediation activities, along with foundational Cloud Engineering operational support responsibilities. Key Responsibilities: Incident Response: Respond promptly to Priority 1 / 2 incident requests as part of an SRE Model team supporting environments such as Windows, Workload Automation (WLA), Backup, Storage, Database, Linux, or Cloud platforms, with added urgency around backup-related incidents, Control-M job failures, restores, and critical alerts. Perform initial incident investigation, resolve incidents using documented procedures, or troubleshoot and restore normal operations as quickly as possible. Investigate backup failures, Control-M scheduling/job execution issues, cloud service operational issues, diagnose root causes, and implement corrective actions or recovery procedures. Monitor and support BMC Control-M L1 batch operations, including job monitoring, reruns, escalation handling, SLA adherence, and recovery actions for failed workflows. Collaborate with team members, system administrators, cloud engineers, and stakeholders to resolve priority incidents and maintain operational stability. Backup, Workload Automation, and Cloud Operations Management: Knowledge of Avamar backup and restore procedures to document processes and support operational activities. Ensure regular and reliable backup of critical data and applications while adhering to established backup schedules and operational standards. Monitor backup jobs, workload automation processes, and cloud operational alerts; troubleshoot failures and take corrective actions to maintain data integrity and batch processing continuity. Perform reporting and tracking for daily backup jobs, failed job restart rates, batch execution status, cloud operational metrics, and incident trends as required. Cloud Engineering Support Responsibilities: Gain familiarity with Cloud Engineering concepts, practices, methodologies, and operational support models. With guidance, perform standard Cloud Engineering support duties, including: Assessing existing technology infrastructure and evaluating options for cloud adoption and migration, Supporting production teams on issues related to cloud service deployment, operations, monitoring, and incident resolution, Assisting team efforts to deploy, maintain, and scale cloud-based solutions and infrastructure, Developing basic automation scripts and operational tasks for cloud services support, and Writing scripts/code to facilitate cloud migration, operational efficiency, and support activities. Learn and apply Cloud Engineering standards, operational procedures, and security policies. Assist with operational initiatives, process improvement efforts, automation activities, and special projects as assigned. Collaboration : Collaborate with cross-functional teams, including system administrators, network engineers, database administrators, cloud engineers, and application ",
+    "url": "https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "posted_at": "2026-12-22T21:20:21+00:00",
+    "employment_type": "",
     "remote_status": "yes",
-    "remote_scope": "Berlin",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
     "salary_text": "",
     "seniority": "",
     "tags": [
-      "Remote",
-      "Media",
-      "Screen and Web Design"
+      "DevOps and Sysadmin"
     ],
-    "source": "Arbeitnow",
-    "source_credit_url": "https://www.arbeitnow.com/",
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
     "score": 15,
     "eligibility": "review",
     "reasons": [
@@ -1353,29 +1873,28 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:54:59.583716+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:53.386008+00:00"
   },
   {
-    "id": "7646a81112db5f99",
-    "title": "E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO",
-    "company": "Sectionheroes",
-    "location": "Berlin",
-    "description": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und genau dafür suchen wir dich. Du wirst die erste feste Person in unserem Team und damit die wichtigste Einstellung, die wir je gemacht haben. Jemanden, der mit uns Gründern Seite an Seite die Shops bekannter deutscher E-Commerce-Brands besser macht und mit uns die nächste Stufe baut. 🔥 Jahrelange Erfahrung musst du dafür nicht mitbringen. Was du brauchst: ein Auge für Design, echten Hunger und den Willen, richtig gut zu werden. Den Rest bringen wir dir bei, 1:1 und mitten in der Praxis. Wer wir sind Wir sind Sectionheroes, die Shopify- und CRO-Agentur hinter Brands wie Tierliebhaber, Better Be Bold, Heldengrün, Wunderwunsch, IOS Clothing, Clouvou uvm. Mittendrin im deutschen E-Commerce: Im Inner Circle von Johannes Kliesch (SNOCKS), einem Netzwerk aus rund 100 Brands mit hohen sieben- bis achtstelligen Umsätzen, sind wir die Experten für Shopify und CRO. Ebenso bei Daniel Bidmon (ECOMHOUSE), einem der führenden E-Commerce-Growth-Partner Deutschlands. Viele unserer Kunden kommen über Empfehlungen aus diesen Netzwerken. Sichtbar: Auf dem YouTube-Kanal von Johannes Kliesch zeigen wir in zwei Videos, wie man Shopify-Produktseiten optimiert. Ergebnisse statt Folien: Wir haben über 700 Projekte umgesetzt. Einzelne unserer A/B-Tests bringen Kunden 30.000 bis 40.000 € mehr Umsatz pro Monat. Unser Schatz: Eine Datenbank mit unseren erfolgreichsten A/B-Tests der letzten Jahre. Auf die hast du ab Tag 1 Zugriff. Deine Rolle Montag bespricht ein Kunde im Weekly Call ein neues Bundle-Feature. Mittwoch liegt dein Design bei ihm, Freitag ist es live und im Testing. Du bist die Person, die das möglich macht. Dein Baby sind die Shops deiner Kunden: Design, Umsetzung, Tests und Ideen. Projekte voranbringen: Aus unseren Weekly Calls mit den Kunden bekommst du die Action Items, machst daraus Ergebnisse und treibst sie bis zum Launch. Du reportest an uns, damit wir bestens vorbereitet in die Kundencalls gehen. Heißt für dich: mehr Zeit fürs Machen, weniger Zeit in Meetings. Designen, was verkauft: Du gestaltest neue Features und Sections, holst Feedback ein und schärfst nach, bis es sitzt. Umsetzen: Kleinere Anpassungen baust du selbst (wir zeigen dir wie). Für größere schreibst du klare Briefings an unsere Entwickler. Testen und ausliefern: Du prüfst, ob alles läuft, und übergibst erst dann an den Kunden. Ideen liefern: Du kennst die Shops, die du betreust, in- und auswendig und kommst mit eigenen Ideen für Features und A/B-Tests, die Umsatz bringen. Über den Tellerrand: Ein Newsletter, ein LinkedIn-Beitrag, ein Shop, der gewartet werden will: Mit AI-Workflows und Mentoring von uns erledigst du auch diese Nebenaufgaben. Wo du in 12 Monaten stehst Du verantwortest eigene Kunden-Shops eigenständig, von der Idee bis zum Launch, und bist über Bonus oder Provision direkt am Erfolg beteiligt. Du hast mehr Shops optimiert und mehr A/B-Tests ausgewertet, als du dir heute vorstellen kannst, und weißt, was im E-Commerce wirklich konvertiert. Wir wachsen in den nächsten zwei Jahren auf ein Team von 5 bis 6 Leuten. Du arbeitest die Neuen ein und übernimmst als Head of CRO die Führung. Wie schnell das geht, hängt nicht davon ab, wie lange du dabei bist, sondern davon, was du lieferst. Was du mitbringst Ein Auge für",
-    "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/e-commerce-manager-schwerpunkt-design-cro-berlin-310083",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/e-commerce-manager-schwerpunkt-design-cro-berlin-310083",
-    "posted_at": "2026-12-22T10:01:37+00:00",
-    "employment_type": "['Unbefristeter arbeitsvertrag', 'teamleitung']",
+    "id": "183573c4736d807e",
+    "title": "Security Analyst - Vulnerability Management",
+    "company": "Think Ahead",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make change, and drive the culture at AHEAD. We are an equal opportunity employer, and do not discriminate based on an individual's race, national origin, color, gender, gender identity, gender expression, sexual orientation, religion, age, disability, marital status, or any other protected characteristic under applicable law, whether actual or perceived. We embrace all candidates that will contribute to the diversification and enrichment of ideas and perspectives at AHEAD. AHEAD is seeking a motivated Security Analyst to join the AHEAD Corporate Security Cyber Defense team. This position contributes to the successful delivery of AHEAD’s information security program in order to assure AHEAD stakeholders of strong operating controls and effective defensive capabilities. The Security Analyst is primarily responsible for investigating security alerts and incidents and identifying, prioritizing, and driving the remediation of vulnerabilities across data center, endpoint, and cloud environments. A typical day will include investigating alerts, determining scope and business impact, supporting incident response, triaging findings using risk-based vulnerability prioritization, auditing vulnerability tooling for accuracy and coverage, and working with system owners to close remediation items. This is a hands-on analyst position that works under the guidance of Cyber Defense engineers and escalates complex events as needed. Reporting to Corporate Security leadership, the ideal candidate is a professional, collaborative team player who communicates clearly, pays close attention to detail, follows issues through to closure, and partners effectively with technical teams and business stakeholders. The role also calls for a dedication to personal growth through continuous learning and ongoing training as the threat landscape evolves. This position is based in the United States. Responsibilities Operate and monitor vulnerability and security posture assessment tooling, including scan scheduling, coverage checks, and scanner health. Triage and validate findings: confirm true positives, remove duplicates, and prioritize using a risk-based approach, applying basic web application security knowledge to assess application-layer findings. Audit vulnerability tooling configurations, including tagging, scan policies and schedules, credentials, and agent deployment, to ensure accuracy and coverage; report and help resolve gaps such as unscanned assets, failed authentication, and misapplied tags. Assist with implementing and assessing new security tooling, including testing coverage and configuration, evaluating fit, and providing feedback to Cyber Security leadership. Partner with infrastructure, cloud, and application owners to assign, track, and close remediation; follow up on aging and overdue items and document risk acceptances and exceptions. Investigate security alerts and incidents across endpoint, identity, email, cloud, and application telemetry. Determine scope, severity, and business impact, document findings, and escalate ",
+    "url": "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "posted_at": "2026-12-22T19:40:26+00:00",
+    "employment_type": "",
     "remote_status": "yes",
-    "remote_scope": "Berlin",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
     "salary_text": "",
     "seniority": "",
     "tags": [
-      "Remote",
-      "Online Marketing"
+      "DevOps and Sysadmin"
     ],
-    "source": "Arbeitnow",
-    "source_credit_url": "https://www.arbeitnow.com/",
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
     "score": 15,
     "eligibility": "review",
     "reasons": [
@@ -1396,8 +1915,50 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2026-12-22T17:54:59.594960+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2026-12-23T08:54:53.415113+00:00"
+  },
+  {
+    "id": "b8cbe2653321e2ad",
+    "title": "Payroll Administrator",
+    "company": "Naztec Staffing",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: Fort Lauderdale, Florida Job Description Job Description This is a remote position. Naztec Staffing is seeking a detail-oriented and organized Payroll Administrator for a remote placement with one of our clients. The successful candidate will support payroll operations by maintaining accurate employee records, processing payroll information, reviewing timesheets, and ensuring that payroll documentation is properly organized and updated. This position is ideal for someone with strong numerical, administrative, and organizational skills who can handle confidential employee information responsibly. The ideal candidate should be comfortable working with spreadsheets, payroll systems, and digital records while maintaining accuracy and meeting payroll deadlines. Key Responsibilities Assist with the preparation and processing of employee payroll information. Review timesheets, attendance records, overtime submissions, and employee work hours. Verify payroll data to ensure accuracy and resolve discrepancies. Maintain and update employee payroll records and documentation. Assist with tracking employee deductions, bonuses, reimbursements, and adjustments. Process new employee payroll information and update changes to existing records. Respond to routine payroll-related inquiries from employees and internal departments. Prepare payroll reports, summaries, and supporting documentation. Maintain confidentiality of employee compensation and personal information. Assist with payroll reconciliations and administrative reporting. Follow established payroll procedures and applicable company policies. Coordinate with HR and accounting teams to ensure timely payroll processing. Requirements High school diploma or equivalent required; additional education in accounting, finance, or business administration is an advantage. Previous payroll, bookkeeping, accounting, or administrative experience is preferred. Basic understanding of payroll procedures, employee compensation, and record keeping. Familiarity with Microsoft Excel, Google Sheets, or similar spreadsheet applications. Strong numerical, analytical, and organizational skills. Excellent attention to detail and accuracy. Good written and verbal communication skills. Ability to handle confidential information professionally. Ability to work independently and meet established deadlines. Benefits Competitive hourly compensation. Remote work opportunity. Full-time employment schedule. Structured onboarding and role-specific training. Opportunities to develop payroll and administrative skills. Professional support and guidance throughout the placement process. Opportunities for career development and advancement. Company Description Naztec International Group LLC is a 22-year-old Business with a presence in IT Consulting, Manufacturing and General Staffing business located in West Palm Beach, Florida. Company Description Naztec International Group LLC is a 22-year-old Business with a presence in IT Consulting, Manufacturing and General Staffing business located in West Palm Beach, Florida. To apply: https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "url": "https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "posted_at": "2026-12-19T04:00:57+00:00",
+    "employment_type": "",
+    "remote_status": "yes",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Management and Finance"
+    ],
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 4,
+    "screened_at": "2026-12-23T08:54:53.306552+00:00"
   },
   {
     "id": "21697c1e63bb3696",
@@ -1438,8 +1999,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 7,
-    "screened_at": "2026-12-22T17:55:07.195012+00:00"
+    "posted_age_days": 8,
+    "screened_at": "2026-12-23T08:54:53.322902+00:00"
   },
   {
     "id": "9c83d4bc6aa4c57d",
@@ -1480,8 +2041,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2026-12-22T17:55:07.595319+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2026-12-23T08:54:53.613417+00:00"
   },
   {
     "id": "2ed1f3a02938c825",
@@ -1522,8 +2083,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2026-12-22T17:55:07.610456+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2026-12-23T08:54:53.624497+00:00"
   },
   {
     "id": "f1b4f5dce36b526d",
@@ -1564,8 +2125,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 10,
-    "screened_at": "2026-12-22T17:55:07.625586+00:00"
+    "posted_age_days": 11,
+    "screened_at": "2026-12-23T08:54:53.635393+00:00"
   },
   {
     "id": "054b3ab20986f17a",
@@ -1606,50 +2167,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 10,
-    "screened_at": "2026-12-22T17:55:07.655206+00:00"
-  },
-  {
-    "id": "c161402249923cac",
-    "title": "DeFi Trader",
-    "company": "Acera",
-    "location": "Remote; geographic scope to verify",
-    "description": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com About us ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance (DeFi), blockchain technology, and market analysis. We are looking for a DeFi trader to support our trading activities through market research, network analysis, and assessment of decentralized trading opportunities. This position is suitable for a professional who has a strong interest in digital asset markets, understands the fundamentals of blockchain technology, and approaches trading in a disciplined manner, with analytical thinking and a clear focus on risk management. As a DeFi trader, you will help develop ACERA’s trading activities on decentralized markets, paying special attention to efficiency, risk management, and identifying opportunities. Working together with DeFi engineers and researchers, you will use ACERA’s infrastructure and market connectivity opportunities as part of providing liquidity. Previous experience working with cryptocurrencies or DeFi will be an advantage, but not mandatory. Main Responsibilities Monitoring decentralized financial markets, digital assets, and trading activity in the relevant blockchain networks. Analyzing token prices, trading volumes, liquidity conditions, and market movements. Studying decentralized exchanges (DEXs), DeFi protocols, and opportunities in emerging markets. Assessing potential trading opportunities using market data, technical indicators, and on‑chain analytics. Monitor liquidity pools, trading pairs, and changes in protocol activity. Ensure the implementation and monitoring of trading strategies in accordance with internal procedures and risk parameters. Maintain accurate records of trading activity, market observations, and performance metrics. Prepare regular reports on market research and report the results to the trading team. Monitor the development of blockchain technology, DeFi protocols, and the digital assets ecosystem as a whole. Requirements Understanding of cryptocurrency markets and the concepts of decentralized finance. Knowledge of decentralized exchanges, crypto wallets, liquidity pools, and smart contracts. Ability to interpret market data, trading charts, and financial information. Developed analytical skills and problem‑solving abilities. Attention to detail and a responsible approach to financial risks. Ability to work independently and interact effectively in a remote mode. Good command of written and spoken English. What We Offer A salary ranging from $44,000 to $56,000 per year. A remote work format. The opportunity to gain experience in the field of decentralized finance and digital asset markets. Collaboration with professionals working in the field of digital assets. Access to relevant analytical tools and resources for market research. A professional environment focused on analytical thinking, responsible decision‑making, and continuous development. Equal Opportunity Statement ACERA is proud to provide equal opportunities to all employees. We do not tolerate discrimination based on any legally protected characteristics, such as race, religion, skin colour, nationality, sexual orientation, gender, gender identity, gender expression, or age. We adhere to the principle of meritocracy: all aspects of hiring, promotion, and performance evaluation are based on the needs of the business, as well as individual merits and competencies. To apply: https://w",
-    "url": "https://weworkremotely.com/remote-jobs/acera-defi-trader?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "apply_url": "https://weworkremotely.com/remote-jobs/acera-defi-trader?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "posted_at": "2026-12-08T14:22:08+00:00",
-    "employment_type": "",
-    "remote_status": "yes",
-    "remote_scope": "Geographic eligibility must be checked on original listing",
-    "salary_text": "",
-    "seniority": "",
-    "tags": [
-      "All Other Remote"
-    ],
-    "source": "We Work Remotely",
-    "source_credit_url": "https://weworkremotely.com/",
-    "score": 15,
-    "eligibility": "review",
-    "reasons": [
-      "Potential match; review the original posting before applying"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Full-time status is not explicit",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 14,
-    "screened_at": "2026-12-22T17:55:06.754412+00:00"
+    "posted_age_days": 11,
+    "screened_at": "2026-12-23T08:54:53.656760+00:00"
   },
   {
     "id": "c027dd586f07c739",
@@ -1690,8 +2209,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 14,
-    "screened_at": "2026-12-22T17:55:07.071338+00:00"
+    "posted_age_days": 15,
+    "screened_at": "2026-12-23T08:54:53.210681+00:00"
   },
   {
     "id": "92fe9d545aa55d83",
@@ -1732,8 +2251,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 14,
-    "screened_at": "2026-12-22T17:55:07.855327+00:00"
+    "posted_age_days": 15,
+    "screened_at": "2026-12-23T08:54:53.782843+00:00"
   },
   {
     "id": "43d207cd865a7581",
@@ -1774,8 +2293,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 21,
-    "screened_at": "2026-12-22T17:55:06.766725+00:00"
+    "posted_age_days": 22,
+    "screened_at": "2026-12-23T08:54:52.981438+00:00"
   },
   {
     "id": "fdc0ad4d38eb9c1d",
@@ -1816,8 +2335,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 21,
-    "screened_at": "2026-12-22T17:55:06.779172+00:00"
+    "posted_age_days": 22,
+    "screened_at": "2026-12-23T08:54:52.990259+00:00"
   },
   {
     "id": "13d7b6f4f6a9fcf4",
@@ -1850,7 +2369,7 @@
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
       "Fresher / junior eligibility is not explicit",
-      "Listing is 64 days old; verify it is still open"
+      "Listing is 65 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1859,8 +2378,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 64,
-    "screened_at": "2026-12-22T17:55:06.861186+00:00"
+    "posted_age_days": 65,
+    "screened_at": "2026-12-23T08:54:53.049286+00:00"
   },
   {
     "id": "d9915f59ce01e037",
@@ -1893,7 +2412,7 @@
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
       "Fresher / junior eligibility is not explicit",
-      "Listing is 406 days old; verify it is still open"
+      "Listing is 407 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1902,8 +2421,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 406,
-    "screened_at": "2026-12-22T17:55:06.932130+00:00"
+    "posted_age_days": 407,
+    "screened_at": "2026-12-23T08:54:53.093365+00:00"
   },
   {
     "id": "fe9d279de71d90ac",
@@ -1936,7 +2455,7 @@
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
       "Fresher / junior eligibility is not explicit",
-      "Listing is 1280 days old; verify it is still open"
+      "Listing is 1281 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1945,7 +2464,7 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1280,
-    "screened_at": "2026-12-22T17:55:06.970395+00:00"
+    "posted_age_days": 1281,
+    "screened_at": "2026-12-23T08:54:53.124130+00:00"
   }
 ]
