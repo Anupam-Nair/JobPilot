@@ -1,12 +1,11 @@
 {
   "version": "6.0.0",
-  "generated_at": "2026-12-25T09:12:02.879988+00:00",
-  "total_jobs": 55,
+  "generated_at": "2026-12-26T08:48:22.743135+00:00",
+  "total_jobs": 60,
   "strong_matches": 0,
-  "needs_review": 55,
+  "needs_review": 60,
   "sources": [
     "Arbeitnow",
-    "Himalayas",
     "Jobicy",
     "Remote OK",
     "We Work Remotely"
