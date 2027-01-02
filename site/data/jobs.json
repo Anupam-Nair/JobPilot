@@ -1,60 +1,5 @@
 [
   {
-    "id": "e680dedacd4a8411",
-    "title": "R&D Engineer, Mechanical Design",
-    "company": "Energy Recovery, Inc.",
-    "location": "India",
-    "description": "Join Energy Recovery and Help Build a Sustainable Future At Energy Recovery, we build products that help limit global temperature rise, reduce carbon emissions, provide safe drinking water for millions of people, and bring efficiency and sustainability to a range of industries. Our products help customers avoid approximately 19.7 million metric tons of carbon emissions per year -- equivalent to removing over 4.7 million cars from the road! In addition to innovating world-class products that help our customers and the environment, our employees enjoy a diverse, collaborative work culture, as well as extensive company benefits that support the overall wellbeing of our staff. This includes everything from generous health plans and time off, paid family leave, subsidized lunches and company events, and opportunities for charitable giving and volunteering in the community. What You Can Look Forward To: ERII is seeking a qualified candidate for a full-time job opening for the position of R&D Engineer, based in India and reporting to the Director, Product Design. The role will be a founding member of ERI’s India R&D team and will be remote until our India office is established. The person will work closely with a senior India-based engineer. The R&D department is a dynamic, global group of engineers with a wide range of backgrounds, several of them holding PhD and Masters degrees. We are looking for a talented and energetic candidate who can thrive in a team environment, support R&D efforts in new technology/new product development as well as provide R&D support to enhance and expand current product lines for fluid machinery in desalination, wastewater, or other industrial processes. The position requires a sound knowledge base in mechanics of solids, CAD modeling and computational methods for analyzing stresses and deformation of solid components and assemblies. Hands-on experience in CAD packages and FE analysis tools is required. The candidate will spend the bulk of their time providing mechanical design support to various New Technology and New Product development projects as well as supporting validation testing, working closely with engineering teams in the US and India. What You Will Do: Support R&D projects (New Technology and New Products) involving fluid machines such as pressure exchangers, centrifugal and reciprocating pumps, turbines, turbochargers etc. Design fluid machinery components and assemblies and create detailed engineering drawings with appropriate GD&T and tolerance stack-ups while optimizing for manufacturability & quality. Leverage commercial FEA solvers such as ANSYS to evaluate the design life and robustness of mechanical components/systems over the full range of operational conditions. Support the design of experiments and test setups to validate designs and work closely with testing teams to confirm and validate model predictions. Use commercial (e.g. MATLAB) and open-source (e.g. Python) software to process test and analysis data and draw physics-based insights. Participate in the development cycle of a fluid machine including engineering analyses, detailed design, DFMEA, design reviews, prototype builds, experimental validation, RCAs & release to manufacturing. Collaborate with multi-national, cross-functional teams across time zones. Follow ERI’s structured, phase-gated development process, contributing to design reviews and documentation at each phase. Contribute to the development of validated design tools an",
-    "url": "https://himalayas.app/companies/energy-recovery-inc/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fenergy-recovery-inc%2Fjobs%2Fr-d-engineer-mechanical-design",
-    "apply_url": "https://himalayas.app/companies/energy-recovery-inc/jobs/r-d-engineer-mechanical-design?utm_source=api",
-    "posted_at": "2027-01-01T07:27:07+00:00",
-    "employment_type": "Full Time",
-    "remote_status": "yes",
-    "remote_scope": "India only",
-    "salary_text": "",
-    "seniority": "['Mid-level']",
-    "tags": [
-      "Mechanical-Design-Engineer",
-      "Mechanical-Engineer",
-      "Product-Design-Engineer"
-    ],
-    "source": "Himalayas",
-    "source_credit_url": "https://himalayas.app/",
-    "score": 90,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [
-      "mechanical engineer",
-      "mechanical design",
-      "design engineer",
-      "ansys",
-      "fea",
-      "product design engineer",
-      "matlab",
-      "r&d engineer"
-    ],
-    "skill_hits": [
-      "python",
-      "matlab",
-      "ansys",
-      "cad",
-      "mechanical design"
-    ],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "India / worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:21.837868+00:00"
-  },
-  {
     "id": "62992cbf65984e55",
     "title": "Software QA / Test Automation Engineer - 2 positions - 100% remote",
     "company": "System One",
@@ -99,102 +44,53 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 4,
-    "screened_at": "2027-01-01T09:55:23.740183+00:00"
+    "posted_age_days": 5,
+    "screened_at": "2027-01-02T09:20:36.312273+00:00"
   },
   {
-    "id": "967f21d5c4f3a04f",
-    "title": "Backend Product Software Engineer",
-    "company": "Dropbox",
-    "location": "Mexico",
-    "description": "Role Description As a Product Engineer at Dropbox , you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. You will work closely with cross-functional teams, turning innovative ideas into robust, scalable, and user-friendly features. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enabled products by providing a comprehensive technology stack that facilitates rapid prototyping and reliable deployment of AI-augmented functionality. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here . Responsibilities Designing and building scalable software to reach millions of daily users. Collaborating closely with product managers, designers, and analysts to understand user needs and develop products that meet those needs. Developing and executing short and long-term roadmaps, balancing business impact, user experience, and technical quality. Actively contributing to our team and company culture through mentorship, participation in interviews, and involvement in new initiatives. Supporting fellow engineers through feedback, code reviews, and improvement of internal tools and processes. On-call work may be necessary occasionally to help address bugs, outages, or other operational issues, with the goal of maintaining a stable and high-quality experience for our customers. Requirements 3+ years of experience in software engineering or related industry roles. BS degree in Computer Science or related technical field involving coding (e.g., physics or mathematics), or equivalent technical experience. Demonstrated success in developing and deploying large-scale web applications with a user-focused approach. Proficiency in building user-facing software and supporting web/desktop systems and libraries. Ability to handle full-stack projects and deliver minimum viable products efficiently. Willingness to participate in on-call rotations if required by the team. Preferred Qualifications Contributions to open source projects or technical communities Full-Stack Development Technologies: Python, Go, Java, Rust, MySQL Durable Skills AI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve: Awareness: Understand yourself and others. Judgment: Evaluate information and make decisions in complex situations. Adaptability: Learn, adjust, and stay effective through change. Connection: Communicate, collaborate, and build trust. To learn more about why these skills matter and what the data shows about thriving through change, read this blog post from our Chief People Officer, Melanie Rosenwasser.",
-    "url": "https://jobicy.com/jobs/174085-backend-product-software-engineer",
-    "apply_url": "https://jobicy.com/jobs/174085-backend-product-software-engineer",
-    "posted_at": "2027-01-01T01:27:16+00:00",
-    "employment_type": "['Full-Time']",
+    "id": "7f51170437ee0bfc",
+    "title": "Lead Software Developer",
+    "company": "Numerix",
+    "location": "India",
+    "description": "Since our founding in 1996, Numerix has been at the vanguard of financial technology, providing quantitative analytics and software that redefine pricing and risk management across the financial markets. Through recent strategic acquisitions, Numerix has further strengthened its leadership position, empowering financial institutions worldwide to transform risk into opportunity with confidence. As AI reshapes capital markets technology, Numerix is focused on combining the speed and flexibility of AI with the deterministic, auditable, and governed calculations that financial institutions require. The Lead Software Developer will provide technical leadership across Oneview's backend and data platform initiatives, with a particular focus on our strategic move toward Snowflake -based analytics and data services. This individual will act as a domain expert, owning critical architectural decisions, driving engineering standards, and delivering scalable platform capabilities across application, data, and analytics workloads. The role combines hands-on software development with leadership in cloud data platforms, database architecture, data engineering, and modern analytics solutions. The successful candidate will operate with a high degree of autonomy, influencing technical direction across multiple teams while mentoring and supporting other engineers. What You'll Do: Lead the design and evolution of Oneview's data platform architecture, defining standards and best practices across data storage, integration, analytics, and governance. Drive adoption and implementation of Snowflake-based solutions for reporting, analytics, AI-enabled data products, and enterprise data warehousing initiatives for Oneview. Own database architecture, performance tuning, operational excellence, and cost optimization across Snowflake, PostgreSQL, and SQL Server environments for Oneview, ensuring solutions are scalable, reliable, and fit for purpose. Design and maintain scalable data ingestion, transformation, and integration solutions, enabling high-volume application data to be leveraged for reporting, analytics, and data products. Drive the development of analytics, self-service reporting, and intelligent data capabilities, including semantic models, BI platform integration, and Snowflake Cortex-powered experiences. Partner with backend engineers to design and evolve scalable Java-based services, APIs, and distributed systems supporting business-critical applications. Contribute to cloud-native platform development using AWS services and modern DevOps practices. Develop Python-based solutions for automation, data processing, orchestration, and platform tooling. Partner with architects, product owners, and stakeholders to define scalable, long-term technical solutions. Drive engineering standards, platform consistency, and operational excellence across teams. What We're Looking For: Bachelor's Degree in Computer Science, Software Engineering, or a related field. 10+ years of software engineering experience building enterprise-scale applications and platforms. Demonstrated experience leading complex technical projects with minimal supervision. Strong relational database (SQL Server or PostgreSQL) expertise with demonstrated experience in query optimization and database performance tuning for transactional applications. Strong experience in designing, implementing, and operating Snowflake-based data platforms in production environments. Experience with Snowflake Corte",
+    "url": "https://himalayas.app/companies/numerix/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fnumerix%2Fjobs%2Flead-software-developer",
+    "apply_url": "https://himalayas.app/companies/numerix/jobs/lead-software-developer?utm_source=api",
+    "posted_at": "2027-01-02T04:19:11+00:00",
+    "employment_type": "Full Time",
     "remote_status": "yes",
-    "remote_scope": "Mexico only",
+    "remote_scope": "India only",
     "salary_text": "",
-    "seniority": "Director",
+    "seniority": "['Senior']",
     "tags": [
-      "Software Engineering"
+      "Software-Developer",
+      "Data-Platform-Engineer",
+      "Cloud-Data-Engineer",
+      "Database-Architect"
     ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 51,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role",
-      "Fresher / junior / trainee signal found"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [
-      "python",
-      "mysql",
-      "java"
-    ],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.474826+00:00"
-  },
-  {
-    "id": "5a2de923dfebab17",
-    "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-    "company": "Timetoact Group",
-    "location": "Köln",
-    "description": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excellence Software Quality Assurance & Test Management gestaltest du gemeinsam mit unseren Kunden die Qualitätssicherung geschäftskritischer IT-Systeme in der öffentlichen Verwaltung. Was du bei uns bewegst Du planst und realisierst risikobasierte Integrations-, System-, Regressions- und Abnahmetests, insbesondere für Datenaustausch- und Batchverfahren. Du analysierst Anforderungen hinsichtlich ihrer Testbarkeit, erstellst Testfälle und stellst geeignete Testdaten bereit. Du dokumentierst und analysierst Fehler und unterstützt bei fachlichen Abnahmen und Freigabeentscheidungen. Du etablierst und optimierst Testprozesse, Testmanagement-Werkzeuge und automatisierte Regressionstests. Du nutzt KI-gestützte Werkzeuge zur effizienten Erstellung von Testfällen, Testdaten und Testautomatisierungen. Du gestaltest unsere Testing-Standards, Methoden und Best Practices im CoE aktiv mit. Was du mitbringst Mehrjährige Berufserfahrung im Software Testing oder Quality Engineering. Fundierte Kenntnisse in Testmethodik, Testfalldesign, Testautomatisierung und Defect Management. Erfahrung im Testdatenmanagement sowie sicherer Umgang mit SQL und relationalen Datenbanken. Projekterfahrung in der öffentlichen Verwaltung, idealerweise mit KRITIS-Bezug. Technisches Verständnis von Softwarearchitekturen, Schnittstellen, Git, UML, CI/CD und Applikationssicherheit. Eine strukturierte, eigenverantwortliche Arbeitsweise und ausgeprägtes Qualitätsbewusstsein. Bereitschaft zu einer erweiterten Sicherheitsüberprüfung (Ü2). Sehr gute Deutschkenntnisse in Wort und Schrift. Wünschenswert ISTQB-Zertifizierung (Foundation oder Advanced Level). Praktische Erfahrungen im Bereich Security Testing. Erfahrungen mit Testmanagement-Werkzeugen wie qTest oder Jira/Xray. Kenntnisse in Testautomatisierungsframeworks wie Playwright oder vergleichbaren Technologien. Erfahrungen im Performance- und Lasttesting. Kenntnisse in der Sozialversicherung oder im behördlichen Datenaustausch. Was wir dir bieten Womit wir dir einen echten Mehrwert bieten: Workation bietet dir die Möglichkeit für eine gewisse Zeit mobil aus dem EU-Ausland oder den EFTA-Staaten (Island, Liechtenstein, Norwegen, Schweiz) zu arbeiten Betriebliche Altersvorsorge und Berufsunfähigkeitsversicherung bieten den Rahmen für deine Vorsorge Möglichkeiten wie z.B. Jobrad, Jobticket/Klimaticket oder ein Firmenwagen sorgen für deine Mobilität Betriebliches Gesundheitsmanagement sowie die Bezuschussung von Sportangeboten wie z.B. URBAN SPORTS CLUB und Just Fit helfen dir gesund und aktiv zu sein Deine Empfehlungen honorieren wir mit einer Prämie (Mitarbeitenden-Empfehlungsprogramm) Durch legendäre Afterwork Events wie Cocktailabend, Kicker-Turnier, Hackathon lernst du uns besser kennen Was für uns selbstverständlich ist und Ausdruck unserer WIR-Kultur: Mobiles und flexibles Arbeiten sorgt für deine optimale Work-Life Integration Regelmäßige Aus- und Weiterbildungen und Förderung individueller Zertifizierungen bringen dich weiter 30 Tage Urlaub, Sonderurlaub und individuelle Sabbatical Regelungen bieten dir Auszeit und Entspannung Die Hardware kannst du auch für private Zwecke nutzen Softgetränke sowie Kaffee und Tee kriegst du bei uns kostenlos Großartige Firmenevents machen unse",
-    "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-    "posted_at": "2026-12-31T21:32:35+00:00",
-    "employment_type": "['Experienced', 'Permanent', 'Full time']",
-    "remote_status": "yes",
-    "remote_scope": "Köln",
-    "salary_text": "",
-    "seniority": "",
-    "tags": [
-      "Professional",
-      "Engineering",
-      "Remote",
-      "Kontakt Thomas",
-      "intern",
-      "Benefits Standard",
-      "FAQ Professional"
-    ],
-    "source": "Arbeitnow",
-    "source_credit_url": "https://www.arbeitnow.com/",
-    "score": 43,
+    "source": "Himalayas",
+    "source_credit_url": "https://himalayas.app/",
+    "score": 44,
     "eligibility": "review",
     "reasons": [
       "Full-time role"
     ],
     "flags": [
-      "Must confirm the employer accepts applicants working from India",
       "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
       "Fresher / junior eligibility is not explicit"
     ],
     "exclusions": [],
-    "role_hits": [
-      "quality assurance",
-      "quality engineer"
-    ],
+    "role_hits": [],
     "skill_hits": [
-      "quality assurance"
+      "python",
+      "java"
     ],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "India / worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:17.871437+00:00"
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:34.566805+00:00"
   },
   {
     "id": "e306c04f59465ff2",
@@ -234,8 +130,180 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 7,
-    "screened_at": "2027-01-01T09:55:23.893092+00:00"
+    "posted_age_days": 8,
+    "screened_at": "2027-01-02T09:20:36.447359+00:00"
+  },
+  {
+    "id": "c47a88fc5ac44082",
+    "title": "Technical Manager (Kuala Lumpur, Malaysia)",
+    "company": "Ajax Systems",
+    "location": "Malaysia",
+    "description": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax product portfolio includes 280 devices for intrusion protection, video surveillance, fire and life safety, and comfort and automation. The company employs 5,000 specialists. Ajax Systems continues to rapidly expand its footprint across the ASEAN region, building strong local partnerships and scaling its commercial presence in high-growth markets. As part of this strategy, the company recently launched a state-of-the-art manufacturing facility in Hanoi, Vietnam – a key milestone in its global expansion. The 8,300 m² plant produces the full range of Ajax devices and significantly increases production capacity. This investment reflects Ajax’s long-term commitment to the region and creates exciting opportunities to be part of a fast-growing, truly international business shaping the future of security technology. The company emerged against the backdrop of revolution and war. That's why resilience is the cornerstone of the brand's DNA, and the fight against evil by creating the best security and automation devices is Ajax's unwavering mission. Responsibilities: Revenue/customer impact Promote and introduce product solutions according to customer thesis, technical consultation, and support of key clients. Analyze customer needs in collaboration with the sales department. Support tender submissions and technical proposals Develop system architecture, bill of materials (BOM), and compliance documentation Support proof-of-concept (POC) deployments and system testing Support sales team with follow from leads in our portal. Strategic partnerships/ growth Develop long-term relationships with key partners of the company. Introduce product roadmaps and new features for Ajax Systems distributors, as well as installers. Ensure solutions align with local regulatory requirements Education Teach technical staff at Ajax Systems distributors and dealers to increase their knowledge of products and technology. Conduct technical seminars, exhibitions, presentations, webinars on the product (for customers and company employees). Expert support Act as escalation point for complex technical issues Assist in troubleshooting high-value or strategic projects Support key enterprise deployments when required Product/ internal contribution Test product features and write technical documentation for new products or solutions, and collaborate with the rest of the team. Market research and comparative characteristics of products of the competitors. Key Requirements: 2 or more years of experience in a similar role within alarm, video surveillance, access control, and home automation fields. Excellent working knowledge of intrusion and IP CCTV and access control systems. Experience in installing/designing video surveillance, fire, intrusion, or other security systems. Experience in public speaking (as an advantage). Strong communication skills. Strong English skills (verbal and written). Availability to travel for business. We Offer: Opportunity to work in one of the most recognized and innovative security manufacturers. Opportunity to take on new challenges, advance your career, and make a meaningful impact. Opportunity to be part of a fast-paced and dynamic environment that enco",
+    "url": "https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2",
+    "apply_url": "https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2",
+    "posted_at": "2027-01-02T01:56:02+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Malaysia only",
+    "salary_text": "",
+    "seniority": "Senior",
+    "tags": [
+      "Technical Support"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 40,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:35.071088+00:00"
+  },
+  {
+    "id": "61b6191c3bd306bb",
+    "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+    "company": "Smartsheet",
+    "location": "Bulgaria",
+    "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. As a global leader in Collaborative Work Management and with a market cap of $10bn we've experienced incredible growth in Bulgaria, growing to over 80 engineers over the past year. We're searching for talented and motivated Software Engineers who are passionate about continuous learning and eager to grow along with us in a fast-paced, innovative environment. You will work remotely from Bulgaria and will be reporting to an engineering leader based in Bulgaria. You Will: Design and develop mobile frameworks and features for Smartsheet's native applications on both iOS and Android platforms. Contribute to the full software development lifecycle (SDLC)—defining, designing, implementing, testing, and deploying new features. Participate in troubleshooting and root cause analysis to identify solutions and next steps for production issues. Work autonomously, overseeing essential features and collaborating cross-functionally with product managers, UI designers, senior developers, and testers. Support development across multiple platforms (iOS, Android, Native NDK, etc.). Perform other duties as assigned. You Have: 4+ years of mobile engineering experience, specializing in native iOS development. Experience in developing consumer mobile applications, with a strong understanding of the mobile ecosystem and a customer-focused attitude. Expertise in Swift and Objective-C. Experience in Kotlin, Java, KMM and Terraform is nice to have. Strong proficiency in working with AI. Experience developing clean architecture and integrating RESTful APIs and web services. Experience working in agile environments with frequent production releases. Legally eligible to work in Bulgaria on an ongoing basis. Fluency in English is required. Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity. Get to Know Us: At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together. Equal Opportunity Employer: Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants wi",
+    "url": "https://jobicy.com/jobs/174470-software-engineer-mobile-ios-remote-eligible-in-bulgaria-2",
+    "apply_url": "https://jobicy.com/jobs/174470-software-engineer-mobile-ios-remote-eligible-in-bulgaria-2",
+    "posted_at": "2027-01-02T01:55:24+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Bulgaria only",
+    "salary_text": "",
+    "seniority": "Senior",
+    "tags": [
+      "Software Engineering"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 37,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [
+      "java"
+    ],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:35.097184+00:00"
+  },
+  {
+    "id": "11c50915727d9ec0",
+    "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+    "company": "Rockstardevelopers GmbH",
+    "location": "Berlin",
+    "description": "Du baust KI-Funktionen, die Menschen bei ihrer täglichen Arbeit in einer Anwendung benutzen. Wir suchen jemanden, der das schon einmal bis in den Betrieb gebracht hat: vom Aufruf des Sprachmodells über das geprüfte Ergebnis bis zur Oberfläche. Wer KI bisher nur als Werkzeug beim eigenen Programmieren einsetzt, ist bei dieser Stelle nicht richtig. Wer wir sind Rockstardevelopers wurde 2015 in Mannheim gegründet und hat Büros in Stuttgart und München. Wir haben hunderte Projekte für Enterprise- und Mittelstandskunden umgesetzt. Seit einiger Zeit verschiebt sich unser Schwerpunkt in Richtung KI und Machine Learning, und zwar mit Lösungen, die beim Kunden produktiv gehen. Worum es geht Unser Kunde ist ein Softwarehersteller, dessen Produkte viele Anwender jeden Tag beruflich nutzen, im Web und in der App. In diese Produkte bauen wir gemeinsam mit den Entwicklern des Kunden KI-Funktionen ein. Ein Beispiel: Ein Nutzer spricht oder tippt, was er gerade erledigt hat. Die KI erkennt daraus die einzelnen Vorgänge und legt sie strukturiert an, der Nutzer gibt das Ergebnis frei, dann wird gespeichert. Die Daten in diesen Produkten sind sensibel. Entsprechend sorgfältig arbeiten wir mit ihnen. Du arbeitest in einem gemischten Team und gibst dein Wissen an die Entwickler des Kunden weiter. Der Start ist für Anfang 2027 geplant. Du arbeitest überwiegend remote und bist zum Start und zu einzelnen Terminen vor Ort beim Kunden in Deutschland. Projektsprache ist Deutsch. Der Kunde will ein festes Team, in dem das Wissen bleibt. Deshalb suchen wir dich in Festanstellung. Aufgaben KI-Funktionen in bestehende Apps und Weboberflächen einbauen Backend-Dienste für den KI-Teil entwickeln: Modellaufrufe, Werkzeugaufrufe (Tool Calling) und Ergebnisse in einem festen Schema Gesprochene und getippte Eingaben verarbeiten, bis zum geprüften Datensatz Die Freigabe durch den Menschen als festen Schritt im Ablauf bauen Testfälle mit erwartetem Ergebnis aufbauen, damit jede Änderung an Prompt oder Modell messbar wird Sorgfältig mit sensiblen Daten umgehen: so wenige Daten wie möglich ans Modell geben, Kunden sauber voneinander trennen, Zugriffe protokollieren Dein Vorgehen im Team erklären und die Entwickler des Kunden mitnehmen Das musst du mitbringen Jeder Punkt muss im Lebenslauf nachweisbar sein. Mindestens fünf Jahre Softwareentwicklung nach Ausbildung oder Studium Mindestens eine KI-Funktion auf Basis eines Sprachmodells, die du selbst gebaut hast und die Endnutzer in einem Produkt verwenden Werkzeugaufrufe (Tool Calling) oder strukturierte Ausgaben mit festem Schema in einem Projekt eingesetzt Du hast schon gemessen, ob eine KI-Funktion nach einer Änderung noch richtig arbeitet, mit Testfällen und erwartetem Ergebnis Mindestens drei Jahre Backend-Entwicklung mit TypeScript (Node.js) oder Python Mindestens zwei Jahre Frontend-Entwicklung mit Angular, React oder Vue Deutsch mindestens auf C1-Niveau, in Wort und Schrift Das bringst du idealerweise mit Das ist kein Muss, aber je mehr davon, desto besser: Entwicklung mobiler Apps, zum Beispiel mit Flutter oder React Native Spracherkennung (Speech-to-Text) in einem Projekt Selbst betriebene offene Sprachmodelle Ein Projekt mit besonders schützenswerten Daten und den Auflagen, die dazugehören Cloud-Betrieb auf AWS oder Azure Erfahrung damit, ein bestehendes Produkt zu erweitern, ohne den Kern umzubauen Arbeit in SAFe-Programmen (Release Train, PI-Planning) Was wir bieten Echte Produktivprojekte: KI-Funktionen, die beim Ku",
+    "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+    "posted_at": "2027-01-01T14:02:16+00:00",
+    "employment_type": "['Unbefristeter arbeitsvertrag', 'berufserfahren']",
+    "remote_status": "yes",
+    "remote_scope": "Berlin",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Remote",
+      "Software Development"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 37,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [
+      "ros"
+    ],
+    "skill_hits": [
+      "python",
+      "ros"
+    ],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2027-01-02T09:20:32.493047+00:00"
+  },
+  {
+    "id": "9998d740785cc441",
+    "title": "Sr Data Engineer - Healthcare, HIPPA, Databricks, Apache Spark",
+    "company": "Everforth, Cybercoders",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: Boston, Massachusetts Job Description Job Description Sr Data Engineer Senior Data Engineer Healthcare (Medicare/Medicaid) Position Overview We are seeking a Senior Data Engineer to design, build, and operate robust, secure, and scalable data platforms that enable analytics and product teams supporting Medicare and Medicaid programs. This role will lead data architecture and implementation efforts across cloud environments with a focus on Apache Spark and Databricks-based processing, AWS data services, and strict healthcare compliance (HIPAA/HIPPA). The ideal candidate pairs deep technical expertise in large-scale data engineering with domain knowledge of healthcare payer systems to deliver high-quality, governed data solutions. Qualifications 7+ years of data engineering experience building production data platforms and pipelines, with demonstrable experience in Healthcare, Medicare, or Medicaid data domains. Deep understanding of healthcare data standards, privacy, and compliance experience working under HIPAA/HIPPA constraints and implementing appropriate security and encryption controls. Databricks experience (Delta Lake, Unity Catalog, Workflows). Strong hands-on experience with Apache Spark for large-scale data processing. Experience with AWS data services (S3, Glue, Redshift, EMR, Lambda, Kinesis) and cloud-native architecture patterns. Proficient with SQL and relational databases (PostgreSQL, MySQL) and comfortable working with NoSQL stores (MongoDB, Cassandra) as needed. Proven experience building batch and streaming data pipelines, and knowledge of stream-processing frameworks (Kafka, Kafka Streams, Flink, or Beam). Strong data modeling skills (dimensional modeling, star schema), experience with parquet/columnar formats, and techniques for performance tuning. Proficiency in Python, PySpark, Scala, or Java for ETL/ELT development. Familiarity with orchestration and workflow tools (Airflow), transformation frameworks (DBT), and serverless ETL (AWS Glue). Key Responsibilities Design, develop, and maintain large-scale ETL/ELT data pipelines using Apache Spark and Databricks to process Medicare and Medicaid datasets reliably and efficiently. Collaborate with architects, data scientists, product managers, and clinical/operations stakeholders to translate healthcare business requirements into scalable data solutions. Implement batch and stream processing solutions to support real-time and near-real-time use cases (monitoring, claims processing, quality metrics). Lead data modeling and transformation work for analytical and reporting systems (dimensional modeling, star schemas, and performance tuning). Build and operate cloud-native data platforms using AWS data services (S3, Glue, Redshift, EMR, Kinesis, Lambda) with strong emphasis on security, encryption, and HIPAA/HIPPA compliance. Ensure data quality, lineage, and governance through automated testing, validation, and observability (data testing frameworks, monitoring, logging, and metrics). Optimize storage formats and query performance (Parquet, Avro, ORC, Delta Lake), and manage partitioning, indexing, sharding, and other tuning strategies. Design and implement CI/CD for data pipelines, infrastructure-as-code (Terraform), containerized deployments (Docker, Kubernetes), and version control (Git). Mentor and guide junior engineers, perform code reviews, and promote best practices for reproducible, maintainable, and secure data engineering. Contribute to the evaluati",
+    "url": "https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "posted_at": "2027-01-01T17:01:07+00:00",
+    "employment_type": "",
+    "remote_status": "yes",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Full-Stack Programming"
+    ],
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
+    "score": 36,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [
+      "python",
+      "mysql",
+      "java"
+    ],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2027-01-02T09:20:36.305457+00:00"
   },
   {
     "id": "a030bfe5a9ad0ea2",
@@ -274,8 +342,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 19,
-    "screened_at": "2027-01-01T09:55:23.958651+00:00"
+    "posted_age_days": 20,
+    "screened_at": "2027-01-02T09:20:36.508256+00:00"
   },
   {
     "id": "6dccfcb9abb28b4d",
@@ -316,8 +384,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 12,
-    "screened_at": "2027-01-01T09:55:23.612538+00:00"
+    "posted_age_days": 13,
+    "screened_at": "2027-01-02T09:20:36.197202+00:00"
   },
   {
     "id": "cf50c8245adc7509",
@@ -359,31 +427,193 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:19.328323+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2027-01-02T09:20:33.935869+00:00"
   },
   {
-    "id": "8f7005621323c87c",
-    "title": "Product Owner",
-    "company": "Jobsity",
+    "id": "e4c317a6936bfdc1",
+    "title": "Information Security Engineer - Application Security",
+    "company": "Camunda",
+    "location": "Remote",
+    "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the Role: Hi there! We're hiring an Information Security Engineer with a focus on Application Security to join our Information Security team at Camunda. We are a team that takes security seriously without making it feel like a locked door. We work in a transparent, straightforward way, and we care about doing the work right rather than just checking a compliance box. You will work side by side with our R&D engineers: reviewing designs, threat modeling new features, digging into code and helping teams make good, risk-based decisions about the vulnerabilities that come in. You'll also help build the internal tools that make this work scale, including our CVE registry and the LLM-assisted workflows we use to analyse code and triage findings. Camunda is an AI-first company, and InfoSec is no exception: AI agents are part of how we review code, assess vulnerabilities, and build our tools. You will help shape how that works. This is a hands-on role for someone who already has solid AppSec foundations and wants to grow. We are a generalist team, so you will also take part in our on-call rotation and incident response, and get exposure to other areas of security. But most of your time will be spent with engineers and building and maintaining internal tools and processes. What You Will Do Vulnerability management : triage findings from SCA, container and code scanning, external reports and internal security testing; assess whether Camunda is actually affected; agree fix / mitigate / accept with engineering and follow through to release. Threat modeling and security reviews : run threat modeling sessions and design reviews with R&D teams for new features and architecture changes, and turn the results into concrete, prioritised actions. Code analysis with LLMs : use and improve LLM-assisted tooling (agents, prompts, reusable skills) to review code, validate findings and reproduce issues, while applying your own judgement to know when the model is wrong. Build internal security tooling : contribute to the CVE registry and related automation that connects scanners, engineering teams, and customer communication. Much of it is built on Camunda itself. Help engineers do the secure thing by default : answer questions, review pull requests, improve guidelines and oc",
+    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610",
+    "posted_at": "2027-01-02T06:40:14+00:00",
+    "employment_type": "['Full Time']",
+    "remote_status": "yes",
+    "remote_scope": "Remote",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Products"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:30.759599+00:00"
+  },
+  {
+    "id": "aeeee8703a816daf",
+    "title": "Product Builder",
+    "company": "Camunda",
+    "location": "Remote",
+    "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the role: Curious about the kind of challenges you'll work on at Camunda? Watch this quick 30-minute talk from our engineers to learn more about the new Camunda Exporter and how we’re solving complex problems at scale What You’ll Be Doing: We are looking for a Product Builder to join the IDP & RPA pod. You will take real problems from customers, decide what is worth solving, and build and ship the solution yourself, using AI tools to get from idea to production quickly without lowering the bar. Product Building is how Camunda's Experience organization builds the applications people use on top of Camunda 8, such as Hub, Operate, and ProcessOS. Small pods of builders own a product area from customer problem to shipped change, with no hand-offs between product management, design, and engineering. We are setting this model up now, so you will help shape how it works. The IDP & RPA pod builds how Camunda processes work with documents and legacy applications. With intelligent document processing (IDP), customers create extraction and classification templates in Camunda Hub and publish them so a process can use AI to turn invoices and other documents into structured data. With robotic process automation (RPA), customers integrate legacy applications that have no APIs, using Robot Framework scripts on a standalone RPA worker. The hard problems come with putting LLMs into customer processes: extraction quality, model and prompt choices, testing and trust, and working for AI agents as well as for people. What You Will Do Help shape product direction for IDP & RPA by combining customer input, usage data, and field feedback into clear priorities. Partner with the other builders and product strategy to turn problems into shipped features, using short written proposals and prototypes to align early. Make judgment calls with incomplete information within your scope and own the outcome. Communicate trade-offs and decisions clearly to stakeholders who don't live in the details the way you do. Use AI tools across the whole loop, from specs to prototypes to production-ready code, and hold a high bar for what you ship by reviewing and improving the output rather than accepting it. Build, test, and ship improvements to the IDP & RPA experience, reading errors and traci",
+    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-product-builder-367497",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-product-builder-367497",
+    "posted_at": "2027-01-02T06:40:14+00:00",
+    "employment_type": "['Full Time']",
+    "remote_status": "yes",
+    "remote_scope": "Remote",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Products"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:30.772737+00:00"
+  },
+  {
+    "id": "37cc6246ff918c86",
+    "title": "Product Manager – Core Banking Global",
+    "company": "Bold +",
     "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica,",
-    "description": "About the role At Jobsity , we are looking for a creative, proactive, and business-oriented Product Owner who is passionate about turning ideas into meaningful products and solutions. As our first dedicated Product Owner, you will have the opportunity to shape how we approach product development, innovation, and strategic initiatives across the organization. You will work closely with executive leadership, developers, project managers, and cross-functional teams to identify opportunities, understand business challenges, define product visions, and transform ideas into actionable solutions. We're looking for someone who doesn't simply wait for requirements but actively challenges assumptions, proposes new ideas, leverages artificial intelligence, and takes ownership of turning concepts into tangible results. This is an exciting opportunity for someone with an entrepreneurial mindset who thrives in dynamic environments and wants to make a direct impact on how an international technology company builds and evolves its products. Key responsibilities Take ownership of internal products and strategic initiatives throughout their lifecycle, from initial concept to implementation and continuous improvement. Translate ambiguous business needs and high-level ideas into clear, actionable product requirements. Define product visions, roadmaps, priorities, features, and expected business outcomes. Develop and maintain product backlogs, user stories, functional specifications, and acceptance criteria. Identify opportunities to improve existing products, internal platforms, and business processes. Collaborate closely with developers, project managers, executive leadership, and cross-functional stakeholders. Prioritize product opportunities based on user needs, business value, and technical feasibility. Leverage AI-powered tools for product discovery, research, ideation, requirements definition, rapid prototyping, and workflow optimization. Proactively identify roadblocks and ensure initiatives maintain momentum. Monitor product progress, define success metrics, and identify continuous improvement opportunities. Contribute to establishing product management practices, documentation standards, and workflows across Jobsity . Promote a product-oriented and AI-enabled mindset throughout the organization. What we're looking for Ideally, 1+ year of relevant professional experience in Product Ownership, Product Management, Digital Product Development, Product Innovation, or related roles. Demonstrated experience taking ownership of digital products, features, or strategic initiatives. Ability to translate business challenges into actionable product requirements and solutions. Strong understanding of product discovery, prioritization, roadmap development, and product lifecycle management. Hands-on experience using generative AI tools to solve problems, improve workflows, or accelerate product development. Strong business acumen and the ability to connect product decisions with meaningful business outcomes. Understanding of software development processes and the ability to collaborate effectively with technical teams. Exceptional communication, stakeholder management, and problem-solving skills. Ability to influence others without formal managerial authority. Strong creativity, critical thinking, initiative, and accountability. Comfort working independently in dynamic and evolving environments. Strong spoken and written English proficiency (B2 minimum, C1 prefe",
-    "url": "https://himalayas.app/companies/jobsity/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fjobsity%2Fjobs%2Fproduct-owner",
-    "apply_url": "https://himalayas.app/companies/jobsity/jobs/product-owner?utm_source=api",
-    "posted_at": "2027-01-01T06:53:46+00:00",
+    "description": "Bold Nuestra compañía fue fundada en Mayo de 2019 por un equipo de personas increíbles y con una experiencia única, el grupo de fundadores está conformado por los creadores de PayU Latam y otras empresas expertas en tecnología financiera. Estamos creando soluciones de pago y de banca para MiPymes, independientes y emprendedores en Colombia. Actualmente contamos con más de 550.000 clientes registrados en nuestra plataforma y hemos recibido más de USD $120 millones de fondos de inversión nacionales y extranjeros, somos una de las startups de más rápido crecimiento en LatAm en el sector fintech. Bold es una fintech que provee una solución de pagos a los microempresarios para recibir pagos con tarjetas débito, crédito y billeteras a través de datáfonos y links de pago. Sin embargo, la visión de Bold es más ambiciosa que ser una empresa de pagos y estamos trabajando para volvernos una plataforma de servicios financieros y tecnológicos para las pequeñas empresas en el país, complementando las soluciones de pagos y banca con otros productos de software conexos a toda nuestra propuesta de valor. Nuestra misión en Bold es liberar el potencial de los emprendedores. En Bold creemos firmemente que podemos ayudar a los pequeños emprendedores a desarrollar sus negocios ofreciendo servicios financieros y tecnológicos hechos a su medida, que sean amigables y cercanos. En Bold definimos los siguientes valores como los pilares de nuestra cultura organizacional: Maestría, Pensamiento crítico, Trabajo en equipo, Sentido de urgencia, Somos abiertos y el cliente el centro de lo que hacemos. Para más información acerca de Bold visita nuestro sitio web: El Rol Como Product Manager – Core Banking Global , serás responsable de convertir la Cuenta Digital de Bold en una plataforma que pueda operar en múltiples países, y de liderar el lanzamiento de su primer caso de éxito: la cuenta en Perú, incluyendo la licencia para operar en ese mercado. Tu objetivo principal será diseñar un core bancario reutilizable (ledger, multi-moneda, rieles y reportería regulatoria) que reduzca el costo y el tiempo de abrir cada nuevo mercado, garantizando una experiencia bancaria simple, confiable y regulatoriamente sólida. Tu squad construirá la base común sobre la que cada squad de Banking atenderá todos los países, y definirá qué se estandariza en la plataforma y qué se localiza en cada mercado. Trabajarás con equipos transversales (ingeniería, diseño, datos, compliance, riesgos, finance y legal), así como con el equipo de fundadores y liderazgo ejecutivo. Deberás Definir la estrategia, visión y roadmap de la plataforma del core de la cuenta para operar en múltiples países. Ser responsable del lanzamiento de la cuenta en Perú, desde el discovery y los requerimientos funcionales hasta la puesta en producción y la adopción por parte de los clientes. Ser responsable de la licencia para operar en Perú, trabajando con Legal, Compliance y las autoridades y proveedores locales en los requisitos regulatorios del mercado. Definir qué componentes del producto son comunes a todos los países y cuáles se localizan (moneda, regulación, rieles de pago, reportes regulatorios y proveedores locales), y preparar la plataforma para las siguientes fases. Trabajar de la mano con los equipos de Compliance, Riesgo, Financiero y Legal para garantizar que el producto cumpla con la regulación aplicable a cuentas y productos de depósito en cada país (en Perú, la normativa de la SBS; en Colombia, la de la Supe",
+    "url": "https://himalayas.app/companies/bold-plus/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fbold-plus%2Fjobs%2Fproduct-manager-core-banking-global",
+    "apply_url": "https://himalayas.app/companies/bold-plus/jobs/product-manager-core-banking-global?utm_source=api",
+    "posted_at": "2027-01-02T05:22:06+00:00",
     "employment_type": "Full Time",
     "remote_status": "yes",
     "remote_scope": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica,",
     "salary_text": "",
-    "seniority": "['Entry-level']",
+    "seniority": "['Mid-level']",
     "tags": [
-      "Product-Owner",
       "Product-Manager",
-      "Technical-Product-Manager",
-      "Product-Strategy-Manager"
+      "Banking-Product-Manager",
+      "Fintech-Product-Manager"
     ],
     "source": "Himalayas",
     "source_credit_url": "https://himalayas.app/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:34.458846+00:00"
+  },
+  {
+    "id": "bd6b3b092a7d5bb8",
+    "title": "Sr Analyst - MS Remote Desktop Services (RDS),Remote Desktop Support (IN)",
+    "company": "HCLTech",
+    "location": "India",
+    "description": "Job Summary This role is responsible for delivering prompt and effective Level 1 support for Microsoft Remote Desktop Services (RDS) environments, addressing user issues and incidents through remote troubleshooting. The individual ensures resolution of assigned tickets within defined service levels, maintains accurate documentation, and contributes to a positive user experience by adhering to organizational quality and compliance standards. Key Responsibilities 1 Troubleshoot and resolve user incidents using MS Remote Desktop Services RDS tools providing support for hardware software and basic network issues via remote channels such as phone email or chat within agreed SLA timelines 2 Utilize RDS management consoles and remote assistance utilities to diagnose and address user session problems application access issues and connectivity errors 3 Document ticket resolutions and actions taken in the service management platform ensuring accuracy and completeness for all support interactions 4 Adhere to quality standards for communication and technical troubleshooting following company protocols for voice accent and technical monitoring 5 Escalate unresolved or complex RDS problems to higher level support teams by following prescribed escalation and shift handover processes 6 Update and maintain knowledge base articles related to RDS support procedures and participate in ongoing skill development activities Skill Requirements 1. Strong understanding of MS Remote Desktop Services RDS fundamentals and remote desktop support procedures 2. Experience with RDS management tools and remote troubleshooting utilities 3. Good knowledge of Windows OS environments user session management and basic networking concepts 4. Familiarity with ticketing systems and service management platforms 5. Good communication skills for user interaction and technical documentation Other Requirements 1. Optional but valuable: Microsoft Certified: Windows Server Fundamentals or Microsoft Certified: Modern Desktop Administrator Associate. Originally posted on Himalayas",
+    "url": "https://himalayas.app/companies/hcltech/jobs/https%3A%2F%2Fhimalayas.app%2Fcompanies%2Fhcltech%2Fjobs%2Fsr-analyst-ms-remote-desktop-services-rds-remote-desktop-support-in",
+    "apply_url": "https://himalayas.app/companies/hcltech/jobs/sr-analyst-ms-remote-desktop-services-rds-remote-desktop-support-in?utm_source=api",
+    "posted_at": "2027-01-02T03:43:57+00:00",
+    "employment_type": "Full Time",
+    "remote_status": "yes",
+    "remote_scope": "India only",
+    "salary_text": "",
+    "seniority": "['Senior']",
+    "tags": [
+      "IT-Support-Specialist",
+      "Desktop-Support-Specialist",
+      "Remote-Desktop-Support",
+      "Technical-Support-Analyst"
+    ],
+    "source": "Himalayas",
+    "source_credit_url": "https://himalayas.app/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "yes",
+    "remote_scope_reason": "India / worldwide / APAC scope indicated",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:34.644567+00:00"
+  },
+  {
+    "id": "f4b6051888242607",
+    "title": "Performance Marketer (Remote - Turkey)",
+    "company": "EverAI",
+    "location": "Türkiye",
+    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role This is a hands-on role for someone who can execute fast, iterate with creative and funnel inputs, and scale what works. You’ll inherit high-performing campaigns and work directly with our CMO to double down on growth. You’ll then also have the opportunity to test and scale new channels (TikTok, Meta, Snapchat, Native, ASA) depending on performance and market constraints. Your Responsibilities Campaign Ownership and Scaling Take the lead on one or two paid acquisition channels (e.g., Meta, TikTok, Google, etc.), with potential to expand scope based on performance Contribute to building scalable acquisition funnels, from execution to iteration, with aggressive growth targets in mind Run high-velocity testing loops (creatives, audiences, placements) to improve CAC and LTV Performance Analysis and Strategy Monitor performance daily using tools like Voluum, GA4, and internal dashboards Drive decision-making through deep analysis of CPA, ROAS, retention, and cohort behavior Build and maintain internal reporting frameworks that guide strategic shifts and tactical moves Creative & Funnel Optimization Own the creative briefing process: define hooks, formats, and angles based on performance patterns Collaborate closely with the content and product teams to launch and iterate on high-converting landing pages Implement systems to reduce creative fatigue and increase speed of testing Partnership Management & Media Strategy Build strong relationships with traffic sources and negotiate premium placements and custom deals Explore new acquisition opportunities (networks, formats, tools) and build internal evaluation criteria Stay ahead of ecosystem changes (platform rules, algorithm shifts) and adapt strategy accordingly Automation & Scaling Systems Identify opportunities to streamline acquisition processes through automation and internal tools Create SOPs, pla",
+    "url": "https://jobicy.com/jobs/174502-performance-marketer-remote-turkey-2",
+    "apply_url": "https://jobicy.com/jobs/174502-performance-marketer-remote-turkey-2",
+    "posted_at": "2027-01-02T04:01:30+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Türkiye only",
+    "salary_text": "EUR 47000 - 65000 per year",
+    "seniority": "Director",
+    "tags": [
+      "Marketing & Sales"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
     "score": 30,
     "eligibility": "review",
     "reasons": [
@@ -402,186 +632,149 @@
     "remote_scope_status": "unknown",
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
+    "salary_basis": "non-INR or ambiguous",
     "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:21.993688+00:00"
+    "screened_at": "2027-01-02T09:20:34.897506+00:00"
   },
   {
-    "id": "906a703d561bc850",
-    "title": "CEO Office - AI Neobank App",
-    "company": "BJAK",
-    "location": "Thailand",
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for strong operators to join the CEO Office for BJAK's AI Neobank app expansion. This role is for someone who can help turn CEO priorities into execution across product, hiring, licensing, partnerships, market launch and daily operating rhythm. What You'll Own Drive CEO-level priorities from problem definition to execution.  Track OKRs, decisions, blockers, owners and deadlines across teams.  Support licensing applications, country expansion, hiring, partnerships and strategic projects.  Prepare clear briefs, updates, research notes, meeting follow-ups and action trackers. Work across product, engineering, finance, legal, compliance, operations and country teams.  Identify execution gaps and push teams to close them.  Own urgent business problems that do not fit neatly into one department. What We're Looking For  High-ownership business generalist with strong execution discipline.  Clear writer, structured thinker and strong follow-through operator.  Able to work directly with senior leadership and cross-functional teams.  Comfortable handling ambiguity, urgent problems and shifting priorities.  Strong judgement on what matters, what is blocked and what needs escalation.  Able to keep teams moving without creating unnecessary process.  Experience in startups, consulting, operations, strategy, fintech or founder-led environments is a strong advantage. The Kind of Builder We Want  Turns unclear priorities into clear actions.  Can chase, unblock and execute without being chased.  Writes updates that make decisions easier.  Stays calm when many things are moving at once.  Cares about outcomes more than visibility. This Role Is Not For People who only want to attend meetings.  Candidates who cannot follow up aggressively and professionally.  Those who need fixed scope and slow timelines.  People who avoid messy cross-functional problems.  People who produce long updates without clear decisions or next actions Location This role is remote, but candidates must be based in Thailand . We are hiring specifically for this market, so applicants should already be based in Thailand . Language English is our main working language across global teams. Strong English communication is required. Interview Process: Our process is designed to move fast: Online assessment or practical task Role-specific interview CEO / final round For strong candidates, we aim to complete the proc",
-    "url": "https://jobicy.com/jobs/174107-ceo-office-ai-neobank-app-2",
-    "apply_url": "https://jobicy.com/jobs/174107-ceo-office-ai-neobank-app-2",
-    "posted_at": "2027-01-01T03:26:12+00:00",
+    "id": "06d72dde86723310",
+    "title": "Performance Marketer (Remote - Ukraine)",
+    "company": "EverAI",
+    "location": "Ukraine",
+    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role This is a hands-on role for someone who can execute fast, iterate with creative and funnel inputs, and scale what works. You’ll inherit high-performing campaigns and work directly with our CMO to double down on growth. You’ll then also have the opportunity to test and scale new channels (TikTok, Meta, Snapchat, Native, ASA) depending on performance and market constraints. Your Responsibilities Campaign Ownership and Scaling Take the lead on one or two paid acquisition channels (e.g., Meta, TikTok, Google, etc.), with potential to expand scope based on performance Contribute to building scalable acquisition funnels, from execution to iteration, with aggressive growth targets in mind Run high-velocity testing loops (creatives, audiences, placements) to improve CAC and LTV Performance Analysis and Strategy Monitor performance daily using tools like Voluum, GA4, and internal dashboards Drive decision-making through deep analysis of CPA, ROAS, retention, and cohort behavior Build and maintain internal reporting frameworks that guide strategic shifts and tactical moves Creative & Funnel Optimization Own the creative briefing process: define hooks, formats, and angles based on performance patterns Collaborate closely with the content and product teams to launch and iterate on high-converting landing pages Implement systems to reduce creative fatigue and increase speed of testing Partnership Management & Media Strategy Build strong relationships with traffic sources and negotiate premium placements and custom deals Explore new acquisition opportunities (networks, formats, tools) and build internal evaluation criteria Stay ahead of ecosystem changes (platform rules, algorithm shifts) and adapt strategy accordingly Automation & Scaling Systems Identify opportunities to streamline acquisition processes through automation and internal tools Create SOPs, pla",
+    "url": "https://jobicy.com/jobs/174501-performance-marketer-remote-ukraine-2",
+    "apply_url": "https://jobicy.com/jobs/174501-performance-marketer-remote-ukraine-2",
+    "posted_at": "2027-01-02T04:01:10+00:00",
     "employment_type": "['Full-Time']",
     "remote_status": "yes",
-    "remote_scope": "Thailand only",
-    "salary_text": "",
+    "remote_scope": "Ukraine only",
+    "salary_text": "EUR 47000 - 65000 per year",
+    "seniority": "Director",
+    "tags": [
+      "Marketing & Sales"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "non-INR or ambiguous",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:34.904422+00:00"
+  },
+  {
+    "id": "de903a88a2d344d4",
+    "title": "Performance Marketer (Remote - Greece)",
+    "company": "EverAI",
+    "location": "Greece",
+    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role This is a hands-on role for someone who can execute fast, iterate with creative and funnel inputs, and scale what works. You’ll inherit high-performing campaigns and work directly with our CMO to double down on growth. You’ll then also have the opportunity to test and scale new channels (TikTok, Meta, Snapchat, Native, ASA) depending on performance and market constraints. Your Responsibilities Campaign Ownership and Scaling Take the lead on one or two paid acquisition channels (e.g., Meta, TikTok, Google, etc.), with potential to expand scope based on performance Contribute to building scalable acquisition funnels, from execution to iteration, with aggressive growth targets in mind Run high-velocity testing loops (creatives, audiences, placements) to improve CAC and LTV Performance Analysis and Strategy Monitor performance daily using tools like Voluum, GA4, and internal dashboards Drive decision-making through deep analysis of CPA, ROAS, retention, and cohort behavior Build and maintain internal reporting frameworks that guide strategic shifts and tactical moves Creative & Funnel Optimization Own the creative briefing process: define hooks, formats, and angles based on performance patterns Collaborate closely with the content and product teams to launch and iterate on high-converting landing pages Implement systems to reduce creative fatigue and increase speed of testing Partnership Management & Media Strategy Build strong relationships with traffic sources and negotiate premium placements and custom deals Explore new acquisition opportunities (networks, formats, tools) and build internal evaluation criteria Stay ahead of ecosystem changes (platform rules, algorithm shifts) and adapt strategy accordingly Automation & Scaling Systems Identify opportunities to streamline acquisition processes through automation and internal tools Create SOPs, pla",
+    "url": "https://jobicy.com/jobs/174500-performance-marketer-remote-greece-2",
+    "apply_url": "https://jobicy.com/jobs/174500-performance-marketer-remote-greece-2",
+    "posted_at": "2027-01-02T04:00:49+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Greece only",
+    "salary_text": "EUR 47000 - 65000 per year",
+    "seniority": "Director",
+    "tags": [
+      "Marketing & Sales"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "non-INR or ambiguous",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:34.911323+00:00"
+  },
+  {
+    "id": "e901cea5feac4dbc",
+    "title": "Performance Marketer (Remote - Bulgaria)",
+    "company": "EverAI",
+    "location": "Bulgaria",
+    "description": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23 Michael Monin [Co-founder & CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder & CMO] • 8+ years in Customer Acquisition & E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&A • Ex-CFO/M&A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role This is a hands-on role for someone who can execute fast, iterate with creative and funnel inputs, and scale what works. You’ll inherit high-performing campaigns and work directly with our CMO to double down on growth. You’ll then also have the opportunity to test and scale new channels (TikTok, Meta, Snapchat, Native, ASA) depending on performance and market constraints. Your Responsibilities Campaign Ownership and Scaling Take the lead on one or two paid acquisition channels (e.g., Meta, TikTok, Google, etc.), with potential to expand scope based on performance Contribute to building scalable acquisition funnels, from execution to iteration, with aggressive growth targets in mind Run high-velocity testing loops (creatives, audiences, placements) to improve CAC and LTV Performance Analysis and Strategy Monitor performance daily using tools like Voluum, GA4, and internal dashboards Drive decision-making through deep analysis of CPA, ROAS, retention, and cohort behavior Build and maintain internal reporting frameworks that guide strategic shifts and tactical moves Creative & Funnel Optimization Own the creative briefing process: define hooks, formats, and angles based on performance patterns Collaborate closely with the content and product teams to launch and iterate on high-converting landing pages Implement systems to reduce creative fatigue and increase speed of testing Partnership Management & Media Strategy Build strong relationships with traffic sources and negotiate premium placements and custom deals Explore new acquisition opportunities (networks, formats, tools) and build internal evaluation criteria Stay ahead of ecosystem changes (platform rules, algorithm shifts) and adapt strategy accordingly Automation & Scaling Systems Identify opportunities to streamline acquisition processes through automation and internal tools Create SOPs, pla",
+    "url": "https://jobicy.com/jobs/174499-performance-marketer-remote-bulgaria-2",
+    "apply_url": "https://jobicy.com/jobs/174499-performance-marketer-remote-bulgaria-2",
+    "posted_at": "2027-01-02T04:00:33+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Bulgaria only",
+    "salary_text": "EUR 47000 - 65000 per year",
+    "seniority": "Director",
+    "tags": [
+      "Marketing & Sales"
+    ],
+    "source": "Jobicy",
+    "source_credit_url": "https://jobicy.com/",
+    "score": 30,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role",
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "non-INR or ambiguous",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:34.918218+00:00"
+  },
+  {
+    "id": "71be3a164aa11a76",
+    "title": "Product Design Lead",
+    "company": "Carrot",
+    "location": "Anywhere",
+    "description": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com . About Carrot Carrot is the leading global fertility and family-building platform providing care for everyone, everywhere. Trusted by more than a thousand multinational employers, health plans, and health systems, Carrot's comprehensive clinical program delivers industry-leading cost savings for employers and award-winning experiences for millions of people worldwide. From maternity through menopause and pre-pregnancy through parenting, Carrot is dedicated to expanding access and improving outcomes. Carrot empowers members with compassionate, personalized, and inclusive support. The Opportunity 🚀 We're looking for a Lead Product Designer to shape the end-to-end experience for members. You'll own design from concept through execution for our mobile app priorities. You'll report to our Manager of Product and be the design lead for this team, with the opportunity to pair with product designers working on other parts of the Carrot experience. The work spans two levels. You'll go deep on individual mobile-first experiences, including Sprints, our program for members working on their metabolic health alongside fertility, pregnancy, and menopause care. You'll also design how distinct pieces of the member experience fit together into one seamless mobile experience. What You’ll Own 💼 In this role, you will: Own mobile design end to end — concept through high-fidelity execution on iOS and Android. Bring the pieces together — design the information architecture and navigation that make distinct parts of the member experience feel like one product. Design for return, not just first use — drive adoption and retention through experiences that earn a member's attention daily, weekly, and monthly. Make complexity feel simple — turn large, dynamic, nuanced information into something members trust at a glance. Partner closely with our Content Designer so visual and written communication land as one experience. Ground decisions in evidence — run qualitative and quantitative research, and use it to back what we build. Grow our design system with accessibility, consistency, and scalability in mind. What Success Looks Like 📈 In your first 12–18 months, you will have: Shipped design work that measurably moved member adoption and engagement, with metrics you can point to. Conducted user research and testing and developed a sharp sense of updates to best drive member engagement and busines",
+    "url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+    "apply_url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+    "posted_at": "2027-01-02T00:07:50+00:00",
+    "employment_type": "['Full-Time']",
+    "remote_status": "yes",
+    "remote_scope": "Anywhere",
+    "salary_text": "USD 145000 - 170000 per year",
     "seniority": "Senior",
     "tags": [
-      "Project & Program Management"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.336458+00:00"
-  },
-  {
-    "id": "3cdad9880cbfaf70",
-    "title": "Chief of Staff - AI Neobank App",
-    "company": "BJAK",
-    "location": "China",
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for a Chief of Staff - AI Neobank App to help drive BJAK's AI Neobank expansion across products, markets and teams. This is a senior execution role for someone who can align leadership, drive operating cadence, solve cross-functional problems and turn strategy into measurable progress. What You'll Own Drive strategic execution across AI Neobank priorities.  Build and manage operating rhythm, OKRs, leadership updates, decision tracking and accountability.  Coordinate major workstreams across product, engineering, licensing, market expansion, partnerships, finance and operations.  Prepare concise decision memos, board / leadership materials, execution plans and performance reviews.  Identify gaps, risks and dependencies before they become serious blockers.  Help leadership make sharper trade-offs on people, capital, product and market priorities.  Own special projects that require senior judgement and cross-functional authority. What We're Looking For  Strong operator with experience driving strategic execution across teams.  Excellent judgement, communication, prioritization and follow-through.  Able to work with founders, CEOs, leadership teams and senior external stakeholders. Comfortable operating in ambiguity with limited guidance.  Can go from high-level strategy to detailed execution without losing quality.  Strong writing, business analysis and problem-solving skills.  Experience in startups, consulting, strategy, operations, fintech, financial services or regional expansion is a strong advantage. The Kind of Builder We Want  Makes the company move faster and with more clarity.  Can challenge, align and unblock teams without adding bureaucracy.  Stays close to facts, numbers, owners and deadlines.  Balances strategic judgement with hands-on execution.  Low ego, high ownership and strong bias for action. This Role Is Not For People who want a purely advisory role.  Candidates who cannot handle pressure, ambiguity or senior accountability.  People who create process without improving execution.  Those who avoid operational details.  People who prefer status over ownership. Location This role is remote, but candidates must be based in China . We are hiring specifically for this market, so applicants should already be based in China . Language English is our main working language across global teams. Strong English communication is required. Interview Proce",
-    "url": "https://jobicy.com/jobs/174105-chief-of-staff-ai-neobank-app-2",
-    "apply_url": "https://jobicy.com/jobs/174105-chief-of-staff-ai-neobank-app-2",
-    "posted_at": "2027-01-01T03:26:08+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "China only",
-    "salary_text": "",
-    "seniority": "Director",
-    "tags": [
-      "Product & Operations"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.350778+00:00"
-  },
-  {
-    "id": "70621b93cc625274",
-    "title": "Chief of Staff",
-    "company": "BJAK",
-    "location": "Thailand",
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for a Chief of Staff to help drive BJAK's AI Neobank expansion across products, markets and teams. This is a senior execution role for someone who can align leadership, drive operating cadence, solve cross-functional problems and turn strategy into measurable progress. What You'll Own Drive strategic execution across AI Neobank priorities.  Build and manage operating rhythm, OKRs, leadership updates, decision tracking and accountability.  Coordinate major workstreams across product, engineering, licensing, market expansion, partnerships, finance and operations.  Prepare concise decision memos, board / leadership materials, execution plans and performance reviews.  Identify gaps, risks and dependencies before they become serious blockers.  Help leadership make sharper trade-offs on people, capital, product and market priorities.  Own special projects that require senior judgement and cross-functional authority. What We're Looking For  Strong operator with experience driving strategic execution across teams.  Excellent judgement, communication, prioritization and follow-through.  Able to work with founders, CEOs, leadership teams and senior external stakeholders. Comfortable operating in ambiguity with limited guidance.  Can go from high-level strategy to detailed execution without losing quality.  Strong writing, business analysis and problem-solving skills.  Experience in startups, consulting, strategy, operations, fintech, financial services or regional expansion is a strong advantage. The Kind of Builder We Want  Makes the company move faster and with more clarity.  Can challenge, align and unblock teams without adding bureaucracy.  Stays close to facts, numbers, owners and deadlines.  Balances strategic judgement with hands-on execution.  Low ego, high ownership and strong bias for action. This Role Is Not For People who want a purely advisory role.  Candidates who cannot handle pressure, ambiguity or senior accountability.  People who create process without improving execution.  Those who avoid operational details.  People who prefer status over ownership. Location This role is remote, but candidates must be based in Thailand . We are hiring specifically for this market, so applicants should already be based in Thailand . Language English is our main working language across global teams. Strong English communication is required. Interview Process Our proc",
-    "url": "https://jobicy.com/jobs/174104-chief-of-staff-3",
-    "apply_url": "https://jobicy.com/jobs/174104-chief-of-staff-3",
-    "posted_at": "2027-01-01T03:25:48+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "Thailand only",
-    "salary_text": "",
-    "seniority": "Director",
-    "tags": [
-      "Product & Operations"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.358063+00:00"
-  },
-  {
-    "id": "17f5e0fbed80a6dd",
-    "title": "Founder's Office",
-    "company": "BJAK",
-    "location": "China",
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for high-ownership generalists to join the Founder's Office for BJAK's finance super app expansion. This role is for builders who can take on ambiguous business problems, move fast across functions and help launch new financial products, markets, licences and partnerships. What You'll Own Drive zero-to-one strategic projects for the finance super app. Support licensing, market entry, partner acquisition, office setup, hiring and operating plans. Research markets, competitors, regulations, partners and business models. Turn founder-level ideas into structured plans, owners, timelines and next actions. Work across product, legal, compliance, finance, hiring, operations and country teams. Build trackers, briefs, memos, operating documents and execution rhythms. Own urgent business problems until they are solved. What We're Looking For Strong generalist with high ownership, strong writing and sharp business judgement. Able to learn new industries, regulations and markets quickly. Comfortable working on licensing, partnerships, operations, market research and execution. Can turn messy inputs into clear plans and follow-through. Fast, resourceful and calm under pressure. Strong English communication and structured thinking. Experience in startups, consulting, fintech, strategy, operations, investing or founder-led environments is a strong advantage. The Kind of Builder We Want Finds a way without waiting for a full playbook. Can work with senior leaders and still do hands-on execution. Writes clearly, thinks practically and follows up relentlessly. Handles ambiguity without creating drama. Cares about real outcomes, not looking important. This Role Is Not For People who only want strategy decks. Candidates who need fixed job scope and predictable tasks. People who avoid follow-up, admin details or operational work. Those who cannot write clearly or move fast. People who want title/status more than responsibility. Location This role is remote, but candidates must be based in China . We are hiring specifically for this market, so applicants should already be based in China . Language English is our main working language across global teams. Strong English communication is required. Interview Process: Our process is designed to move fast: Online assessment or practical task Role-specific interview CEO / final round For strong candidates, we aim to complete the process and make an offer wi",
-    "url": "https://jobicy.com/jobs/174103-founder-s-office-2",
-    "apply_url": "https://jobicy.com/jobs/174103-founder-s-office-2",
-    "posted_at": "2027-01-01T03:25:47+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "China only",
-    "salary_text": "",
-    "seniority": "Senior",
-    "tags": [
-      "Project & Program Management"
-    ],
-    "source": "Jobicy",
-    "source_credit_url": "https://jobicy.com/",
-    "score": 30,
-    "eligibility": "review",
-    "reasons": [
-      "Full-time role"
-    ],
-    "flags": [
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.365629+00:00"
-  },
-  {
-    "id": "c88cc549ee980bb8",
-    "title": "Commercial Account Manager",
-    "company": "Motive",
-    "location": "APAC",
-    "description": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combined with industry leading AI, the Motive platform gives you complete visibility and control, and significantly reduces manual workloads by automating and simplifying tasks. Motive serves nearly 100,000 customers – from Fortune 500 enterprises to small businesses – across a wide range of industries, including transportation and logistics, construction, energy, field service, manufacturing, agriculture, food and beverage, retail, and the public sector. Visit gomotive.com to learn more. About the Role As a Commercial Account Manager, you will work with growing and strategically important customers. Professionals in this role generally build on their SMB experience, handling larger, more complex accounts that require a nuanced understanding of the Motive platform and the customer’s operational challenges. We are looking for individuals with a track record of success, strong motivation, exposure to US customers, and a commitment to refining their sales and account management skillset. A successful Commercial Account Manager is coachable, receptive to feedback, has a willingness to learn, and is open to embracing continuous improvement. Strong interpersonal skills, a strong technical aptitude, and a high attention to detail are essential. Because of the collaborative nature of our Sales team, a win-as-a-team mentality is a must. Expect a fast-paced, quota-driven environment where adaptability is key. What You'll Do Develop strong executive relationships and a deep understanding of your commercial clients’ businesses in order to identify opportunities for growth and expansion. Conduct thorough needs analysis to align customer pain points with the Motive solution. Perform compelling product demos tailored to the unique needs of your commercial accounts. Collaborate with cross-functional teams—customer success, support, product specialists, sales engineers, analytics, and more—to optimize growth opportunities for your customers. Manage contract renewals and minimize churn, ensuring maximum revenue retention through proactive communication and strategic account planning. Proactively resolve issues by identifying root causes, determining the best course of action, and implementing solutions. Strategically plan to meet and exceed sales goals and revenue quotas. Deepen your understanding of the Motive platform and market trends to provide consultative insight to customers and internal teams. What We're Looking For Bachelor’s Degree (preferably an overseas degree from US/UK/Canada) and/or in-depth exposure to US/Canada/UK B2B customers. 4+ years of relevant or transferable work experience (post a higher education degree). Demonstrated success in an end-to-end sales or account management environment, including complex deal management. Effective leadership or influencing skills with the capacity to manage both internal stakeholders and customer executives. Strong relationship-building skills with the ability to engage decision-makers by understanding their business challenges and mapping them to Motive’s offerings. Excellent communication skills for presenting, negotiating, and overcoming objections in a consultative environment. Proven experience managing c",
-    "url": "https://jobicy.com/jobs/174097-commercial-account-manager",
-    "apply_url": "https://jobicy.com/jobs/174097-commercial-account-manager",
-    "posted_at": "2027-01-01T02:12:16+00:00",
-    "employment_type": "['Full-Time']",
-    "remote_status": "yes",
-    "remote_scope": "APAC",
-    "salary_text": "",
-    "seniority": "Director",
-    "tags": [
-      "Sales"
+      "Web, UI & UX Design"
     ],
     "source": "Jobicy",
     "source_credit_url": "https://jobicy.com/",
@@ -602,16 +795,16 @@
     "remote_scope_status": "yes",
     "remote_scope_reason": "India / worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
+    "salary_basis": "non-INR or ambiguous",
     "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.390557+00:00"
+    "screened_at": "2027-01-02T09:20:35.210320+00:00"
   },
   {
     "id": "051843f722c679f0",
     "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
     "company": "Autexis AG",
     "location": "Homeoffice",
-    "description": "AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur Stärkung der Wettbewerbsfähigkeit. Mit der «Digitale Factory Software Suite» optimieren wir Wertschöpfungsprozesse. Mit Fokus auf die Lebensmittel- und Getränkeindustrie, Energiewirtschaft, Transport- und Anlagenbaubranche ist AUTEXIS ein führender nationaler und internationaler Lösungsanbieter. Zusammen treiben wir die Automatisierung und Digitalisierung von Produktionsfirmen und Dienstleistungsunternehmen voran - deshalb brauchen wir dich! Als SPS-Software Engineer Industrieautomation betreust Du unsere Kunden von der Konzeption, der Implementierung, übers Testen bis hin zur Inbetriebnahme der Software und darüber hinweg. DEINE AUFGABEN KUNDENFOKUS & KONZEPTION : Verstehe die Anforderungen unserer Kunden und entwickle innovative und passgenaue Konzepte. PROJECT LEAD : Betreue unsere Kunden in kleinen Projektteams von der Konzeption über die Implementierung bis hin zur Inbetriebnahme und darüber hinaus. SOFTWARE : Entwickle und optimiere Softwareprogramme im Bereich Prozessautomation (TIA – Unified/PCS7/ProLeit). INBETRIEBNAHME: Teste deine eigens entwickelte Software und nehme diese vor Ort beim Kunden in Betrieb. DOKUMENTATION & WISSENSTRANSFER: Erstelle und pflege technische Dokumentationen zur nachhaltigen Wissenssicherung, Schulung und Wartung. DEIN BENEFIT TOP KUNDEN : Arbeite an spannenden Projekten mit renommierten Kunden. FLACHE HIERARCHIEN : Kurze Wege, viel Eigenverantwortung und die Chance, das Unternehmen aktiv mitzugestalten. WEITERENTWICKLUNG : Wir fördern fachliche und persönliche Weiterentwicklung. OFFICE : Eigener Arbeitsplatz, Gemeinschaftsküche mit Terrasse, Tischtennisplatte und gratis Parkplatz. TEAM : Du triffst auf ein dynamisches und kollegiales Umfeld. Ein vertrauensvolles, offenes und humorvolles Miteinander ist uns sehr wichtig. Das fördern wir mit gemeinsamen Aktivitäten wie z.B. Pizza- und Grillplausch, Joggingrunden, Feierabendbier oder Skiausflügen. LIFE-WORK-BALANCE : Ferienkauf, Home-Office und Teilzeitmodelle bieten wir Dir natürlich ebenso wie flexible Arbeitszeiten. DEINE ERFAHRUNG Elektrische Grundausbildung (z.B. Automatiker oder Elektroinstallateur o.ä.) Weiterbildung auf Niveau FH / HF im Bereich Elektrotechnik / Automation Mehrjährige Erfahrung in der Umsetzung von Prozessautomations-Projekten Fundierte Kenntnisse in der Programmierung von TIA / Unified und idealerweise auch Simatic PCS7 und/oder Proleit Bereitschaft zu Inbetriebnahmen im Inland (10%) Flexibilität für rund 9 Piketteinsätze/Jahr via Remote Vernetztes Denkvermögen (Flexibilität, Offenheit, strategische Weitsicht) Sehr gute Kenntnisse in Deutsch (mind. C1); Englischkenntnisse von Vorteil Find more English Speaking Jobs in Switzerland on Arbeitnow",
+    "description": "AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur Stärkung der Wettbewerbsfähigkeit. Mit der «Digitale Factory Software Suite» optimieren wir Wertschöpfungsprozesse. Mit Fokus auf die Lebensmittel- und Getränkeindustrie, Energiewirtschaft, Transport- und Anlagenbaubranche ist AUTEXIS ein führender nationaler und internationaler Lösungsanbieter. Zusammen treiben wir die Automatisierung und Digitalisierung von Produktionsfirmen und Dienstleistungsunternehmen voran - deshalb brauchen wir dich! Als SPS-Software Engineer Industrieautomation betreust Du unsere Kunden von der Konzeption, der Implementierung, übers Testen bis hin zur Inbetriebnahme der Software und darüber hinweg. DEINE AUFGABEN KUNDENFOKUS & KONZEPTION : Verstehe die Anforderungen unserer Kunden und entwickle innovative und passgenaue Konzepte. PROJECT LEAD : Betreue unsere Kunden in kleinen Projektteams von der Konzeption über die Implementierung bis hin zur Inbetriebnahme und darüber hinaus. SOFTWARE : Entwickle und optimiere Softwareprogramme im Bereich Prozessautomation (TIA – Unified/PCS7/ProLeit). INBETRIEBNAHME: Teste deine eigens entwickelte Software und nehme diese vor Ort beim Kunden in Betrieb. DOKUMENTATION & WISSENSTRANSFER: Erstelle und pflege technische Dokumentationen zur nachhaltigen Wissenssicherung, Schulung und Wartung. DEIN BENEFIT TOP KUNDEN : Arbeite an spannenden Projekten mit renommierten Kunden. FLACHE HIERARCHIEN : Kurze Wege, viel Eigenverantwortung und die Chance, das Unternehmen aktiv mitzugestalten. WEITERENTWICKLUNG : Wir fördern fachliche und persönliche Weiterentwicklung. OFFICE : Eigener Arbeitsplatz, Gemeinschaftsküche mit Terrasse, Tischtennisplatte und gratis Parkplatz. TEAM : Du triffst auf ein dynamisches und kollegiales Umfeld. Ein vertrauensvolles, offenes und humorvolles Miteinander ist uns sehr wichtig. Das fördern wir mit gemeinsamen Aktivitäten wie z.B. Pizza- und Grillplausch, Joggingrunden, Feierabendbier oder Skiausflügen. LIFE-WORK-BALANCE : Ferienkauf, Home-Office und Teilzeitmodelle bieten wir Dir natürlich ebenso wie flexible Arbeitszeiten. DEINE ERFAHRUNG Elektrische Grundausbildung (z.B. Automatiker oder Elektroinstallateur o.ä.) Weiterbildung auf Niveau FH / HF im Bereich Elektrotechnik / Automation Mehrjährige Erfahrung in der Umsetzung von Prozessautomations-Projekten Fundierte Kenntnisse in der Programmierung von TIA / Unified und idealerweise auch Simatic PCS7 und/oder Proleit Bereitschaft zu Inbetriebnahmen im Inland (10%) Flexibilität für rund 9 Piketteinsätze/Jahr via Remote Vernetztes Denkvermögen (Flexibilität, Offenheit, strategische Weitsicht) Sehr gute Kenntnisse in Deutsch (mind. C1); Englischkenntnisse von Vorteil Find Jobs in Switzerland on Arbeitnow",
     "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
     "posted_at": "2026-12-30T15:51:29+00:00",
@@ -645,8 +838,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 2,
-    "screened_at": "2027-01-01T09:55:20.805878+00:00"
+    "posted_age_days": 3,
+    "screened_at": "2027-01-02T09:20:33.719488+00:00"
   },
   {
     "id": "e293e30d65cfe91b",
@@ -686,8 +879,8 @@
     "remote_scope_reason": "India / worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 6,
-    "screened_at": "2027-01-01T09:55:16.964354+00:00"
+    "posted_age_days": 7,
+    "screened_at": "2027-01-02T09:20:30.333308+00:00"
   },
   {
     "id": "de0bdfe1d1f27da5",
@@ -727,8 +920,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 8,
-    "screened_at": "2027-01-01T09:55:17.065817+00:00"
+    "posted_age_days": 9,
+    "screened_at": "2027-01-02T09:20:30.420627+00:00"
   },
   {
     "id": "3fcd50c279269149",
@@ -768,8 +961,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2027-01-01T09:55:23.922137+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2027-01-02T09:20:36.474382+00:00"
   },
   {
     "id": "4407d064562cf9b0",
@@ -809,49 +1002,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2027-01-01T09:55:23.929502+00:00"
-  },
-  {
-    "id": "ab4cd7be56827e4e",
-    "title": "Mortgage Originator - Team Leader - Remote",
-    "company": "Mortgage and Beyond",
-    "location": "Remote; geographic scope to verify",
-    "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers convert company generated leads Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Email and teach others to do the same Network at local investor/realtor meetups to cultivate business What You'll Do Generate business from company & self-sourced leads, referral partners, Realtors, builders, financial advisors, past clients, and networking. Help build local brand - with Realtors, Investors, Professionals Attract, hire and grow your team of Mortgage Originators. Earn override on what they close! (no limits). Manage your leads, follow-up, and client communication from application to closing. Deliver an exceptional customer experience. What We're Looking For Active NMLS License required. Mortgage origination experience required. Sales Management experience. Self-motivated, professional, and growth-oriented. Mortgage & Beyond | Team Lead / Loan Officer Remote |Richardson, Texas | Fully Commission-Based Built for Producers, by Producers If you're looking for more support, help with leads and leadership invested in your success , we'd love to connect. NMLS #2801099 | Company Description Mortgage & Beyond is an independent mortgage bank built by producers, for producers. If you want to build your own book of business without starting from scratch, this is where you do it. You bring the drive. We bring everything else: a custom-built CRM, a wide range of loan products, hands-on support, and a team that has already done what you're trying to do. We'll help you create your business plan and handle the busywork, so you can spend your time finding clients and closing loans. Our product range goes well beyond conventional loans. We offer DSCR, fix-and-flip, hard money and other options for real estate investors, plus loans for first-time buyers, veterans, self-employed borrowers and medical professionals. When you can say yes to more clients, you close more loans and earn more. Why Work at Mortgage & Beyond Build your own business, not someone else's. Your clients, your referral partners and your pipeline are yours to grow. We give you the platform and support, and you set the pace. Company leads to jump-start your pipeline. You won't start from zero. We provide leads on top of the business you generate yourself. Automated marketing that works while you work. Email, text and social media campaigns keep you in front of past clients, prospects and referral partners without you doing it by hand. Mentorship from people who've done it. Learn from a team with a proven track record (see below). More ways to say yes. Besides traditional loans, you can offer investor financing: DSCR, fix-and-flip and hard money. Investors who close one deal come back for the next, so one client can turn into years of repeat business. Technology that does the busywork. Our custom-built CRM and streamlined processes keep files moving, so you spend your time with clients instead of paperwork. Work from anywhere. This is a remote position. Build your business on your own schedule, from wherever you work best. A reputation that helps you close. Our 4.9-star Google rating gives you credibility from the first conversation and makes it easier to earn referrals. Pay that fits ",
-    "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "apply_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "posted_at": "2026-12-17T08:01:13+00:00",
-    "employment_type": "",
-    "remote_status": "yes",
-    "remote_scope": "Geographic eligibility must be checked on original listing",
-    "salary_text": "",
-    "seniority": "",
-    "tags": [
-      "Management and Finance"
-    ],
-    "source": "We Work Remotely",
-    "source_credit_url": "https://weworkremotely.com/",
-    "score": 25,
-    "eligibility": "review",
-    "reasons": [
-      "Potential match; review the original posting before applying"
-    ],
-    "flags": [
-      "Full-time status is not explicit",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "yes",
-    "remote_scope_reason": "worldwide / APAC scope indicated",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 15,
-    "screened_at": "2027-01-01T09:55:23.757138+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2027-01-02T09:20:36.481230+00:00"
   },
   {
     "id": "29278f9faf50205c",
@@ -891,8 +1043,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 16,
-    "screened_at": "2027-01-01T09:55:23.633089+00:00"
+    "posted_age_days": 17,
+    "screened_at": "2027-01-02T09:20:36.215561+00:00"
   },
   {
     "id": "e239222bb6229a00",
@@ -932,8 +1084,49 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 19,
-    "screened_at": "2027-01-01T09:55:23.647299+00:00"
+    "posted_age_days": 20,
+    "screened_at": "2027-01-02T09:20:36.227619+00:00"
+  },
+  {
+    "id": "ac138b5fcfed179c",
+    "title": "Mortgage Loan Originators",
+    "company": "Standard Mortgage Group LLC",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: Port Saint Lucie, Florida Job Description Job Description Mortgage Loan Originators STANDARD MORTGAGE - NMLS #1588683. Loan Originators work with clients located in Florida, who are looking to either purchase or refinance their home. Loan Originators are responsible for building rapport, analyzing the borrower's financial situation, and determining the appropriate products to meet our client's needs. It is expected that you take the initiative to generate your own client base and/or work leads provided by in-house real estate professionals. In addition to communicating daily with the owner, Loan Originators must stay abreast of new types of loans, guideline changes and other financial products to meet the customer's needs and maintain compliance. They must also resolve issues/difficulties across multiple departments while maintaining a high level of service to internal and external customers. RESPONSIBILITIES: After determining the best product for the client, our Loan Originators will lock the loan at the point of sale, request initial documents, and submit a preliminary paperless loan package without having to process the loan. REQUIREMENTS: NMLS SAFE ACT compliant, holding an active Florida MLO license. Connects very quickly to clients via phone presentation; builds and maintains client relationships. Ability to work in a fast-paced environment and multi-task. Excellent follow-up and communication skills with borrowers, internal partners, and teammates. Ambitious professional who is motivated by opportunity for advancement. WHY WORK WITH US: Competitive compensation plans – up to 100% broker fees. 1099 and W-2. Retirement options. Continuous personal and group training. Access to top mortgage-related technology and systems. Access to all imaginable loan products. Ability to work remotely with no required hours. To apply: https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "posted_at": "2026-12-09T21:41:02+00:00",
+    "employment_type": "",
+    "remote_status": "yes",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Management and Finance"
+    ],
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
+    "score": 25,
+    "eligibility": "review",
+    "reasons": [
+      "Fresher / junior / trainee signal found"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 24,
+    "screened_at": "2027-01-02T09:20:36.322663+00:00"
   },
   {
     "id": "ca33a2f6a7eb8558",
@@ -973,8 +1166,8 @@
     "remote_scope_reason": "worldwide / APAC scope indicated",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 25,
-    "screened_at": "2027-01-01T09:55:24.066154+00:00"
+    "posted_age_days": 26,
+    "screened_at": "2027-01-02T09:20:36.608712+00:00"
   },
   {
     "id": "d449864827139791",
@@ -1006,7 +1199,7 @@
       "Salary is undisclosed or needs currency / pay-period verification",
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
-      "Listing is 66 days old; verify it is still open"
+      "Listing is 67 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1015,8 +1208,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 66,
-    "screened_at": "2027-01-01T09:55:23.709489+00:00"
+    "posted_age_days": 67,
+    "screened_at": "2027-01-02T09:20:36.276975+00:00"
   },
   {
     "id": "951f7b1186af6e5f",
@@ -1048,7 +1241,7 @@
       "Salary is undisclosed or needs currency / pay-period verification",
       "Role relevance is weak or not explicit",
       "No configured technical-skill keyword matched",
-      "Listing is 72 days old; verify it is still open"
+      "Listing is 73 days old; verify it is still open"
     ],
     "exclusions": [],
     "role_hits": [],
@@ -1057,25 +1250,66 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 72,
-    "screened_at": "2027-01-01T09:55:23.713202+00:00"
+    "posted_age_days": 73,
+    "screened_at": "2027-01-02T09:20:36.280373+00:00"
   },
   {
-    "id": "0d72b6fa67b19f17",
-    "title": "Apparel Designer (Tech Packs)",
-    "company": "Fresh Prints",
+    "id": "1d2d5399a39c78aa",
+    "title": "Solution Consulting Manager",
+    "company": "Rillet",
+    "location": "Remote",
+    "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investors. More than 700 companies run on Rillet, including Mercor, Scribe, and Function Health, and we partner with leading accounting firms including EY and KPMG. We’re building in one of the largest software markets in the world, with the momentum to match. Rillet has raised more than $200M, is valued at $1B, and is backed by Sequoia, a16z, ICONIQ, Bain Capital Ventures, Oak HC/FT, and other leading investors. We’re using that backing to build the financial infrastructure for the next generation of companies and help every business run its numbers at the speed of AI. Who We Are Rillet’s pace is not for everyone. Intelligence is table stakes. To succeed here, you need extreme speed, agency, and flexibility. The people who thrive at Rillet do not wait for assignments. They internalize the mission, design a strategy, and bring back results that are better, faster, and more creative than a manager could have asked for. Our work revolves around our customers. The people who succeed here are energized by delivering what matters most, even when it was not part of the original plan. Rillet is built on deep accounting expertise, and it takes people from many disciplines to build a category-defining company. You do not need to be an accountant to thrive here. You do need to care deeply about the problems we solve and the impact our customers can create. Together, we combine the precision of accounting with the speed, creativity, and ambition of AI-native software to power the financial core of the world’s fastest-growing companies while redefining what finance teams should expect from their software. The Role We have grown quickly, and our Solution Consulting team is at the center of how prospects evaluate Rillet as their next ERP. We are looking for a Solution Consulting Manager to lead and scale that team. This is a player-coach role weighted heavily toward coaching. You will spend roughly 25% of your time running your own sales cycles (staying sharp, credible and close to the customer and product) and roughly 75% of your time coaching, mentoring and developing your team , primarily by riding shotgun on live deals and giving real-time feedback. You will also be a key voice in shaping the product and building the Solution Consulting infrastructure that lets the organization scale. You will work directly with the CEO, GTM leadership and the Product team. Responsibilities Coach, mentor and develop the team (~75%) Ride shotgun on deals. Join discovery calls, demos, technical validations and POCs to observe, step in when needed, and give specific, real-time feedback. Run tight pre-call prep and post-call debriefs so every deal is a learning opportunity. Raise the bar on craft. Coach Solution Consultants on discovery, value selling, storytelling, demo design, handling technical objections, and tailoring sandbox environments to each customer's use cases. Grow each person individually. Set clear expectations and development plans, give regular honest feedback, and help each Solution Consultant build deep product and accounting domain expertise and advance in their",
+    "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-solution-consulting-manager-175336",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-solution-consulting-manager-175336",
+    "posted_at": "2027-01-02T06:40:14+00:00",
+    "employment_type": "['Full Time']",
+    "remote_status": "yes",
+    "remote_scope": "Remote",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "GTM"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 20,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:30.752757+00:00"
+  },
+  {
+    "id": "8f99015f8cab2aba",
+    "title": "Service Coordinator ll",
+    "company": "Palmetto Clean Technology",
     "location": "Philippines",
-    "description": "Help Build the Next Chapter of Product Development at Fresh Prints Hi, I’m Andy , the Product Development Manager at Fresh Prints. Before Fresh Prints, I spent five years with a national fashion retail group in the Philippines, working my way from graphic designer to creative lead. When I joined Fresh Prints as a graphic designer in September 2024, I wanted to focus on designing again. Building a department wasn’t exactly the plan. I was thrown into it pretty quickly. I’d expected to be designing email newsletters. Within my first month, I was in China meeting manufacturers and sourcing fabrics. Soon after, I became the first dedicated person in Product Development, figuring out how to build the function from the ground up. Fresh Prints already had successful garments, but there was no established playbook for the department. I worked across Creative and Logistics, built our tech pack template, mapped development timelines, and brought in technical support. Together with the wider team, we expanded beyond a single supplier and launched products like our mock neck, which has sold over 40,000 units in less than two years. I also had to learn what American college students wanted. Through our Fashion Council conversations, I learned to push past “that’s cute.” Was it the fit, fabric, or color? Would they actually buy it? Those answers shaped our products. Clear specs, careful sample reviews, and consistent follow-through helped bring them to life. That’s what I value about working here. You can question a process, propose something better, and take responsibility for making it happen. My role grew because there was room to contribute beyond what I was hired to do. Now, we’re looking for an Apparel Designer who enjoys the technical side of bringing garments to life. Someone who cares about the details, catches inconsistencies, and thinks about how their work affects the next person in the process: Can a supplier follow these specs without guessing? Do the sample, tech pack, art proof, and website information agree? What needs to be resolved before this moves into production? If you enjoy solving problems, getting the details right, and seeing your work become something people wear, I’d love to hear from you. Key Responsibilities You’ll work closely with our Product Development Team Lead to turn product ideas and revisions into clear, accurate technical information. Your day-to-day work will include: Create and update tech packs for assigned new products, existing garment revisions, and Collab or client requests, including measurements, construction details, and fabric specifications. Review samples and document feedback , including QA findings, technical issues, and required revisions. Check art proofs and briefs for garment accuracy, print compatibility, and production limitations. Support supplier development by preparing technical specifications, reviewing supplier submissions, and coordinating follow-ups with suppliers and internal teams. Keep product information accurate across technical records and website descriptions, specifications, colorways, and imagery. Support new product development through tasks assigned by the Team Lead, flagging missing information, discrepancies, and potential production issues. Your focus is to make sure other teams have complete, accurate product information they can confidently use. Key Skills & Personal Attributes: Commercial awareness and ability to execute within defined brand and market direction. A",
-    "url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
-    "apply_url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
-    "posted_at": "2027-01-01T01:16:42+00:00",
+    "description": "Company Description Palmetto helps homeowners make home energy more affordable, reliable and accessible. Palmetto’s consumer home energy platform provides homeowners with a single destination to discover, purchase, finance, install, monitor and manage their home’s energy. By offering one integrated platform Palmetto is building the operating platform for the consumer energy transition, one home at a time. Department Description Service Operations is a core function within Palmetto’s Service and Asset Management organization, responsible for post-PTO service and maintenance across the residential solar asset lifecycle. The team ensures system performance, reliability, and customer satisfaction by managing service requests from intake through resolution. This includes remote troubleshooting, site visit coordination, and field execution through both in-house technicians and a national network of service partners. Service Operations plays a critical role in protecting asset performance and optimizing the cost of service at scale. Our focus is to resolve issues quickly, efficiently, and with high quality—balancing speed, cost, and customer satisfaction while supporting the long-term performance of the assets we manage. Location This position will be based remotely in the Philippines. Reporting This position will report to the Service Operations Team Lead. Summary of Role The Service Coordinator ll is responsible for managing post-PTO service requests that require site visits, owning the process from intake through scheduling and execution readiness. This role serves as the central point of coordination between customers, service partners, and internal teams, ensuring timely resolution, accurate scoping, and efficient resource allocation. Coordinators are accountable for driving service requests through the pipeline while balancing speed, cost, and customer experience. Strategic & Tactical Own the lifecycle of service requests requiring site visits, from intake through scheduling and readiness for execution. Triage incoming cases from Technical Support and determine next steps, including validation of scope and service needs. Define and validate scopes of work for internal Field Service Technicians and external service partners, ensuring clarity and completeness prior to dispatch. Select appropriate service resources based on scope, location, cost, and partner performance, optimizing for both efficiency and quality. Manage service queues and case pipelines within Salesforce, maintaining data accuracy and ensuring all requests progress within defined timelines. Maintain proactive communication with customers regarding scheduling, delays, and next steps, ensuring a high-quality service experience. Review and approve partner quotes and invoices, ensuring alignment with scope of work and cost expectations. Monitor job progress and follow up on open or delayed work orders, escalating risks to timelines, quality, or customer satisfaction as needed. Collaborate with Field Service, Supply Chain, Engineering, and other internal teams to resolve blockers and ensure successful job execution. Support partner performance management by providing feedback, identifying recurring issues, and contributing to partner reviews. Conduct root cause analysis on service issues and recurring failures, documenting insights and contributing to process improvements. Identify workflow inefficiencies and suggest improvements to processes, tools, and coordination practices.",
+    "url": "https://jobicy.com/jobs/174493-service-coordinator-ll-2",
+    "apply_url": "https://jobicy.com/jobs/174493-service-coordinator-ll-2",
+    "posted_at": "2027-01-02T03:46:20+00:00",
     "employment_type": "['Full-Time']",
     "remote_status": "yes",
     "remote_scope": "Philippines only",
-    "salary_text": "USD 700 - 900 per month",
+    "salary_text": "",
     "seniority": "Senior",
     "tags": [
-      "Creative & Design"
+      "Product & Operations"
     ],
     "source": "Jobicy",
     "source_credit_url": "https://jobicy.com/",
@@ -1097,26 +1331,26 @@
     "remote_scope_status": "unknown",
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
-    "salary_basis": "non-INR or ambiguous",
+    "salary_basis": "undisclosed",
     "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:22.524359+00:00"
+    "screened_at": "2027-01-02T09:20:34.958758+00:00"
   },
   {
-    "id": "7d71d33d38673453",
-    "title": "Salesforce Operations Specialist - French Speaking - full remote possible",
-    "company": "Pennylane SAS",
+    "id": "b3cbd2a69421dd60",
+    "title": "Product Manager, Agent Platform",
+    "company": "0G",
     "location": "Remote",
-    "description": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision? Then, Pennylane is the right place for you ! Our vision We aim to become the most beloved financial Operating System of French SMEs and Accounting Firms (and soon, European ones). We help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to assist in making the best decisions for their business. About us Pennylane is one of the fastest growing Fintechs in France (and soon to be in Europe!) In 5 years of existence, we’ve managed to : 💻 Make ourselves known as a groundbreaking accounting and financial software for small businesses and their accountants 💰 Raise a total of €400 millions, including from Sequoia, the famous fund from the Silicon Valley who invested early in companies like Google, Facebook, Airbnb, Stripe, Paypal and much more... 👨‍👩‍👧‍👦 Grow from 7 cofounders to 1000 happy Pennylaners : we’re now recognized as one of the greatest places to work in France (and also remotely), with a 4.6/5 rating on Glassdoor . 🌍 Build an international environment with more than 25 nationalities, with a strong remote-friendly culture, where 30% of the employees are already working from all parts of Europe 🤝 Earn the trust of thousands of customers and accounting firms and obtain outstanding ratings 🚀 Already more than 1,000,000 small and medium-sized enterprises (SMEs) and over 6000 accounting firms use Pennylane in France! Why we're hiring a Salesforce Operations Specialist: Our internal teams (Sales, Customer Success, Marketing, Finance, Ops) rely heavily on Salesforce to deliver exceptional service to our customers. With 800+ internal users and rapidly scaling operations, keeping Salesforce healthy, efficient, and user-friendly is critical. The Salesforce Operations Specialist ensures operational excellence by providing responsive support, maintaining system quality, AND proactively reducing the operational burden over time. This is not a ticket-processing role, it's a role for someone who wants to make their own queue obsolete . How you will contribute: You'll join our CRM squad working alongside Salesforce Engineers, a Product Manager, and an Engineering Manager . You'll be the operational backbone of our Salesforce ecosystem. Your mission has three dimensions: 1. Keep Salesforce running smoothly (aka Run) Respond to and resolve various support requests Improving the platform using OOTB tools (flows, layouts etc…) Handle user access, permissions, and configuration changes Maintain data quality and resolve data issues Triage incoming requests and escalate appropriately Manage Salesforce related IT tickets (account creation, login issues…) 2. Bridge business and engineering (aka Translate) Gather and qualify requirements from stakeholders across Sales, Customer Success, Marketing and Finance Translate operational needs into clear, actionable items for the squad Participate in scoping sessions and help prioritize incoming requests based on impact and feasibility Be the person who can sit in a room with an Ops and an engineer and make sure they're talking about the same thing 3. Make the Run smaller over time (aka Improve) Identify patterns in support requests that indicate training gaps or m",
-    "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/salesforce-operations-specialist-french-speaking-full-remote-possible-71420",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/salesforce-operations-specialist-french-speaking-full-remote-possible-71420",
-    "posted_at": "2026-12-31T03:40:20+00:00",
+    "description": "About the Role 0G is building the platform that enables AI agents to complete complex, long-running tasks. We’re looking for a Product Manager to own the 0G Agent Harness, agent memory, tooling, evals and developer APIs . Your focus will be making agents fast, reliable and capable—from accessing tools and retaining useful context to completing tasks with minimal intervention. You’ll work closely with engineering to understand developer needs, define priorities and use evaluation results to guide product decisions. This role suits someone who has built LLM platforms, API products, search and retrieval systems or developer tools. You may have started as an engineer; what matters is your ability to combine technical depth with strong product judgment. What You’ll Do Own the Agent Platform roadmap Define the product direction, requirements and priorities for the 0G Agent Harness. Understand developer use cases and translate them into platform capabilities, clear specifications and measurable outcomes. Make trade-offs across capability, reliability, latency, cost and developer experience. Build capabilities for complex, long-running tasks Own the product roadmap for agent memory and tooling, including browser access, sandbox environments, tool calling and payment modules. Identify where agents lose context, misuse tools, stall or fail to complete tasks, and prioritise improvements with engineering. Define expected behaviour, failure handling and acceptance criteria for new capabilities. Make product decisions from evals Partner with engineering to develop evaluations grounded in real user tasks. Establish measures for task completion, output quality, latency and reliability. Use eval results, production feedback and failure analysis to guide releases, identify regressions and prioritise the roadmap. Create a strong developer experience Shape developer APIs and workflows that make the platform straightforward to integrate, test and troubleshoot. Work with developers to understand adoption barriers and turn feedback into product improvements. Partner with engineering and technical content teams on documentation, examples and release communication. Drive delivery and learning Align engineering and other stakeholders around clear priorities and release goals. Stay involved from discovery through launch, assess results and refine the roadmap based on evidence. What You’ll Bring Experience owning products in LLM platforms, APIs, developer tools, search and retrieval, or related technical infrastructure. Enough technical depth to discuss APIs, system behaviour and engineering trade-offs with confidence. A track record of turning ambiguous customer needs into clear product requirements and shipped capabilities. Experience using evaluations, experiments or performance data to make product decisions. Strong judgment about which problems to solve first and how to balance near-term delivery with platform development. Clear communication and the ability to build alignment across technical and business teams. Nice to Have Previous experience as a software engineer or another hands-on technical practitioner. Experience with agent frameworks, memory systems, retrieval, tool execution or sandboxed environments. Experience building eval suites or improving the reliability of AI systems in production. Familiarity with developer communities, open-source products or API ecosystems. What to Share Alongside your résumé, tell us about a technical product you owned:",
+    "url": "https://www.arbeitnow.com/jobs/companies/0g/remote-product-manager-agent-platform-88618",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/0g/remote-product-manager-agent-platform-88618",
+    "posted_at": "2027-01-01T09:40:11+00:00",
     "employment_type": "['Full Time']",
     "remote_status": "yes",
     "remote_scope": "Remote",
     "salary_text": "",
     "seniority": "",
     "tags": [
-      "Tech"
+      "Product"
     ],
     "source": "Arbeitnow",
     "source_credit_url": "https://www.arbeitnow.com/",
@@ -1140,7 +1374,177 @@
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
     "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:20.730699+00:00"
+    "screened_at": "2027-01-02T09:20:32.456043+00:00"
+  },
+  {
+    "id": "3246b34771f5510c",
+    "title": "Strategic Account Manager Public Sector (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung ausgewählter Großkunden auf Bundesebene. Mit Deinem Netzwerk, Deinem Marktverständnis und Deiner Vertriebsexpertise baust Du langfristige Kundenbeziehungen auf, identifizierst neue Geschäftspotenziale und begleitest komplexe Vergabevorhaben. Dabei verbindest Du strategisches Account Management mit operativer Kundenbetreuung und kaufmännischer Verantwortung. Du steuerst die Entwicklung Deiner Accounts, entwickelst neue Geschäftsmöglichkeiten und treibst die Digitalisierung der öffentlichen Verwaltung und ihrer IT-Infrastruktur aktiv voran. Deine Aufgaben; Du baust Beziehungen zu Entscheidungs- und Leitungsebenen in Bundesministerien und Bundesbehörden auf und entwickelst bestehende Kontakte nachhaltig weiter. Du kennst Deine Kunden, ihre Bedürfnisse und ihre strategischen Ziele, pflegst die Kundenbeziehungen und erkennst neue Positionen sowie Geschäftsthemen. Du entwickelst Strategien zur Kundenentwicklung, identifizierst neue Projekte und Geschäftspotenziale bei bestehenden Kunden und nutzt Cross- und Upselling-Möglichkeiten. Du gewinnst neue Kunden und Geschäftsmöglichkeiten, unter anderem durch gezieltes Target Account Selling. Du präsentierst das Leistungsportfolio von virtual7 und baust strategische Partnerschaften auf und aus. Du identifizierst relevante Ausschreibungen und Projekte, triffst Bid-/No-Bid-Entscheidungen und bearbeitest Vergabeverfahren gemeinsam mit dem Bid-Management-Team. Du erstellst Angebote, legst Preise fest, verhandelst Verträge und begleitest Vertriebschancen bis zum erfolgreichen Abschluss. Du identifizierst Geschäftsmöglichkeiten über bestehende Rahmenverträge und steuerst entsprechende Abrufe, Verlängerungen und Änderungen. Du holst Planungsprognosen für externe Ressourcen ein und steuerst Projektbudgets sowie den Aufwand externer Mitarbeitender. Du unterstützt Deine Accounts kaufmännisch und strategisch und steuerst bei Bedarf den Eskalationsprozess für Kundenprojekte. Du verantwortest die Bestandskunden- und Vertriebsplanung sowie die Umsatz- und Gross-Margin-Planung und den Forecast-Prozess. Du überwachst und optimierst die Gross Margin auf Account-Ebene, identifizierst wirtschaftliche Risiken und leitest geeignete Gegenmaßnahmen ein. Du wirkst an der Staffing- und Ressourcenplanung mit, entscheidest über geeignete Besetzungen und die Auswahl von Subunternehmern oder Partnern. Du berätst bei der Personalplanung und einzelnen Einstellungsentscheidungen. Du wählst relevante Vertriebsveranstaltungen aus und repräsentierst virtual7 auf Messen und Kongressen. DAS IST UNS WICHTIG Mindestens 10 Jahre Berufserfahrung, davon mehrere Jahre im öffentlichen Sektor. Ein belastbares Netzwerk und Zugang zu Entscheidungs- und Leitungsebenen auf Bundesebene. Erfahrung mit öffentlichen Vergabeverfahren und langen Vertriebszyklen. Erfahrung mit Digitalisierungsthemen und Rechenzentren, beispielsweise OZG, Registermodernisierung, NOOTS, Deutschland-Stack und Digitale Souver",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-457798",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-457798",
+    "posted_at": "2027-01-02T06:51:45+00:00",
+    "employment_type": "['Experienced', 'fulltime permanent']",
+    "remote_status": "yes",
+    "remote_scope": "Homeoffice",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Core Cluster Sales",
+      "Remote"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Full-time role"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:30.665544+00:00"
+  },
+  {
+    "id": "a4cc98306813e828",
+    "title": "E-commerce & Operations Specialist (Shopify & AI)",
+    "company": "Dr. Dobias Healing Solutions Inc.",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-loving team that takes pride in our work, has fun together, and values both great results and real free time with our dogs. Above all, we value genuine, personal relationships with real people. Real human connection with our customers is at the heart of everything we do. We use AI behind the scenes to help run the company, simplify administration, and optimize our systems, so our team has more time for the people we serve. We know nothing is ever perfect, and we show up every day to do our best. THE ROLE We're looking for a hands-on E-commerce & Operations Specialist to work closely with our founder, Dr. Peter Dobias, and our team across our Shopify store, our supply chain, and our day-to-day administration. We're a small company with significant reach and impact, so this is a varied role: one day you might be updating product pages and checking store reports, the next you're keeping an eye on inventory or helping set up a better workflow. You'll use AI tools to help run operations, administration, and systems more smoothly, so our team can spend more of its time on real connection with our customers, and you'll be the person who turns ideas and AI output into finished, carefully checked work. WHAT YOU'LL DO Shopify & E-commerce Optimization: Manage and improve our Shopify Plus store, which serves customers in Canada, the U.S., and internationally. Keep product pages, bundles, discount codes, and content accurate and up to date, act on Shopify recommendations, and work with our developers on site improvements. Pull and analyze store reports so the team has clear numbers to act on. Use Shopify Sidekick and other AI tools to speed up and improve this work. Supply Chain, Inventory & Fulfillment Support: Help keep our products in stock where customers need them. Track inventory across our North American warehouses and forecast reorders against manufacturing lead times, so we can plan purchase orders early and avoid stockouts. Coordinate with suppliers, manufacturers, and our warehouse (3PL) partners in Canada and the U.S., follow up on incoming shipments, and help keep packaging and fulfillment quality high, working alongside Tanya, who handles our supply chain. AI-Powered Operations & Administration: Use AI tools to help run the company smoothly: organizing projects and keeping trackers and documents up to date. Help with general operations and administration, and keep our systems tidy and reliable. Cross-Team Project Delivery: Partner closely with Marketing, Operations, and our founder to keep website, operations, and marketing projects moving smoothly and delivered on time. Spot details and creative ways to make things better, and keep everyone informed with clear, friendly updates. WHAT WE'RE LOOKING FOR Proven hands-on experience with Shopify administration and store optimization. Real, hands-on experience building AI workflows and using AI agents to get work done (not just chatting with a chatbot), plus genuine curiosity to learn and build new ones. Experience with inventory management and working with suppliers and manufacturers (logistics experience is a plus). Comfort with general administration and keeping projects, documents, and systems organized. Sharp ",
+    "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "posted_at": "2027-01-02T00:39:59+00:00",
+    "employment_type": "",
+    "remote_status": "yes",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Management and Finance"
+    ],
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 0,
+    "screened_at": "2027-01-02T09:20:36.155130+00:00"
+  },
+  {
+    "id": "2af0bbdc451846ea",
+    "title": "Lead Consultant Cyber Security (m/w/d)",
+    "company": "Jamorie Consulting GmbH",
+    "location": "Berlin",
+    "description": "Du möchtest Verantwortung übernehmen, Projekte zum Erfolg führen und innovative Lösungen aktiv umsetzen? Dann bist du bei uns genau richtig! Bei JAMORIE suchen wir motivierte Menschen, die Lust haben, neue Wege zu gehen und unser Unternehmen aktiv mitzugestalten. Aufgaben Als Lead Consultant bei JAMORIE übernimmst du die Verantwortung für Themen, die uns voranbringen. Dafür bringst du die folgenden Eigenschaften mit: Eine „Lass uns das machen“-Mentalität Ehrliche und klare Kommunikation Teamgeist und Zusammenhalt: „Einer für alle und alle für Einen“ Lösungsorientierte Arbeitsweise und Selbstständigkeit Motivation, Verantwortung in verschiedenen Bereichen zu übernehmen – sei es in technischen Innovationen, Marketing, Organisation, Teambuilding oder Coaching Engagement in Fachgruppen und Verbänden ist gerne gesehen Qualifikation 5 Jahre Berufserfahrung im IT-Bereich, idealerweise mit Schwerpunkt Information Security Mindestens 3 Jahre Beratungserfahrung in der Unternehmensberatung Kenntnisse in einem oder mehreren Bereichen der Cyber Security, z. B.: Security Standards & Frameworks (ISO 27001, NIST, BSI IT-Grundschutz) – auch im regulatorischen Kontext Risikomanagement für Informationssicherheit IT-Asset Management & IT Service Management Business Continuity & Notfallmanagement SIEM/SOC & Use-Case Design Security Awareness & Schwachstellenmanagement Netzwerksicherheit & Segmentierung Cloud Security Secure Software Development Security Incident Management Penetration Testing & Security Assessments Wünschenswert: Zertifizierungen wie CISSP, CISM, ISO 27001, GIAC, CompTIA o. ä. Branchenkenntnisse in Finance, Konzernindustrie, Öffentlichem Sektor oder Mittelstand Erfahrung in der Planung und Steuerung von Projekten Benefits Wir geben dir drei Gründe, warum JAMORIE genau der richtige Ort für dich ist: Ehrlich und fair auf allen Ebenen – „RealTalk“: Bei uns zählt nicht, welche Position du hast, sondern wer du bist. Integrität ist uns wichtig, und das wollen wir auf jeder Ebene leben und bewahren. Menschen im Mittelpunkt – „Play to your Strengths“: Dein Talent und deine Persönlichkeit können bei uns wachsen. Wir schaffen Raum für die Entwicklung und Förderung von Stärken und geben dir die Chance, dein Potenzial voll zu entfalten. Arbeit soll Spaß machen – „Have Fun at Work“ ist unser Versprechen: Wir sind davon überzeugt, dass Freude an der Arbeit entscheidend ist. Das ist ein Teil unserer Philosophie, und wir leben es als Team. Und dazu kommen noch einige handfeste Vorteile: Faire und transparente Vergütung Monatsgehalt und individueller Performance Bonus Flexibles Benefit-Budget für z. B. Firmenwagen, BahnCard 100, Fitness-Mitgliedschaften Volle Überstundenvergütung: Jede Stunde zählt und wird quartalsweise in Freizeit oder Gehalt umgewandelt Zusätzliche freie Tage an Weihnachten, Silvester und deinem Geburtstag Flexible Mobile-Working-Regelung Regelmäßige und spaßige Team-Events JAMORIE Consulting GmbH ist ein junges und modernes Beratungsunternehmen mit einer klaren Vision: die Digitalisierung sicher und innovativ voranzutreiben. Dabei setzt JAMORIE auf Selbstorganisation, Eigenverantwortung, Fairness, Integrität und Innovationsgeist. Perfektion ist nicht das Ziel – im Vordergrund stehen Ausprobieren, Lernen und nachhaltige Lösungen, die einen echten Unterschied machen. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697",
+    "posted_at": "2027-01-01T17:00:48+00:00",
+    "employment_type": "['Unbefristeter arbeitsvertrag', 'berufserfahren']",
+    "remote_status": "yes",
+    "remote_scope": "Berlin",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Remote",
+      "IT Security"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2027-01-02T09:20:31.122972+00:00"
+  },
+  {
+    "id": "5a8787e1c7227953",
+    "title": "Mitarbeiter:in Marketing & Content in Teilzeit (m/w/d)",
+    "company": "docunest GmbH",
+    "location": "Berlin",
+    "description": "Über docunest docunest ist die Software für Steuerkanzleien: Mandantenportal, digitale Freizeichnungen, Aufträge für wiederkehrende Mandantenarbeit, KI-Buchhaltung mit DATEV-Anbindung und Zeiterfassung. Wir sind ein kleines, schnell wachsendes Team und haben viel zu erzählen: neue Funktionen, Geschichten aus Kanzleien, Wissen rund um KI und Digitalisierung. Dafür suchen wir dich. Deine Aufgaben Du betreust unsere Social-Media-Kanäle, vor allem LinkedIn: Themen planen, Beiträge schreiben, veröffentlichen und auf Kommentare antworten. Du schreibst Artikel für unsere Website, die Steuerkanzleien wirklich weiterhelfen und bei Google und in KI-Suchen gefunden werden. Du erstellst Content in allen Formaten: Grafiken, kurze Videos, Bildschirmaufnahmen, Newsletter. Du arbeitest dabei täglich mit KI: Du erzeugst Texte, Bilder und Videos mit KI-Tools, nutzt unsere Skills (fertige Arbeitsanleitungen für die KI) und entwickelst sie weiter. Du machst aus einem Thema mehrere Inhalte, zum Beispiel aus einem Webinar einen Artikel, drei Beiträge und einen Clip. Du schaust dir an, was gut läuft und was nicht, und leitest daraus die nächsten Ideen ab. Das bringst du mit Du hast Erfahrung in Marketing, Content oder Social Media, ob aus Job, Ausbildung oder Studium. Ein bestimmter Abschluss ist uns nicht wichtig. Du kannst gut mit KI-Tools wie Claude oder ChatGPT umgehen, holst starke Ergebnisse heraus und merkst, wann ein KI-Text noch nicht gut genug ist. Du schreibst gern und gut: klar, fehlerfrei und ohne Floskeln. Du hast ein Gespür dafür, welche Beiträge Menschen lesen und welche sie wegwischen. Du hast schon Inhalte erstellt, ob im Job, im Studium oder für ein eigenes Projekt, und kennst Tools wie Canva oder CapCut. Du arbeitest selbstständig und bringst eigene Ideen mit. Mit Steuern musst du dich nicht auskennen. Du solltest aber Lust haben, dich in die Welt der Kanzleien einzuarbeiten. Sehr gutes Deutsch in Wort und Schrift. Das bieten wir Direkte Zusammenarbeit mit dem Gründer und kurze Entscheidungswege. Freiraum: Deine Ideen gehen online, statt in Abstimmungsrunden zu verschwinden. Inhalte mit deiner Handschrift, die du später als Arbeitsproben zeigen kannst. Flexible Arbeitszeiten, die zu deinem Alltag passen. Du arbeitest komplett remote. Interesse? Bewirb dich direkt hier mit deinem Lebenslauf und zwei bis drei Arbeitsproben. Das können Beiträge, Texte, Videos oder ein eigener Kanal sein, gern auch als Link. Ein klassisches Anschreiben brauchen wir nicht. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/mitarbeiterin-marketing-content-in-teilzeit-berlin-198926",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/mitarbeiterin-marketing-content-in-teilzeit-berlin-198926",
+    "posted_at": "2027-01-01T11:00:44+00:00",
+    "employment_type": "['Unbefristeter arbeitsvertrag', 'berufseinstieg']",
+    "remote_status": "yes",
+    "remote_scope": "Berlin",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "Remote",
+      "Social Media Manager"
+    ],
+    "source": "Arbeitnow",
+    "source_credit_url": "https://www.arbeitnow.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1,
+    "screened_at": "2027-01-02T09:20:32.449298+00:00"
   },
   {
     "id": "83e121fef85de367",
@@ -1180,8 +1584,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 0,
-    "screened_at": "2027-01-01T09:55:17.355935+00:00"
+    "posted_age_days": 1,
+    "screened_at": "2027-01-02T09:20:32.500742+00:00"
   },
   {
     "id": "78fee8ec3422dbce",
@@ -1222,15 +1626,15 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:18.817465+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2027-01-02T09:20:31.941546+00:00"
   },
   {
     "id": "36948d5d7b7672e3",
     "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
     "company": "HomeOfficeClub.ch",
     "location": "Zürich",
-    "description": "Wir bieten für die Promotion der Angebote von Home Office Club Schweiz, die Möglichkeit als Promo / Admin / Social Media Quereinsteiger-/in mitzuarbeiten. Aufgaben Remote Job / Home Office Job / von zu Hause arbeiten möglich • Sie teilen die Website vom Home Office Club auf Social Media und anderen Kanälen • Sie teilen Informationen zu Remote Jobs vom HomeOffice Club und weiteren Angeboten (Homeoffice-Bewerbungskurs, Homeoffice-Businesskurs, Homeoffice-Firmenverzeichnis, etc) • Sie machen Werbung für alle Angebote und erhalten pro verkauftes Angebot ein Prämie, Verdienst je nach Absatz • Sie erledigen die zu den Verkäufen zugehörige Administration Qualifikation Qualifikation: • Freude und Interesse am Thema Remote Jobs / Remote Work / Heimarbeit / von zu Hause arbeiten • Ideen, wie Sie den HomeOfficeClub bekannt machen könnten Perfektes Deutsch Benefits Remote Work, 100% Homeoffice Find Jobs in Switzerland on Arbeitnow",
+    "description": "Wir bieten für die Promotion der Angebote von Home Office Club Schweiz, die Möglichkeit als Promo / Admin / Social Media Quereinsteiger-/in mitzuarbeiten. Aufgaben Remote Job / Home Office Job / von zu Hause arbeiten möglich • Sie teilen die Website vom Home Office Club auf Social Media und anderen Kanälen • Sie teilen Informationen zu Remote Jobs vom HomeOffice Club und weiteren Angeboten (Homeoffice-Bewerbungskurs, Homeoffice-Businesskurs, Homeoffice-Firmenverzeichnis, etc) • Sie machen Werbung für alle Angebote und erhalten pro verkauftes Angebot ein Prämie, Verdienst je nach Absatz • Sie erledigen die zu den Verkäufen zugehörige Administration Qualifikation Qualifikation: • Freude und Interesse am Thema Remote Jobs / Remote Work / Heimarbeit / von zu Hause arbeiten • Ideen, wie Sie den HomeOfficeClub bekannt machen könnten Perfektes Deutsch Benefits Remote Work, 100% Homeoffice Find more English Speaking Jobs in Switzerland on Arbeitnow",
     "url": "https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-homeoffice-job-als-social-media-und-promo-mitarbeiter-in-zurich-314260",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-homeoffice-job-als-social-media-und-promo-mitarbeiter-in-zurich-314260",
     "posted_at": "2026-12-31T12:00:49+00:00",
@@ -1265,8 +1669,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:18.897845+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2027-01-02T09:20:32.010585+00:00"
   },
   {
     "id": "eb2d0ce499426235",
@@ -1308,50 +1712,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:18.934025+00:00"
-  },
-  {
-    "id": "7e5b53cd20332725",
-    "title": "Mortgage Loan Officer",
-    "company": "Lattitude Recruiting LLC",
-    "location": "Remote; geographic scope to verify",
-    "description": "Headquarters: Philadelphia, Pennsylvania Job Description Job Description L’Attitude Recruiting has teamed up with a leading family-owned mortgage team in King of Prussia, PA, and is looking for licensed Mortgage Loan Officers to join their growing organization. You’ll be connected to a company that provides the tools, support, and opportunities you need to succeed in today’s market. With interest rates easing and buyer activity on the rise, the market is shifting in your favor. Our team is prepared to help you capture it. The Licensed Mortgage Loan Officer role is a remote, W-2 position with benefits. No desk fees, no tech fees, no cold calling. Instead, you’ll receive exclusive inbound leads, expert backend support, and a flexible schedule that lets you focus on building relationships and closing loans. You do need an active MLO Licence for this position. What You’ll Do In The Mortgage Loan Officer Position: Handle potential and existing client calls and qualify borrowers Guide clients through mortgage programs, rates, and options Originate loans in your licensed states Collect and review borrower documents Partner with processors and underwriters to close quickly Consistently follow up with customers in a professional manner What You Need As A Licensed Mortgage Loan Officer: Active NMLS and MLO state license(s) is required 1+ year of mortgage origination experience Strong communication skills Organized, self-motivated, and comfortable working remotely What You’ll Get As A Licensed Mortgage Loan Officer: Remote role with flexible hours W-2 employment plus health benefits Steady stream of exclusive leads (no lead costs) Credit reports covered (no upfront expenses) One-on-one coaching and mentorship Dedicated processing support for faster closings To apply: https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "url": "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "apply_url": "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "posted_at": "2026-12-31T02:00:47+00:00",
-    "employment_type": "",
-    "remote_status": "yes",
-    "remote_scope": "Geographic eligibility must be checked on original listing",
-    "salary_text": "",
-    "seniority": "",
-    "tags": [
-      "Management and Finance"
-    ],
-    "source": "We Work Remotely",
-    "source_credit_url": "https://weworkremotely.com/",
-    "score": 15,
-    "eligibility": "review",
-    "reasons": [
-      "Potential match; review the original posting before applying"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Full-time status is not explicit",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 1,
-    "screened_at": "2027-01-01T09:55:23.732906+00:00"
+    "posted_age_days": 2,
+    "screened_at": "2027-01-02T09:20:33.585722+00:00"
   },
   {
     "id": "e548ad96e1f208aa",
@@ -1393,15 +1755,15 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 2,
-    "screened_at": "2027-01-01T09:55:20.830115+00:00"
+    "posted_age_days": 3,
+    "screened_at": "2027-01-02T09:20:33.740475+00:00"
   },
   {
     "id": "c83f176fd211491a",
     "title": "Accountant- Netsuite",
     "company": "Uvation",
     "location": "Asia",
-    "description": "Job Summary Uvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers month-end close, reconciliations and multi-currency and intercompany accounting, along with reporting for management and support for audit and tax preparation. Key Responsibilities Manage day-to-day accounting in NetSuite across AR, AP and the General Ledger. Accounts receivable: raise invoices, apply cash and review AR ageing. Accounts payable: process vendor bills, manage approvals and reconcile vendor accounts. General ledger: prepare journal entries, accruals and prepayments, and own assigned month-end close tasks in NetSuite, including GL reconciliations. Perform bank and balance sheet reconciliations, including multi-currency accounts. Record and review multi-currency transactions, including foreign exchange revaluations and intercompany entries. Prepare schedules, financials and reports from NetSuite and Excel for management review. Support audit and tax preparation and period-end information requests. Identify process gaps and suggest practical improvements. Qualifications and Experience Must have 5â7 years of accounting experience. Hands-on NetSuite experience across AR, AP and GL (day-to-day use, not reporting only). Experience completing month-end close in NetSuite, including balance sheet reconciliations and intercompany entries. Experience in a multi-currency accounting environment. B.Com, CA Inter/Final, CPA (pursuing) or ACCA. Strong Microsoft Excel and Office skills (pivot tables, lookups, reconciliations). Good written and spoken English. Strong problem-solving and critical thinking, with a team-first approach. Available at least 4 hours per day (10:00 AM â 2:00 PM IST), able to work independently, and able to join occasional pre-scheduled evening calls with US teams and senior leadership. Good to have US accounting experience. NetSuite certification or formal NetSuite training. Experience with US-based companies and multi-entity structures. Exposure to US sales/use tax or audit support. Please mention the word **RICHER** and tag RNjguMjIwLjE1Ny44 when applying to show you read the job post completely (#RNjguMjIwLjE1Ny44). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "description": "Job Summary Uvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers month-end close, reconciliations and multi-currency and intercompany accounting, along with reporting for management and support for audit and tax preparation. Key Responsibilities Manage day-to-day accounting in NetSuite across AR, AP and the General Ledger. Accounts receivable: raise invoices, apply cash and review AR ageing. Accounts payable: process vendor bills, manage approvals and reconcile vendor accounts. General ledger: prepare journal entries, accruals and prepayments, and own assigned month-end close tasks in NetSuite, including GL reconciliations. Perform bank and balance sheet reconciliations, including multi-currency accounts. Record and review multi-currency transactions, including foreign exchange revaluations and intercompany entries. Prepare schedules, financials and reports from NetSuite and Excel for management review. Support audit and tax preparation and period-end information requests. Identify process gaps and suggest practical improvements. Qualifications and Experience Must have 5â7 years of accounting experience. Hands-on NetSuite experience across AR, AP and GL (day-to-day use, not reporting only). Experience completing month-end close in NetSuite, including balance sheet reconciliations and intercompany entries. Experience in a multi-currency accounting environment. B.Com, CA Inter/Final, CPA (pursuing) or ACCA. Strong Microsoft Excel and Office skills (pivot tables, lookups, reconciliations). Good written and spoken English. Strong problem-solving and critical thinking, with a team-first approach. Available at least 4 hours per day (10:00 AM â 2:00 PM IST), able to work independently, and able to join occasional pre-scheduled evening calls with US teams and senior leadership. Good to have US accounting experience. NetSuite certification or formal NetSuite training. Experience with US-based companies and multi-entity structures. Exposure to US sales/use tax or audit support. Please mention the word **RICHER** and tag RMy40MS4yMTAuMTM1 when applying to show you read the job post completely (#RMy40MS4yMTAuMTM1). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
     "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
     "apply_url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
     "posted_at": "2026-12-29T10:40:04+00:00",
@@ -1435,8 +1797,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 3,
-    "screened_at": "2027-01-01T09:55:16.835442+00:00"
+    "posted_age_days": 4,
+    "screened_at": "2027-01-02T09:20:30.225152+00:00"
   },
   {
     "id": "cb38e3933fac3a21",
@@ -1477,50 +1839,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 4,
-    "screened_at": "2027-01-01T09:55:23.503469+00:00"
-  },
-  {
-    "id": "01bddf51253c67a4",
-    "title": "SEASONAL TAX PREPARER (PRIOR EXPERIENCE REQUIRED)",
-    "company": "ACCOUNTING & ADVISORY SERVICES PA",
-    "location": "Remote; geographic scope to verify",
-    "description": "Headquarters: Overland Park, Kansas Job Description Job Description Approximate duration January 15 – April 15 and\\or extended tax season June 15 - October 15 Experienced business and\\or individual tax return preparer Knowledge of TCJA and OBBB provisions Potential to work remote We use CCH cloud solutions - Access Tax, Document, and other productivity tools Vicinity of 435 and Antioch (near Corporate Woods) Company Description Accounting & Advisory Services, P.A. is a boutique CPA firm providing businesses and individuals with accounting and consulting services. We have clients across a broad spectrum of industries including: real estate, medical practices, manufacturing\\distribution, financial & professional services, retail, entertainment\\hospitality, and others. Company Description Accounting & Advisory Services, P.A. is a boutique CPA firm providing businesses and individuals with accounting and consulting services. We have clients across a broad spectrum of industries including: real estate, medical practices, manufacturing\\distribution, financial & professional services, retail, entertainment\\hospitality, and others. To apply: https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "url": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "apply_url": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "posted_at": "2026-12-24T02:00:49+00:00",
-    "employment_type": "",
-    "remote_status": "yes",
-    "remote_scope": "Geographic eligibility must be checked on original listing",
-    "salary_text": "",
-    "seniority": "",
-    "tags": [
-      "Management and Finance"
-    ],
-    "source": "We Work Remotely",
-    "source_credit_url": "https://weworkremotely.com/",
-    "score": 15,
-    "eligibility": "review",
-    "reasons": [
-      "Potential match; review the original posting before applying"
-    ],
-    "flags": [
-      "Must confirm the employer accepts applicants working from India",
-      "Full-time status is not explicit",
-      "Salary is undisclosed or needs currency / pay-period verification",
-      "Role relevance is weak or not explicit",
-      "No configured technical-skill keyword matched",
-      "Fresher / junior eligibility is not explicit"
-    ],
-    "exclusions": [],
-    "role_hits": [],
-    "skill_hits": [],
-    "remote_scope_status": "unknown",
-    "remote_scope_reason": "country eligibility is not established by the feed",
-    "salary_monthly_inr_estimate": null,
-    "salary_basis": "undisclosed",
-    "posted_age_days": 8,
-    "screened_at": "2027-01-01T09:55:23.750925+00:00"
+    "posted_age_days": 5,
+    "screened_at": "2027-01-02T09:20:36.094108+00:00"
   },
   {
     "id": "697767ba09b949d8",
@@ -1561,8 +1881,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 9,
-    "screened_at": "2027-01-01T09:55:23.907622+00:00"
+    "posted_age_days": 10,
+    "screened_at": "2027-01-02T09:20:36.460934+00:00"
   },
   {
     "id": "9c83d4bc6aa4c57d",
@@ -1603,8 +1923,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 19,
-    "screened_at": "2027-01-01T09:55:23.966127+00:00"
+    "posted_age_days": 20,
+    "screened_at": "2027-01-02T09:20:36.515205+00:00"
   },
   {
     "id": "2ed1f3a02938c825",
@@ -1645,8 +1965,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 19,
-    "screened_at": "2027-01-01T09:55:23.973461+00:00"
+    "posted_age_days": 20,
+    "screened_at": "2027-01-02T09:20:36.522238+00:00"
   },
   {
     "id": "f1b4f5dce36b526d",
@@ -1687,8 +2007,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 20,
-    "screened_at": "2027-01-01T09:55:23.980871+00:00"
+    "posted_age_days": 21,
+    "screened_at": "2027-01-02T09:20:36.529233+00:00"
   },
   {
     "id": "054b3ab20986f17a",
@@ -1729,8 +2049,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 20,
-    "screened_at": "2027-01-01T09:55:23.988321+00:00"
+    "posted_age_days": 21,
+    "screened_at": "2027-01-02T09:20:36.536208+00:00"
   },
   {
     "id": "c027dd586f07c739",
@@ -1771,8 +2091,8 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 24,
-    "screened_at": "2027-01-01T09:55:23.655732+00:00"
+    "posted_age_days": 25,
+    "screened_at": "2027-01-02T09:20:36.234403+00:00"
   },
   {
     "id": "92fe9d545aa55d83",
@@ -1813,7 +2133,50 @@
     "remote_scope_reason": "country eligibility is not established by the feed",
     "salary_monthly_inr_estimate": null,
     "salary_basis": "undisclosed",
-    "posted_age_days": 24,
-    "screened_at": "2027-01-01T09:55:24.051780+00:00"
+    "posted_age_days": 25,
+    "screened_at": "2027-01-02T09:20:36.595120+00:00"
+  },
+  {
+    "id": "fe9d279de71d90ac",
+    "title": "FT/PT Remote AI Prompt Engineering & Evaluation - Will Train",
+    "company": "DataAnnotation.tech",
+    "location": "Remote; geographic scope to verify",
+    "description": "Headquarters: New York, NY URL: https://app.dataannotation.tech/worker_signup?worker_src=ZR&projects=OSA&utm_medium=display&utm_source=wwr&utm_campaign=pewt This is a full-time or part-time REMOTE position. You'll be able to choose which projects you want to work on, and you can work on your own schedule. Projects are paid hourly, starting at $15-20 per hour, with bonuses for high-quality and high-volume work. With a variety of projects to choose from, many involving writing or evaluating chatbot conversations, you can choose to work on what interests you the most! ----- We are looking for writers and curious, detail-oriented people to join our team and teach our AI chatbots. You will have conversations with chatbots that we are building in order to measure their progress, as well as write novel conversations in order to teach them what to say. In this role, you will need a strong imagination and attention to detail to create useful conversations and measure their quality. You do not need experience to apply, since we will provide training, and many people find this work quite engaging and repeatable. Responsibilities: - Come up with diverse conversations - Write high-quality answers - Compare the performance of different AI models - Research and fact-check AI responses Qualifications: - Fluency in English - Detail-oriented - Excellent writing and grammar skills - Strong research and fact-checking skills to ensure accuracy and originality - Available to work at least 10 hours per week - A bachelor's degree (completed or in progress) To apply: https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "url": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "apply_url": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "posted_at": "2023-06-21T14:22:59+00:00",
+    "employment_type": "",
+    "remote_status": "yes",
+    "remote_scope": "Geographic eligibility must be checked on original listing",
+    "salary_text": "",
+    "seniority": "",
+    "tags": [
+      "All Other Remote"
+    ],
+    "source": "We Work Remotely",
+    "source_credit_url": "https://weworkremotely.com/",
+    "score": 15,
+    "eligibility": "review",
+    "reasons": [
+      "Potential match; review the original posting before applying"
+    ],
+    "flags": [
+      "Must confirm the employer accepts applicants working from India",
+      "Full-time status is not explicit",
+      "Salary is undisclosed or needs currency / pay-period verification",
+      "Role relevance is weak or not explicit",
+      "No configured technical-skill keyword matched",
+      "Fresher / junior eligibility is not explicit",
+      "Listing is 1291 days old; verify it is still open"
+    ],
+    "exclusions": [],
+    "role_hits": [],
+    "skill_hits": [],
+    "remote_scope_status": "unknown",
+    "remote_scope_reason": "country eligibility is not established by the feed",
+    "salary_monthly_inr_estimate": null,
+    "salary_basis": "undisclosed",
+    "posted_age_days": 1291,
+    "screened_at": "2027-01-02T09:20:36.149292+00:00"
   }
 ]
